@@ -71,6 +71,7 @@ def obs(st):
     if not rows: return None
     r = rows[0]
     t = datetime.datetime(int(r[0]), int(r[1]), int(r[2]), int(r[3]), int(r[4]), tzinfo=datetime.timezone.utc).astimezone(AK)
+    if datetime.datetime.now(AK) - t > datetime.timedelta(hours=24): return None  # stale report -> show unavailable
     parts = []
     if r[5] != "MM": parts.append(f"wind {r[5]}°")
     if r[6] != "MM": parts.append(f"{float(r[6])*1.94384:.0f} kt")
@@ -165,7 +166,7 @@ def weather():
             out.append(f"      <p><strong>{o[0]}</strong></p>")
             out.append(f'      <p style="color:var(--muted);font-size:0.92rem;">Observation time {o[1].strftime("%Y-%m-%d %H:%M")} AKST (converted to AKST). Attribution: NOAA NDBC station <a href="https://www.ndbc.noaa.gov/station_page.php?station={b}" rel="noopener">{b}</a>. Snapshot fetched {fetched}.</p>')
         else:
-            out.append(f'      <p style="color:var(--muted);font-size:0.92rem;">Live values not cached on this page (realtime file unavailable at fetch {fetched}). Check NOAA NDBC <a href="https://www.ndbc.noaa.gov/station_page.php?station={b}" rel="noopener">{b}</a>.</p>')
+            out.append(f'      <p style="color:var(--muted);font-size:0.92rem;">Unavailable: no report in the 24 hours before fetch {fetched}, or realtime file unavailable. Check NOAA NDBC <a href="https://www.ndbc.noaa.gov/station_page.php?station={b}" rel="noopener">{b}</a>.</p>')
     return "\n".join(out)
 
 warn_txt = ""
@@ -404,6 +405,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="haines-tides.html">Haines tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a></li>
         <li><a href="elfin-cove-tides.html">Elfin Cove tides</a></li>
+        <li><a href="icy-strait-chatham-tides.html">Icy Strait &amp; Chatham Strait overview</a></li>
         <li><a href="angoon-tides.html">Angoon tides</a></li>
         <li><a href="tenakee-springs-tides.html">Tenakee Springs tides</a></li>
         <li><a href="gustavus-tides.html">Gustavus tides</a></li>

@@ -2,6 +2,32 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Icy Strait, Cross Sound & Chatham Strait tides, currents & ports overview (Elfin Cove, Pelican, Gustavus, Hoonah, Tenakee Springs, Angoon)",
+      "path": "pages/icy-strait-chatham-tides.html",
+      "date_added": "2026-11-28",
+      "station": "9452634,9452611,9452534,9452438,9452386,9451895",
+      "currents": "PCT4361,SEA0830,SEA1003,PCT4106",
+      "sources": [
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=currentpredictions",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz643.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz022.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz021.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz011.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz032.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz033.txt",
+        "https://api.weather.gov/zones",
+        "https://www.ndbc.noaa.gov/",
+        "https://weathercams.faa.gov/",
+        "https://www.nps.gov/glba/planyourvisit/boating.htm",
+        "https://www.cityofpelican.com/pelicanfuels",
+        "https://cityoftenakeesprings.org/fuel/",
+        "https://gustavusdray.com/marine",
+        "https://commons.wikimedia.org/wiki/File:Steamboat_AL-KI_wrecked_on_Point_Augusta,_Chatham_Strait,_Alaska,_1917_(AL%2BCA_1629).jpg",
+        "https://commons.wikimedia.org/wiki/File:Crossing_Chatham_Strait_(3257397928).jpg"
+      ]
+    },
+    {
       "title": "Angoon, AK tide predictions & Kootznahoo Inlet currents (Admiralty Island)",
       "path": "pages/angoon-tides.html",
       "date_added": "2026-11-27",

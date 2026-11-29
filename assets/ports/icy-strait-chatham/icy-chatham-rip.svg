@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48" role="img" aria-label="Tide-rip icon: current arrows squeezing between two islands, like North and South Inian Pass">
+  <rect width="72" height="48" rx="6" fill="#dfe9ec"/>
+  <path d="M0 0 H72 V10 Q50 16 36 12 Q22 8 0 14 Z" fill="#7f9a80"/>
+  <path d="M0 48 H72 V38 Q52 32 36 36 Q20 40 0 34 Z" fill="#7f9a80"/>
+  <ellipse cx="36" cy="24" rx="9" ry="4" fill="#5e7a62"/>
+  <g fill="none" stroke="#26495a" stroke-width="2.2" stroke-linecap="round">
+    <path d="M6 19 H24"/><path d="M20 15 l5 4 -5 4"/>
+    <path d="M48 29 H66"/><path d="M62 25 l5 4 -5 4"/>
+    <path d="M44 18 q4 -3 8 0 t8 0"/><path d="M10 31 q4 -3 8 0 t8 0"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" role="img" aria-label="Humpback whale fluke rising from the water, a common sight off Point Adolphus in Icy Strait">
+  <path d="M60 52 C52 38 36 22 14 18 C26 26 38 36 46 46 C50 52 52 58 50 64 L70 64 C68 58 70 52 74 46 C82 36 94 26 106 18 C84 22 68 38 60 52 Z" fill="#26495a" opacity="0.22"/>
+  <path d="M14 18 l6 4 4 -3 5 5 5 -2" fill="none" stroke="#26495a" stroke-width="1.5" opacity="0.25"/>
+  <g fill="none" stroke="#26495a" stroke-width="2" stroke-linecap="round" opacity="0.25">
+    <path d="M20 70 q10 -6 20 0 t20 0 t20 0 t20 0"/>
+    <path d="M34 77 q8 -5 16 0 t16 0 t16 0"/>
+  </g>
+</svg>
