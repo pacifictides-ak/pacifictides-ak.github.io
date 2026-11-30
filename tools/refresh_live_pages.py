@@ -30,10 +30,12 @@ PORTS = [
  ("gustavus","9452534",["pkz011","pkz021"],["GUXA2","RIXA2","CSXA2"]),
  ("tenakee-springs","9452386",["pkz032","pkz033"],["TKEA2","PCXA2","RIXA2"]),
  ("angoon","9451895",["pkz032","pkz033"],["PCXA2","PGXA2","TKEA2"]),
+ ("kake","9451528",["pkz034","pkz033","pkz035"],["FFIA2","PGXA2","CDEA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
  "angoon": ("PCT4106", "Turn Point, Kootznahoo Inlet"),
+ "kake": ("PCT3711", "Devils Elbow, Rocky Pass"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
@@ -82,6 +84,7 @@ BUOY_NAMES = {
  "PCXA2": "Point Craven (PCXA2, Marine Exchange of Alaska, Chatham Strait near Peril Strait, about 22 NM SSE)",
  "NKXA2": "Naked Island (NKXA2, Marine Exchange of Alaska, east end of Icy Strait, about 18 NM ENE)",
  "PGXA2": "Point Gardner (PGXA2, Marine Exchange of Alaska, south tip of Admiralty Island)",
+ "FFIA2": "Five Fingers (FFIA2, NDBC station at Five Finger Light, Frederick Sound)",
 }
 def get(url):
     req = urllib.request.Request(url, headers=UA)

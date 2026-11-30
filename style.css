@@ -1105,3 +1105,34 @@ body.port-icy table.currents td { font-size: 0.88rem; }
   body.port-icy .icy-mast { display: none; }
   body.port-icy .icy-callout, body.port-icy #local-directory { background-image: none; }
 }
+
+/* Kake (Keku Strait / 132-ft totem pole / Kake Cannery on pilings / Rocky Pass daymarks / Dog Salmon Festival) — unique per-port graphics (original SVG artwork) */
+body.port-kake .port-photo-pair__label { border-left: 3px solid #6f9a83; }
+body.port-kake .kake-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #d7d2c4 url("assets/ports/kake/kake-keku-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-kake .kake-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #6f9a83;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #f1efe8 url("assets/ports/kake/kake-rocky-pass-markers.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-kake #local-directory {
+  background-image: url("assets/ports/kake/kake-dog-salmon.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 110px auto;
+}
+body.port-kake .port-photo--historic img { max-height: 520px; width: auto; margin: 0 auto; display: block; }
+body.port-kake table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-kake .kake-mast { display: none; }
+  body.port-kake .kake-callout, body.port-kake #local-directory { background-image: none; }
+}

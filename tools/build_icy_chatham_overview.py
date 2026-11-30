@@ -478,6 +478,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="hoonah-tides.html">Hoonah tides</a></li>
         <li><a href="tenakee-springs-tides.html">Tenakee Springs tides</a></li>
         <li><a href="angoon-tides.html">Angoon tides</a></li>
+        <li><a href="kake-tides.html">Kake tides</a></li>
       </ul>
       <h2>Other Alaska ports</h2>
       <ul>

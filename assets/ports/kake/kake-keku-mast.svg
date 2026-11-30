@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Stylized Kake: Kupreanof Island hills, the 132-foot totem pole on its bluff above town, the old Kake cannery on pilings over Keku Strait, a humpback blowing out in Frederick Sound and a floatplane overhead">
+  <defs>
+    <linearGradient id="kksky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d7d2c4"/><stop offset="1" stop-color="#f1ede4"/></linearGradient>
+    <linearGradient id="kksea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a8a93"/><stop offset="1" stop-color="#2d4a55"/></linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#kksky)"/>
+  <!-- low winter sun over Frederick Sound -->
+  <circle cx="200" cy="96" r="26" fill="#f2c98a" opacity="0.75"/>
+  <!-- far Admiralty / Baranof peaks across Frederick Sound and Chatham Strait (left) -->
+  <path d="M0 104 L50 82 L95 92 L140 70 L190 90 L240 96 L300 100 L380 106 L460 112 L460 128 L0 128 Z" fill="#b3b8b5"/>
+  <path d="M128 76 L140 70 L152 78 L140 75 Z M40 86 L50 82 L60 88 L50 86 Z" fill="#f7f6f2"/>
+  <!-- Kupreanof Island hills behind town (right) -->
+  <path d="M420 110 Q540 70 680 90 Q820 58 960 84 Q1080 66 1200 80 L1200 128 L420 128 Z" fill="#41604c"/>
+  <g fill="#2f4a3a">
+    <path d="M470 108 l8 -22 l8 22 Z M510 104 l9 -26 l9 26 Z M860 92 l8 -24 l8 24 Z M900 90 l9 -28 l9 28 Z M1110 86 l8 -22 l8 22 Z M1150 88 l9 -26 l9 26 Z"/>
+  </g>
+  <!-- the bluff and the tall totem pole -->
+  <path d="M940 128 Q960 100 1000 96 Q1040 98 1060 128 Z" fill="#4c6b54"/>
+  <rect x="996" y="22" width="9" height="76" fill="#7a5a3c"/>
+  <g fill="#b23b2e"><rect x="994" y="30" width="13" height="5"/><rect x="994" y="52" width="13" height="5"/><rect x="994" y="74" width="13" height="5"/></g>
+  <g fill="#1f3b4a"><rect x="994" y="40" width="13" height="4"/><rect x="994" y="63" width="13" height="4"/><rect x="994" y="86" width="13" height="4"/></g>
+  <path d="M990 24 l10 -8 l10 8 Z" fill="#7a5a3c"/>
+  <!-- water: Keku Strait -->
+  <rect y="128" width="1200" height="92" fill="url(#kksea)"/>
+  <g stroke="#9fbcc4" stroke-width="1.6" fill="none" opacity="0.7">
+    <path d="M40 150 q30 -6 60 0 t60 0"/><path d="M260 176 q30 -6 60 0 t60 0"/><path d="M620 192 q30 -6 60 0 t60 0"/><path d="M1000 170 q30 -6 60 0 t60 0"/>
+  </g>
+  <!-- the cannery on pilings (green board-and-batten sheds) -->
+  <g>
+    <path d="M560 118 L640 92 L760 92 L800 118 Z" fill="#5d6a68"/>
+    <rect x="566" y="118" width="228" height="34" fill="#6f9a83"/>
+    <g stroke="#55806a" stroke-width="2"><path d="M586 118 v34 M606 118 v34 M626 118 v34 M646 118 v34 M666 118 v34 M686 118 v34 M706 118 v34 M726 118 v34 M746 118 v34 M766 118 v34"/></g>
+    <rect x="700" y="128" width="22" height="24" fill="#3f5c50"/>
+    <rect x="610" y="126" width="12" height="9" fill="#d4c5a4"/><rect x="650" y="126" width="12" height="9" fill="#d4c5a4"/>
+    <g stroke="#3a2f26" stroke-width="4"><path d="M574 152 v24 M600 152 v26 M626 152 v24 M652 152 v26 M678 152 v24 M704 152 v26 M730 152 v24 M756 152 v26 M782 152 v24"/></g>
+    <rect x="800" y="140" width="110" height="6" fill="#6b5844"/>
+    <g stroke="#3a2f26" stroke-width="3"><path d="M812 146 v26 M840 146 v28 M868 146 v26 M896 146 v28"/></g>
+  </g>
+  <!-- humpback blow and back in Frederick Sound -->
+  <path d="M300 150 Q320 140 340 150 Z" fill="#26343a"/>
+  <path d="M318 142 q-6 -14 -2 -22 M320 142 q2 -16 8 -22 M322 142 q8 -12 14 -16" stroke="#eef2f2" stroke-width="2" fill="none" opacity="0.85"/>
+  <!-- floatplane -->
+  <g transform="translate(430 46)" fill="#3b4d57">
+    <rect x="0" y="6" width="44" height="7" rx="3"/><rect x="14" y="0" width="30" height="3"/><path d="M40 6 l8 -6 l2 0 l-4 8 Z"/>
+    <rect x="6" y="18" width="34" height="3" rx="1.5"/><path d="M14 13 v5 M32 13 v5" stroke="#3b4d57" stroke-width="1.5"/>
+  </g>
+</svg>

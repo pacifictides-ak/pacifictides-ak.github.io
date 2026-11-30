@@ -28,6 +28,27 @@
       ]
     },
     {
+      "title": "Kake, AK tide predictions & Rocky Pass currents (Keku Strait, Kupreanof Island)",
+      "path": "pages/kake-tides.html",
+      "date_added": "2026-11-29",
+      "station": "9451528",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9451528",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PCT3711_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz034.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz033.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz035.txt",
+        "https://www.cityofkake.org/cityofkakeharbor",
+        "https://www.adfg.alaska.gov/static-sf/Region1/FishingStoryMap/Print/Harbors/Kake%20Harbor.pdf",
+        "https://dot.alaska.gov/amhs/comm/sevillages.shtml",
+        "https://www.lynden.com/aml/about/locations/kake/",
+        "https://www.adfg.alaska.gov/static/fishing/pdfs/commercial/maps/southeast_shorebased_processors.pdf",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/4/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=FFIA2"
+      ]
+    },
+    {
       "title": "Angoon, AK tide predictions & Kootznahoo Inlet currents (Admiralty Island)",
       "path": "pages/angoon-tides.html",
       "date_added": "2026-11-27",
