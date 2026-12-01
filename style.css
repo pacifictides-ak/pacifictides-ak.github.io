@@ -1136,3 +1136,33 @@ body.port-kake table.currents td:last-child { white-space: nowrap; }
   body.port-kake .kake-mast { display: none; }
   body.port-kake .kake-callout, body.port-kake #local-directory { background-image: none; }
 }
+
+/* Port Alexander (south Baranof Island / 1920s troll fleet / entrance light & 334° range / Cape Ommaney) — unique per-port graphics (original SVG artwork) */
+body.port-alexander .port-photo-pair__label { border-left: 3px solid #b8322a; }
+body.port-alexander .pa-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e7e2d4 url("assets/ports/port-alexander/pa-entrance-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-alexander .pa-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #b8322a;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #f3f0e8 url("assets/ports/port-alexander/pa-light-range.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-alexander #local-directory {
+  background-image: url("assets/ports/port-alexander/pa-troller.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 110px auto;
+}
+body.port-alexander table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-alexander .pa-mast { display: none; }
+  body.port-alexander .pa-callout, body.port-alexander #local-directory { background-image: none; }
+}

@@ -408,6 +408,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="icy-strait-chatham-tides.html">Icy Strait &amp; Chatham Strait overview</a></li>
         <li><a href="angoon-tides.html">Angoon tides</a></li>
         <li><a href="kake-tides.html">Kake tides</a></li>
+        <li><a href="port-alexander-tides.html">Port Alexander tides</a></li>
         <li><a href="tenakee-springs-tides.html">Tenakee Springs tides</a></li>
         <li><a href="gustavus-tides.html">Gustavus tides</a></li>
         <li><a href="hoonah-tides.html">Hoonah tides</a></li>

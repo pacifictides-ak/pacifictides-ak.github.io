@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 70" role="img" aria-label="A hand troller with its poles spread and a king salmon below">
+  <path d="M10 44 h70 l-8 10 h-56 Z" fill="#e8e2d3" stroke="#3b4a52" stroke-width="1.5"/>
+  <rect x="44" y="32" width="18" height="12" fill="#a24a34" stroke="#3b4a52" stroke-width="1.2"/>
+  <g stroke="#3b4a52" stroke-width="1.5" fill="none"><line x1="40" y1="44" x2="40" y2="6"/><line x1="40" y1="8" x2="6" y2="36"/><line x1="40" y1="8" x2="96" y2="30"/><line x1="96" y1="30" x2="96" y2="50" stroke-dasharray="2 2"/></g>
+  <path d="M0 56 C20 52 40 58 60 55 C80 52 96 57 110 55 L110 70 L0 70 Z" fill="#6f939c"/>
+  <path d="M52 63 c10 -6 26 -6 34 0 c-8 6 -24 6 -34 0 Z M86 63 l8 -5 v10 Z" fill="#8b98a3"/><circle cx="58" cy="62" r="1" fill="#222"/>
+</svg>

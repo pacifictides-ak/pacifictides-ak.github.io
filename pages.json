@@ -2,6 +2,29 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Port Alexander, AK tide predictions & Cape Ommaney currents (south Baranof Island, Chatham Strait)",
+      "path": "pages/port-alexander-tides.html",
+      "date_added": "2026-11-30",
+      "station": "9451054",
+      "currents": "PCT4061",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9451054",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PCT4061_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz033.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz642.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C10_WEB.pdf",
+        "https://www.akml.org/wp-content/uploads/2026/01/port-alexander.pdf",
+        "https://apps-afsc.fisheries.noaa.gov/REFM/Socioeconomics/Projects/communityprofiles/Port_Alexander_Profile_2000_2010.pdf",
+        "https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=AHP",
+        "https://baranautica.com/",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/182/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=PLXA2",
+        "https://commons.wikimedia.org/wiki/File:Port_Alexander,_Alaska_c.1920.jpg",
+        "https://commons.wikimedia.org/wiki/File:Port_Alexander.png"
+      ]
+    },
+    {
       "title": "Icy Strait, Cross Sound & Chatham Strait tides, currents & ports overview (Elfin Cove, Pelican, Gustavus, Hoonah, Tenakee Springs, Angoon)",
       "path": "pages/icy-strait-chatham-tides.html",
       "date_added": "2026-11-28",
