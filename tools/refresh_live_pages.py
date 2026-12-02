@@ -32,12 +32,14 @@ PORTS = [
  ("angoon","9451895",["pkz032","pkz033"],["PCXA2","PGXA2","TKEA2"]),
  ("kake","9451528",["pkz034","pkz033","pkz035"],["FFIA2","PGXA2","CDEA2"]),
  ("port-alexander","9451054",["pkz033","pkz642"],["PLXA2","CDEA2","46084"]),
+ ("baranof-warm-springs","9451625",["pkz032","pkz033"],["PGXA2","PCXA2","ITKA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
  "angoon": ("PCT4106", "Turn Point, Kootznahoo Inlet"),
  "kake": ("PCT3711", "Devils Elbow, Rocky Pass"),
  "port-alexander": ("PCT4061", "Cape Ommaney Light, 5 miles east of"),
+ "baranof-warm-springs": ("PCT4081", "Point Gardner Light, 2 miles west of"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {

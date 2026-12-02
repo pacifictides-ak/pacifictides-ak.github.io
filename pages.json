@@ -2,6 +2,31 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Baranof Warm Springs, AK tide predictions & Point Gardner currents (Warm Spring Bay, Chatham Strait)",
+      "path": "pages/baranof-warm-springs-tides.html",
+      "date_added": "2026-12-01",
+      "station": "9451625",
+      "currents": "PCT4081",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9451625",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PCT4081_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz032.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz033.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C10_WEB.pdf",
+        "https://www.cityofsitka.com/Government/City-Departments/Harbor-Department",
+        "https://www.kcaw.org/wp-content/uploads/2017/05/2017-07-Baranof-Warm-Springs-moorage-rates.pdf",
+        "https://www.cityofsitka.com/files/assets/sitka/v/1/parks-and-recreation/documents/land-use-plans/2027/draft_2027-crlup-full-document_1.pdf",
+        "https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=BNF",
+        "https://flyfishalaska.com/",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/253/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=PGXA2",
+        "https://commons.wikimedia.org/wiki/File:Warm_Springs_Bay,_Alaska,_circa_1900s_(AL%2BCA_7726).jpg",
+        "https://commons.wikimedia.org/wiki/File:Baranof_Warm_Springs2.jpg",
+        "https://commons.wikimedia.org/wiki/File:Warm_Springs_Bay_Alaska1.jpg"
+      ]
+    },
+    {
       "title": "Port Alexander, AK tide predictions & Cape Ommaney currents (south Baranof Island, Chatham Strait)",
       "path": "pages/port-alexander-tides.html",
       "date_added": "2026-11-30",

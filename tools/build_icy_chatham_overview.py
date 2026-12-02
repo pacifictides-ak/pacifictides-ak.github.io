@@ -479,6 +479,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="tenakee-springs-tides.html">Tenakee Springs tides</a></li>
         <li><a href="angoon-tides.html">Angoon tides</a></li>
         <li><a href="kake-tides.html">Kake tides</a></li>
+        <li><a href="baranof-warm-springs-tides.html">Baranof Warm Springs tides</a></li>
         <li><a href="port-alexander-tides.html">Port Alexander tides</a></li>
       </ul>
       <h2>Other Alaska ports</h2>
