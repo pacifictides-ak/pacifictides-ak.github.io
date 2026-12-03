@@ -230,3 +230,7 @@ if not only or "prince-william-sound" in only:
 if not only or "icy-strait-chatham" in only:
     import subprocess, os
     subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_icy_chatham_overview.py")], check=True)
+# Prince of Wales Island overview (multi-station page) has its own builder; rebuild it on full runs.
+if not only or "prince-of-wales-island" in only:
+    import subprocess, os
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "build_pow_overview.py")], check=True)

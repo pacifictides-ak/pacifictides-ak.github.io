@@ -2,6 +2,32 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Prince of Wales Island tides, currents & ports overview (Craig, Klawock, Hydaburg, Naukati Bay, Point Baker/Port Protection, Coffman Cove, Thorne Bay, Kasaan, Hollis)",
+      "path": "pages/prince-of-wales-island-tides.html",
+      "date_added": "2026-12-02",
+      "station": "9450364,9450551,9450618,9450817,9451095,9450906,9450625,9450581,9450544",
+      "currents": "PCT3256,SEA0901,PCT3456,SEA0604,PCT3036,PCT3026",
+      "sources": [
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=currentpredictions",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz641.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz036.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz035.txt",
+        "https://api.weather.gov/zones",
+        "https://www.ndbc.noaa.gov/",
+        "https://weathercams.faa.gov/",
+        "https://www.thornebay-ak.gov/1215/Harbor-Department",
+        "https://www.ccalaska.com/harbor",
+        "https://www.akml.org/wp-content/uploads/2026/01/hydaburg.pdf",
+        "https://www.adfg.alaska.gov/static-sf/Region1/FishingStoryMap/Print/Harbors/Point%20Baker.pdf",
+        "https://www.adfg.alaska.gov/static-sf/Region1/FishingStoryMap/Print/Harbors/Port%20Protection.pdf",
+        "https://www.princeofwalescoc.org/_files/ugd/a8e417_c5be1e5734ec49299b3e3e31ff7eacd3.pdf",
+        "https://discoverpowisland.com/local-business/",
+        "https://commons.wikimedia.org/wiki/File:Fishing_boats_in_harbor,_Kasaan,_ca_1912_(THWAITES_275).jpeg",
+        "https://commons.wikimedia.org/wiki/File:Thorne_Bay_(8247694669).jpg"
+      ]
+    },
+    {
       "title": "Baranof Warm Springs, AK tide predictions & Point Gardner currents (Warm Spring Bay, Chatham Strait)",
       "path": "pages/baranof-warm-springs-tides.html",
       "date_added": "2026-12-01",

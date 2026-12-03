@@ -1198,3 +1198,34 @@ body.port-baranof-warm-springs table.currents td:last-child { white-space: nowra
   body.port-baranof-warm-springs .bws-mast { display: none; }
   body.port-baranof-warm-springs .bws-callout, body.port-baranof-warm-springs #local-directory { background-image: none; }
 }
+
+/* Prince of Wales Island overview — unique graphics (original SVG artwork) */
+body.port-pow .port-photo-pair__label { border-left: 3px solid #1f4e5a; }
+body.port-pow .pow-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #4f8a8b url("assets/ports/prince-of-wales/pow-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-pow .pow-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #1f4e5a;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #eef4f2 url("assets/ports/prince-of-wales/pow-ferry.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-pow #local-directory {
+  background-image: url("assets/ports/prince-of-wales/pow-cedar-skiff.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 110px auto;
+}
+body.port-pow #pow-compare td, body.port-pow #pow-fuel td { font-size: 0.88rem; vertical-align: top; }
+body.port-pow table.currents td { font-size: 0.88rem; }
+@media print {
+  body.port-pow .pow-mast { display: none; }
+  body.port-pow .pow-callout, body.port-pow #local-directory { background-image: none; }
+}
