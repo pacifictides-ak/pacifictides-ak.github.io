@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 70" role="img" aria-label="A Southeast Alaska bowpicker gillnetter with its net drum and a corkline of floats trailing astern">
+  <path d="M8 44 L86 44 L80 56 L14 56 Z" fill="#f4efe4" stroke="#365966" stroke-width="1.4"/>
+  <path d="M14 44 c4 -12 22 -12 26 0 Z" fill="#c9a24a" stroke="#6d604d" stroke-width="1"/>
+  <rect x="56" y="30" width="24" height="14" fill="#e9e1cf" stroke="#365966" stroke-width="1.2"/>
+  <rect x="61" y="34" width="6" height="5" fill="#5f8590"/><rect x="70" y="34" width="6" height="5" fill="#5f8590"/>
+  <line x1="68" y1="30" x2="68" y2="12" stroke="#4a4a46" stroke-width="1.6"/>
+  <path d="M0 58 C30 54 70 60 110 56" stroke="#5f8590" stroke-width="1.4" fill="none"/>
+  <g fill="#e07a2f"><circle cx="90" cy="54" r="2.2"/><circle cx="97" cy="53.4" r="2.2"/><circle cx="104" cy="53" r="2.2"/></g>
+</svg>

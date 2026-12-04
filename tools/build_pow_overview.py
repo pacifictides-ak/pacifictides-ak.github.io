@@ -281,6 +281,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       <h2 id="other-ports-heading">Nearby port pages</h2>
       <ul>
         <li><a href="craig-tides.html">Craig tides</a> (full port page with grids, haul-out and 70+ listings)</li>
+        <li><a href="point-baker-port-protection-tides.html">Point Baker &amp; Port Protection tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a> (across Clarence Strait by the Hollis ferry)</li>
         <li><a href="wrangell-tides.html">Wrangell tides</a></li>
         <li><a href="petersburg-tides.html">Petersburg tides</a></li>
@@ -507,7 +508,7 @@ compare = "\n".join([
       'City harbor <a href="tel:9073292233">907-329-2233</a>, VHF 16; 60 slips + 180&nbsp;ft transient, drive-down ramp', "None verified", "None verified", pc("coffman-cove"), "Road; floatplane"]),
  row(['<strong>Naukati Bay</strong>', st("9450817") + " Tuxekan + current PCT3456", "PKZ641", "CRGA2",
       'Public float, dock &amp; launch <a href="tel:9076294319">907-629-4319</a>', "None verified", "None verified", pc("naukati"), "Road; floatplane"]),
- row(['<strong>Point Baker &amp; Port Protection</strong>', st("9451095") + " + current SEA0604 Helm Rock", "PKZ035", "CDEA2",
+ row(['<a href="point-baker-port-protection-tides.html"><strong>Point Baker &amp; Port Protection</strong></a>', st("9451095") + " + current SEA0604 Helm Rock", "PKZ035", "CDEA2",
       'State floats: Point Baker (440&nbsp;ft; community association <a href="tel:9075592204">907-559-2204</a>), Port Protection (transient along main dock)', 'Wooden Wheel Cove Trading Post <a href="tel:9074892222">907-489-2222</a> (gas &amp; diesel, seasonal); Point Baker float fuel (seasonal)', "None verified", pc("point-baker", "port-protection"), "Boat or floatplane only; Labouchere Bay gravel ramp (108 road miles from Craig)"]),
 ])
 fuel = "\n".join([

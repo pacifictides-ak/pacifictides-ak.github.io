@@ -2,6 +2,33 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Point Baker & Port Protection, AK tide predictions & Helm Rock currents (Sumner Strait, north Prince of Wales Island)",
+      "path": "pages/point-baker-port-protection-tides.html",
+      "date_added": "2026-12-03",
+      "station": "9451095",
+      "currents": "SEA0604",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9451095",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=SEA0604_12",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz035.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz036.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C07_WEB.pdf",
+        "https://www.adfg.alaska.gov/static-sf/Region1/FishingStoryMap/Print/Harbors/Point%20Baker.pdf",
+        "https://www.adfg.alaska.gov/static-sf/Region1/FishingStoryMap/Print/Harbors/Port%20Protection.pdf",
+        "https://apps-afsc.fisheries.noaa.gov/REFM/Socioeconomics/Projects/communityprofiles/Point_Baker_Profile_2000_2010.pdf",
+        "https://apps-afsc.fisheries.noaa.gov/REFM/Socioeconomics/Projects/communityprofiles/Port_Protection_Profile_2000_2010.pdf",
+        "https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=KPB",
+        "https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=19P",
+        "https://taquanair.com/flights/",
+        "https://discoverpowisland.com/services-goods/groceries/",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/3/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=CDEA2",
+        "https://commons.wikimedia.org/wiki/File:FMIB_48496_Usual_Appearance_of_Bed_of_Alaria_in_Sumner_Strait.jpeg",
+        "https://commons.wikimedia.org/wiki/File:Alexander_archipelago_(Sumner_Strait).jpg"
+      ]
+    },
+    {
       "title": "Prince of Wales Island tides, currents & ports overview (Craig, Klawock, Hydaburg, Naukati Bay, Point Baker/Port Protection, Coffman Cove, Thorne Bay, Kasaan, Hollis)",
       "path": "pages/prince-of-wales-island-tides.html",
       "date_added": "2026-12-02",

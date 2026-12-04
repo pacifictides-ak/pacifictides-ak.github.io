@@ -1229,3 +1229,32 @@ body.port-pow table.currents td { font-size: 0.88rem; }
   body.port-pow .pow-mast { display: none; }
   body.port-pow .pow-callout, body.port-pow #local-directory { background-image: none; }
 }
+/* Point Baker & Port Protection (2026-12-03) — floating downtown, Helm Rock rips, gillnet fleet (original SVG artwork) */
+body.port-point-baker-port-protection .port-photo-pair__label { border-left: 3px solid #2f5d7c; }
+body.port-point-baker-port-protection .pbpp-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e8e5da url("assets/ports/point-baker-port-protection/pbpp-floating-downtown-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-point-baker-port-protection .pbpp-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #2f5d7c;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #eef2f1 url("assets/ports/point-baker-port-protection/pbpp-helm-rock.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-point-baker-port-protection #local-directory {
+  background-image: url("assets/ports/point-baker-port-protection/pbpp-gillnetter.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 110px auto;
+}
+body.port-point-baker-port-protection table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-point-baker-port-protection .pbpp-mast { display: none; }
+  body.port-point-baker-port-protection .pbpp-callout, body.port-point-baker-port-protection #local-directory { background-image: none; }
+}

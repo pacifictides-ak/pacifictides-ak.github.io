@@ -33,6 +33,7 @@ PORTS = [
  ("kake","9451528",["pkz034","pkz033","pkz035"],["FFIA2","PGXA2","CDEA2"]),
  ("port-alexander","9451054",["pkz033","pkz642"],["PLXA2","CDEA2","46084"]),
  ("baranof-warm-springs","9451625",["pkz032","pkz033"],["PGXA2","PCXA2","ITKA2"]),
+ ("point-baker-port-protection","9451095",["pkz035","pkz036"],["CDEA2","WGXA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -40,6 +41,8 @@ CURRENTS = {
  "kake": ("PCT3711", "Devils Elbow, Rocky Pass"),
  "port-alexander": ("PCT4061", "Cape Ommaney Light, 5 miles east of"),
  "baranof-warm-springs": ("PCT4081", "Point Gardner Light, 2 miles west of"),
+ # optional 3rd element = NOAA bin (SEA0604 has no bin 1; bin 12 is the API default, ~30 ft)
+ "point-baker-port-protection": ("SEA0604", "Helm Rock, Sumner Strait off Point Baker", "12"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
@@ -119,10 +122,12 @@ def tides(station):
         out.append("</tbody>\n</table>")
     out.append("    </section>")
     return "\n".join(out), len(preds)
-def currents(station, label):
+def currents(station, label, bin=None):
     b = start.strftime("%Y%m%d"); e = (start+datetime.timedelta(days=7)).strftime("%Y%m%d")
     u = (f"https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=currents_predictions&application=PacificTides"
-         f"&begin_date={b}&end_date={e}&station={station}&time_zone=lst_ldt&units=english&interval=MAX_SLACK&format=json")
+         f"&begin_date={b}&end_date={e}&station={station}&time_zone=lst_ldt&units=english&interval=MAX_SLACK&format=json"
+         + (f"&bin={bin}" if bin else ""))
+    lid = f"{station}_{bin or 1}"
     cp = json.loads(cached(u))["current_predictions"]["cp"]
     days = {}
     for p in cp:
@@ -135,7 +140,7 @@ def currents(station, label):
         days.setdefault(t.date(), []).append((kind, t, d))
     out = [f'<section class="current-tables" id="currents">',
            f'<h2>Tidal currents — {html.escape(label)} (NOAA {station})</h2>',
-           f'<p style="color:var(--muted);font-size:0.92rem;">Slack water and maximum flood/ebb from NOAA CO-OPS current predictions for station <a href="https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id={station}_1" rel="noopener">{station}</a> ({html.escape(label)}). Times local (AKST/AKDT). Predictions, not observations; wind and runoff change real currents. Not for navigation. Fetched {fetched}.</p>']
+           f'<p style="color:var(--muted);font-size:0.92rem;">Slack water and maximum flood/ebb from NOAA CO-OPS current predictions for station <a href="https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id={lid}" rel="noopener">{station}</a> ({html.escape(label)}). Times local (AKST/AKDT). Predictions, not observations; wind and runoff change real currents. Not for navigation. Fetched {fetched}.</p>']
     for dte in sorted(days)[:8]:
         out.append(f"<h3>{dte.strftime('%A, %B')} {dte.day}, {dte.year}</h3>")
         out.append('<table class="tides currents">\n<thead><tr><th>Event</th><th>Time (local)</th><th>Speed &amp; set</th></tr></thead>\n<tbody>')

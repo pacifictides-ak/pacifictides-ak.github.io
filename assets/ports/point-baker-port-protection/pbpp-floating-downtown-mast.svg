@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Stylized Point Baker and Port Protection: the long state float with its little floating store and saloon, gillnetters and trollers tied alongside, a Beaver floatplane on the seaplane float, Point Baker Light's diamond daymark on the outer island, and the swirls of Sumner Strait around Helm Rock beyond">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfcdd3"/><stop offset="1" stop-color="#e8e5da"/></linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f8590"/><stop offset="1" stop-color="#365966"/></linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#sky)"/>
+  <!-- distant Kupreanof / Zarembo ridges across Sumner Strait -->
+  <path d="M0 92 C120 70 220 78 330 64 C430 52 520 72 640 60 C760 48 860 70 980 58 C1080 50 1150 62 1200 58 L1200 120 L0 120 Z" fill="#9fb2b7"/>
+  <path d="M0 110 C160 96 300 104 470 94 C620 86 780 100 960 92 C1060 88 1140 96 1200 94 L1200 128 L0 128 Z" fill="#7f979d"/>
+  <rect y="124" width="1200" height="96" fill="url(#sea)"/>
+  <!-- tide-rip swirls off Helm Rock -->
+  <g fill="none" stroke="#d9e6e8" stroke-width="2" opacity="0.7">
+    <path d="M820 140 c14 -8 30 -2 28 10 c-2 10 -18 12 -24 4"/>
+    <path d="M880 150 c18 -10 38 -2 34 12 c-3 12 -22 13 -28 4"/>
+    <path d="M950 138 c12 -7 26 -1 24 9 c-2 8 -14 10 -19 3"/>
+    <path d="M760 152 c10 -6 22 0 20 8"/>
+  </g>
+  <!-- Helm Rock lighted buoy -->
+  <g transform="translate(905 132)"><rect x="-3" y="-14" width="6" height="14" fill="#2e7d32"/><circle cx="0" cy="-17" r="3" fill="#f2c94c"/></g>
+  <!-- outer island with Point Baker Light -->
+  <path d="M1010 126 C1040 104 1100 100 1150 112 C1180 118 1200 122 1200 126 Z" fill="#3e5b46"/>
+  <g fill="#2f4a37"><path d="M1060 110 l8 -22 l8 22 Z"/><path d="M1080 108 l9 -26 l9 26 Z"/><path d="M1104 110 l8 -20 l8 20 Z"/><path d="M1124 114 l7 -16 l7 16 Z"/></g>
+  <g stroke="#f4efe4" stroke-width="2"><line x1="1030" y1="120" x2="1034" y2="92"/><line x1="1042" y1="120" x2="1038" y2="92"/></g>
+  <path d="M1036 72 l10 11 l-10 11 l-10 -11 Z" fill="#c0392b"/><path d="M1036 78 l5 5 l-5 5 l-5 -5 Z" fill="#fff"/>
+  <!-- spruce shore on the left -->
+  <path d="M0 126 L0 70 C40 76 80 92 120 104 C160 114 200 122 240 126 Z" fill="#33513e"/>
+  <g fill="#284230"><path d="M14 92 l10 -34 l10 34 Z"/><path d="M40 98 l11 -38 l11 38 Z"/><path d="M70 106 l10 -30 l10 30 Z"/><path d="M98 112 l9 -26 l9 26 Z"/><path d="M128 118 l8 -22 l8 22 Z"/></g>
+  <!-- the long state float -->
+  <rect x="210" y="160" width="560" height="7" fill="#8a7a62"/>
+  <g fill="#6d604d"><rect x="240" y="167" width="6" height="5"/><rect x="360" y="167" width="6" height="5"/><rect x="480" y="167" width="6" height="5"/><rect x="600" y="167" width="6" height="5"/><rect x="720" y="167" width="6" height="5"/></g>
+  <!-- floating store / saloon on its barge -->
+  <rect x="300" y="150" width="110" height="10" fill="#5c5a52"/>
+  <rect x="312" y="118" width="86" height="32" fill="#b5553c"/>
+  <path d="M306 120 L355 100 L404 120 Z" fill="#4a4a46"/>
+  <rect x="326" y="128" width="14" height="10" fill="#f6e7b4"/><rect x="350" y="128" width="14" height="10" fill="#f6e7b4"/><rect x="374" y="128" width="14" height="22" fill="#3b2f25"/>
+  <!-- gillnetter -->
+  <g transform="translate(450 148)"><path d="M0 12 L86 12 L78 24 L6 24 Z" fill="#f4efe4"/><rect x="14" y="0" width="22" height="12" fill="#e9e1cf"/><rect x="18" y="3" width="6" height="5" fill="#5f8590"/><path d="M50 12 c6 -10 20 -10 26 0 Z" fill="#c9a24a"/><line x1="24" y1="0" x2="24" y2="-22" stroke="#4a4a46" stroke-width="2"/></g>
+  <!-- troller with poles spread -->
+  <g transform="translate(560 146)"><path d="M0 14 L80 14 L72 26 L6 26 Z" fill="#2f5d7c"/><rect x="40" y="2" width="22" height="12" fill="#e9e1cf"/><line x1="46" y1="2" x2="46" y2="-30" stroke="#4a4a46" stroke-width="2"/><line x1="46" y1="-26" x2="0" y2="-6" stroke="#4a4a46" stroke-width="1.6"/><line x1="46" y1="-26" x2="96" y2="-4" stroke="#4a4a46" stroke-width="1.6"/></g>
+  <!-- Beaver floatplane at the seaplane float -->
+  <g transform="translate(680 136)"><rect x="0" y="22" width="70" height="4" fill="#4a4a46"/><path d="M8 10 L58 10 L66 16 L58 20 L8 20 L2 15 Z" fill="#f2c94c"/><rect x="-4" y="6" width="78" height="4" fill="#d4a93a"/><path d="M58 10 L70 2 L72 10 Z" fill="#d4a93a"/><line x1="14" y1="20" x2="10" y2="24" stroke="#4a4a46" stroke-width="2"/><line x1="48" y1="20" x2="52" y2="24" stroke="#4a4a46" stroke-width="2"/></g>
+  <text x="1180" y="210" font-family="Georgia, serif" font-size="13" fill="#e8e5da" text-anchor="end" opacity="0.9">Point Baker · Port Protection · Sumner Strait</text>
+</svg>
