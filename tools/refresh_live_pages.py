@@ -34,6 +34,7 @@ PORTS = [
  ("port-alexander","9451054",["pkz033","pkz642"],["PLXA2","CDEA2","46084"]),
  ("baranof-warm-springs","9451625",["pkz032","pkz033"],["PGXA2","PCXA2","ITKA2"]),
  ("point-baker-port-protection","9451095",["pkz035","pkz036"],["CDEA2","WGXA2"]),
+ ("thorne-bay","9450625",["pkz036","pkz035"],["SPXA2","GIXA2","CRGA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -43,6 +44,7 @@ CURRENTS = {
  "baranof-warm-springs": ("PCT4081", "Point Gardner Light, 2 miles west of"),
  # optional 3rd element = NOAA bin (SEA0604 has no bin 1; bin 12 is the API default, ~30 ft)
  "point-baker-port-protection": ("SEA0604", "Helm Rock, Sumner Strait off Point Baker", "12"),
+ "thorne-bay": ("PCT3026", "Narrow Point, Clarence Strait"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {

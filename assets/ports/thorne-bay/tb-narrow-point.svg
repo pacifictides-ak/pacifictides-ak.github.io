@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48" role="img" aria-label="Narrow Point light with its red-and-white diamond daymark, and Clarence Strait current arrows: flood toward 330 degrees, ebb toward 150 degrees">
+  <rect width="72" height="48" rx="6" fill="#335a52"/>
+  <g fill="none" stroke="#cfe0da" stroke-width="1.2" opacity="0.8"><path d="M6 40 q6 -4 12 0 t12 0"/><path d="M42 42 q6 -4 12 0 t12 0"/></g>
+  <line x1="36" y1="40" x2="36" y2="18" stroke="#e8e8e8" stroke-width="1.6"/>
+  <path d="M36 12 l6 7 l-6 7 l-6 -7 Z" fill="#c62828" stroke="#f4efe4" stroke-width="1.4"/>
+  <circle cx="36" cy="9" r="2.2" fill="#fff3b0"/>
+  <g stroke="#f2c94c" stroke-width="1.6" fill="#f2c94c"><line x1="22" y1="30" x2="14" y2="16"/><path d="M13 13.5 l-1.2 5.4 l4.6 -2.2 Z"/></g>
+  <g stroke="#f4efe4" stroke-width="1.6" fill="#f4efe4"><line x1="50" y1="18" x2="58" y2="32"/><path d="M59.2 34.5 l1.2 -5.4 l-4.6 2.2 Z"/></g>
+  <text x="3" y="9" font-family="sans-serif" font-size="6.5" fill="#f2c94c">F 330°</text>
+  <text x="46" y="9" font-family="sans-serif" font-size="6.5" fill="#f4efe4">E 150°</text>
+</svg>

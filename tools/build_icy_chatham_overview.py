@@ -482,6 +482,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="baranof-warm-springs-tides.html">Baranof Warm Springs tides</a></li>
         <li><a href="prince-of-wales-island-tides.html">Prince of Wales Island tides (9-station overview)</a></li>
         <li><a href="point-baker-port-protection-tides.html">Point Baker &amp; Port Protection tides</a></li>
+        <li><a href="thorne-bay-tides.html">Thorne Bay tides</a></li>
         <li><a href="port-alexander-tides.html">Port Alexander tides</a></li>
       </ul>
       <h2>Other Alaska ports</h2>

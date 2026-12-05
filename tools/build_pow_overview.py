@@ -282,6 +282,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       <ul>
         <li><a href="craig-tides.html">Craig tides</a> (full port page with grids, haul-out and 70+ listings)</li>
         <li><a href="point-baker-port-protection-tides.html">Point Baker &amp; Port Protection tides</a></li>
+        <li><a href="thorne-bay-tides.html">Thorne Bay tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a> (across Clarence Strait by the Hollis ferry)</li>
         <li><a href="wrangell-tides.html">Wrangell tides</a></li>
         <li><a href="petersburg-tides.html">Petersburg tides</a></li>
@@ -502,7 +503,7 @@ compare = "\n".join([
       "Small public floats; Inter-Island Ferry terminal in Clark Bay", "None verified", "None verified", pc("hollis"), "IFA ferry to Ketchikan; road; floatplane dock"]),
  row(['<strong>Kasaan</strong>', st("9450581"), "PKZ036", "SPXA2",
       'City of Kasaan <a href="tel:9075422212">907-542-2212</a>; public floats + floating breakwater', 'Limited, by schedule &mdash; call <a href="tel:9075422212">907-542-2212</a>', "None verified", pc("kasaan"), "17-mi gravel road; seaplane base"]),
- row(['<strong>Thorne Bay</strong>', st("9450625") + " Lindeman Cove", "PKZ036", "SPXA2",
+ row(['<a href="thorne-bay-tides.html"><strong>Thorne Bay</strong></a>', st("9450625") + " Lindeman Cove", "PKZ036", "SPXA2",
       'Harbormaster <a href="tel:9072040815">907-204-0815</a> (City Hall 907-828-3380), VHF 16; Main Harbor + Davidson Landing', "City fuel dock, diesel &amp; gas, regular hours", "Tidal grid; boat launch", pc("thorne-bay"), "Road; floatplane"]),
  row(['<strong>Coffman Cove</strong>', st("9450906") + " Beck Island", "PKZ036", "SPXA2 · CDEA2",
       'City harbor <a href="tel:9073292233">907-329-2233</a>, VHF 16; 60 slips + 180&nbsp;ft transient, drive-down ramp', "None verified", "None verified", pc("coffman-cove"), "Road; floatplane"]),

@@ -2,6 +2,31 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Thorne Bay, AK tide predictions & Narrow Point currents (Clarence Strait, east Prince of Wales Island)",
+      "path": "pages/thorne-bay-tides.html",
+      "date_added": "2026-12-04",
+      "station": "9450625",
+      "currents": "PCT3026",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9450625",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PCT3026_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz036.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz035.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C05_WEB.pdf",
+        "https://www.thornebay-ak.gov/1215/Harbor-Department",
+        "https://apps-afsc.fisheries.noaa.gov/REFM/Socioeconomics/Projects/communityprofiles/Thorne_Bay_Profile_2000_2010.pdf",
+        "https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=KTB",
+        "https://discoverpowisland.com/local-business/",
+        "https://searhc.org/facilities/thorne-bay-health-center/",
+        "https://samsontug.com/contact/",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/1110/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=SPXA2",
+        "https://commons.wikimedia.org/wiki/File:FMIB_38741_Salmon_Saltery_on_Thorn_Bay.jpeg",
+        "https://commons.wikimedia.org/wiki/File:20240524-SandyBeach-POW-0001_(54091323619).jpg"
+      ]
+    },
+    {
       "title": "Point Baker & Port Protection, AK tide predictions & Helm Rock currents (Sumner Strait, north Prince of Wales Island)",
       "path": "pages/point-baker-port-protection-tides.html",
       "date_added": "2026-12-03",

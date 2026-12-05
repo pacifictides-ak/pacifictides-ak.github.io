@@ -1258,3 +1258,32 @@ body.port-point-baker-port-protection table.currents td:last-child { white-space
   body.port-point-baker-port-protection .pbpp-mast { display: none; }
   body.port-point-baker-port-protection .pbpp-callout, body.port-point-baker-port-protection #local-directory { background-image: none; }
 }
+/* Thorne Bay (2026-12-04) — log-camp heritage, Narrow Point light, boomed log raft (original SVG artwork) */
+body.port-thorne-bay .port-photo-pair__label { border-left: 3px solid #8a5a2b; }
+body.port-thorne-bay .tb-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e6ebe4 url("assets/ports/thorne-bay/tb-log-camp-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-thorne-bay .tb-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #8a5a2b;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #f2efe7 url("assets/ports/thorne-bay/tb-narrow-point.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-thorne-bay #local-directory {
+  background-image: url("assets/ports/thorne-bay/tb-log-raft.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 110px auto;
+}
+body.port-thorne-bay table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-thorne-bay .tb-mast { display: none; }
+  body.port-thorne-bay .tb-callout, body.port-thorne-bay #local-directory { background-image: none; }
+}
