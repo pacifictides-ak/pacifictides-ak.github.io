@@ -35,6 +35,7 @@ PORTS = [
  ("baranof-warm-springs","9451625",["pkz032","pkz033"],["PGXA2","PCXA2","ITKA2"]),
  ("point-baker-port-protection","9451095",["pkz035","pkz036"],["CDEA2","WGXA2"]),
  ("thorne-bay","9450625",["pkz036","pkz035"],["SPXA2","GIXA2","CRGA2"]),
+ ("hydaburg","9450364",["pkz641","pkz036"],["CRGA2","46145","46205"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -45,6 +46,7 @@ CURRENTS = {
  # optional 3rd element = NOAA bin (SEA0604 has no bin 1; bin 12 is the API default, ~30 ft)
  "point-baker-port-protection": ("SEA0604", "Helm Rock, Sumner Strait off Point Baker", "12"),
  "thorne-bay": ("PCT3026", "Narrow Point, Clarence Strait"),
+ "hydaburg": ("PCT3256", "Sukkwan Narrows"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
@@ -94,6 +96,7 @@ BUOY_NAMES = {
  "NKXA2": "Naked Island (NKXA2, Marine Exchange of Alaska, east end of Icy Strait, about 18 NM ENE)",
  "PGXA2": "Point Gardner (PGXA2, Marine Exchange of Alaska, south tip of Admiralty Island)",
  "FFIA2": "Five Fingers (FFIA2, NDBC station at Five Finger Light, Frederick Sound)",
+ "46205": "West Dixon Entrance buoy (46205, Environment and Climate Change Canada, off Haida Gwaii)",
  "PLXA2": "Port Alexander (PLXA2, NOAA 9451054 water-level station in the harbor)",
 }
 def get(url):

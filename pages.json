@@ -2,6 +2,31 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Hydaburg, AK tide predictions & Sukkwan Narrows currents (Sukkwan Strait, southwest Prince of Wales Island)",
+      "path": "pages/hydaburg-tides.html",
+      "date_added": "2026-12-05",
+      "station": "9450364",
+      "currents": "PCT3256",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9450364",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PCT3256_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz641.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz036.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C06_WEB.pdf",
+        "https://www.akml.org/wp-content/uploads/2026/01/hydaburg.pdf",
+        "https://apps-afsc.fisheries.noaa.gov/REFM/Socioeconomics/Projects/communityprofiles/Hydaburg_Profile_2000_2010.pdf",
+        "https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=HYG",
+        "https://www.fisheries.noaa.gov/sites/default/files/akro/26fppplant.csv",
+        "https://discoverpowisland.com/wp-content/uploads/guide-2025-web-3.pdf",
+        "https://searhc.org/facilities/alma-cook-health-center/",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/104/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=CRGA2",
+        "https://commons.wikimedia.org/wiki/File:Hydaburg_from_the_water,_ca_1915_(THWAITES_375).jpeg",
+        "https://commons.wikimedia.org/wiki/File:Hydaburg_Totems_(5472479541).jpg"
+      ]
+    },
+    {
       "title": "Thorne Bay, AK tide predictions & Narrow Point currents (Clarence Strait, east Prince of Wales Island)",
       "path": "pages/thorne-bay-tides.html",
       "date_added": "2026-12-04",

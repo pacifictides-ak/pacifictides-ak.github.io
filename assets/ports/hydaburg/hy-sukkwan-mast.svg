@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" role="img" aria-label="Stylized Hydaburg: forested Sukkwan Island across Sukkwan Narrows, a row of carved cedar poles in the totem park above the shore, the T-shaped City Pier with a seaplane float, the small-boat basin with trollers, a Haida-style canoe on the water, and Sukkwan Narrows light with its red-and-white diamond daymark">
+  <defs>
+    <linearGradient id="hsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9d7df"/><stop offset="1" stop-color="#eef0ea"/></linearGradient>
+    <linearGradient id="hsea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f7d8e"/><stop offset="1" stop-color="#22495a"/></linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#hsky)"/>
+  <!-- distant Dall / Long Island ridges -->
+  <path d="M0 116 L90 98 L170 108 L260 86 L350 104 L440 90 L520 106 L600 94 L690 108 L780 88 L870 104 L960 92 L1050 106 L1130 96 L1200 104 L1200 148 L0 148 Z" fill="#8ea69b"/>
+  <!-- Sukkwan Island across the narrows (right) -->
+  <path d="M700 140 L740 120 L800 112 L880 118 L960 108 L1040 116 L1120 110 L1200 118 L1200 146 L700 146 Z" fill="#3c5f4f"/>
+  <g fill="#2a4639">
+    <path d="M760 140 l8 -24 l8 24 Z"/><path d="M800 140 l9 -30 l9 30 Z"/><path d="M846 140 l7 -22 l7 22 Z"/><path d="M900 140 l9 -28 l9 28 Z"/>
+    <path d="M950 140 l8 -26 l8 26 Z"/><path d="M1000 140 l9 -32 l9 32 Z"/><path d="M1060 140 l8 -24 l8 24 Z"/><path d="M1120 140 l9 -30 l9 30 Z"/><path d="M1170 140 l8 -26 l8 26 Z"/>
+  </g>
+  <!-- Hydaburg shore (left) -->
+  <path d="M0 128 L120 120 L260 124 L420 118 L560 126 L640 136 L640 146 L0 146 Z" fill="#4c6d58"/>
+  <g fill="#2f4c3d"><path d="M20 126 l8 -28 l8 28 Z"/><path d="M52 126 l9 -34 l9 34 Z"/><path d="M500 124 l8 -26 l8 26 Z"/><path d="M536 126 l9 -30 l9 30 Z"/><path d="M574 130 l7 -22 l7 22 Z"/></g>
+  <!-- houses -->
+  <g stroke="#3b3b3b" stroke-width="1.2"><rect x="300" y="110" width="30" height="16" fill="#e7dcc6"/><path d="M296 110 l19 -10 l19 10 Z" fill="#7a3b2e"/><rect x="345" y="112" width="26" height="14" fill="#d5e0e6"/><path d="M341 112 l17 -9 l17 9 Z" fill="#35576b"/><rect x="386" y="110" width="34" height="16" fill="#efe6d2"/><path d="M382 110 l21 -10 l21 10 Z" fill="#7a3b2e"/><rect x="434" y="113" width="24" height="13" fill="#e1d2b4"/><path d="M430 113 l16 -8 l16 8 Z" fill="#46604f"/></g>
+  <!-- totem park: carved poles (simple stacked forms, not copies of any specific pole) -->
+  <g stroke="#4a2f1c" stroke-width="1.4">
+    <rect x="120" y="58" width="12" height="66" fill="#9c6b43"/><rect x="117" y="64" width="18" height="10" rx="3" fill="#b5835a"/><rect x="117" y="84" width="18" height="12" rx="3" fill="#b5835a"/><rect x="117" y="104" width="18" height="12" rx="3" fill="#b5835a"/>
+    <path d="M114 58 l12 -10 l12 10 Z" fill="#b5835a"/>
+    <rect x="160" y="44" width="13" height="80" fill="#8d5f3b"/><rect x="157" y="52" width="19" height="12" rx="3" fill="#a97a50"/><rect x="157" y="74" width="19" height="12" rx="3" fill="#a97a50"/><rect x="157" y="96" width="19" height="12" rx="3" fill="#a97a50"/>
+    <path d="M150 50 l16 -6 l16 6 l-16 4 Z" fill="#a97a50"/>
+    <rect x="202" y="64" width="11" height="60" fill="#9c6b43"/><rect x="199" y="70" width="17" height="10" rx="3" fill="#b5835a"/><rect x="199" y="90" width="17" height="10" rx="3" fill="#b5835a"/>
+    <rect x="240" y="52" width="12" height="72" fill="#8d5f3b"/><rect x="237" y="60" width="18" height="11" rx="3" fill="#a97a50"/><rect x="237" y="82" width="18" height="11" rx="3" fill="#a97a50"/><rect x="237" y="104" width="18" height="11" rx="3" fill="#a97a50"/>
+  </g>
+  <g fill="#1f1f1f"><circle cx="122" cy="69" r="1.6"/><circle cx="130" cy="69" r="1.6"/><circle cx="163" cy="58" r="1.6"/><circle cx="171" cy="58" r="1.6"/><circle cx="204" cy="75" r="1.5"/><circle cx="211" cy="75" r="1.5"/><circle cx="242" cy="65" r="1.6"/><circle cx="250" cy="65" r="1.6"/></g>
+  <g fill="#c0392b"><rect x="120" y="88" width="12" height="3"/><rect x="160" y="78" width="13" height="3"/><rect x="240" y="86" width="12" height="3"/></g>
+  <!-- sea -->
+  <rect y="146" width="1200" height="74" fill="url(#hsea)"/>
+  <g stroke="#a8c4cd" stroke-width="2" fill="none" opacity="0.55"><path d="M30 176 q20 -6 40 0 t40 0"/><path d="M560 200 q20 -6 40 0 t40 0"/><path d="M1000 186 q20 -6 40 0 t40 0"/></g>
+  <!-- City Pier (T-shaped) + seaplane float -->
+  <rect x="300" y="146" width="10" height="26" fill="#6b5a44"/><rect x="262" y="170" width="86" height="9" fill="#7d6a50" stroke="#4a3b2a" stroke-width="1"/>
+  <g fill="#4a3b2a"><rect x="266" y="179" width="3" height="12"/><rect x="290" y="179" width="3" height="12"/><rect x="316" y="179" width="3" height="12"/><rect x="342" y="179" width="3" height="12"/></g>
+  <rect x="226" y="160" width="40" height="5" fill="#d9d2c0" stroke="#4a3b2a" stroke-width="0.8"/>
+  <g transform="translate(232 146)"><path d="M0 12 l30 0 l4 -3 l-4 -3 l-30 0 Z" fill="#f2c230" stroke="#3b3b3b" stroke-width="1"/><rect x="8" y="0" width="16" height="2.5" fill="#f2c230" stroke="#3b3b3b" stroke-width="0.8"/><line x1="6" y1="12" x2="4" y2="16" stroke="#3b3b3b" stroke-width="1"/><line x1="24" y1="12" x2="26" y2="16" stroke="#3b3b3b" stroke-width="1"/></g>
+  <!-- small-boat basin floats + trollers -->
+  <rect x="420" y="168" width="170" height="5" fill="#d9d2c0" stroke="#4a3b2a" stroke-width="0.8"/>
+  <g stroke="#4a3b2a" stroke-width="0.8" fill="#d9d2c0"><rect x="440" y="173" width="4" height="16"/><rect x="480" y="173" width="4" height="16"/><rect x="520" y="173" width="4" height="16"/><rect x="560" y="173" width="4" height="16"/></g>
+  <g stroke="#2b2b2b" stroke-width="1.1">
+    <path d="M446 166 q2 6 10 6 l26 0 l4 -8 Z" fill="#f4f1ea"/><rect x="466" y="156" width="10" height="8" fill="#2f5d7c"/><line x1="458" y1="164" x2="452" y2="132"/><line x1="458" y1="164" x2="468" y2="134"/>
+    <path d="M526 166 q2 6 10 6 l24 0 l4 -8 Z" fill="#b8342b"/><rect x="544" y="157" width="9" height="7" fill="#f4f1ea"/><line x1="536" y1="164" x2="530" y2="136"/><line x1="536" y1="164" x2="546" y2="138"/>
+  </g>
+  <!-- canoe (simple high-prowed silhouette) -->
+  <path d="M640 194 q30 10 120 6 q22 -2 34 -18 l-6 0 q-8 10 -28 10 l-110 0 q-8 -6 -14 -14 l-6 0 q2 10 10 16 Z" fill="#2b2b2b"/>
+  <path d="M652 190 q60 6 128 2" stroke="#c0392b" stroke-width="2" fill="none"/>
+  <g stroke="#2b2b2b" stroke-width="2"><line x1="690" y1="192" x2="684" y2="176"/><line x1="720" y1="192" x2="714" y2="176"/><line x1="750" y1="191" x2="744" y2="175"/></g>
+  <!-- Sukkwan Narrows light: skeleton tower + red/white diamond daymark -->
+  <g transform="translate(1110 98)">
+    <g stroke="#e8e8e8" stroke-width="1.6" fill="none"><path d="M-8 44 L0 6 L8 44"/><line x1="-6" y1="32" x2="6" y2="32"/><line x1="-4" y1="20" x2="4" y2="20"/></g>
+    <path d="M0 -10 l9 10 l-9 10 l-9 -10 Z" fill="#c62828" stroke="#f4efe4" stroke-width="2"/>
+    <path d="M0 -4 l3.5 4 l-3.5 4 l-3.5 -4 Z" fill="#f4efe4"/>
+    <circle cx="0" cy="-15" r="3" fill="#fff3b0"/>
+  </g>
+</svg>

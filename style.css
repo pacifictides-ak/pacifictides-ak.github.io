@@ -1287,3 +1287,32 @@ body.port-thorne-bay table.currents td:last-child { white-space: nowrap; }
   body.port-thorne-bay .tb-mast { display: none; }
   body.port-thorne-bay .tb-callout, body.port-thorne-bay #local-directory { background-image: none; }
 }
+/* Hydaburg (2026-12-05) — Sukkwan Narrows, carved poles, City Pier, troller & canoe (original SVG artwork) */
+body.port-hydaburg .port-photo-pair__label { border-left: 3px solid #b8342b; }
+body.port-hydaburg .hy-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e3e9e6 url("assets/ports/hydaburg/hy-sukkwan-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-hydaburg .hy-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #b8342b;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #f3efe8 url("assets/ports/hydaburg/hy-narrows-light.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-hydaburg #local-directory {
+  background-image: url("assets/ports/hydaburg/hy-troller-canoe.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 110px auto;
+}
+body.port-hydaburg table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-hydaburg .hy-mast { display: none; }
+  body.port-hydaburg .hy-callout, body.port-hydaburg #local-directory { background-image: none; }
+}

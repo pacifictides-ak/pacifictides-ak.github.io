@@ -151,8 +151,8 @@ TEMPLATE = r"""<!DOCTYPE html>
       then a <strong>{BB_H}</strong> low at <strong>{BB_T}</strong>, about <strong>{BD}&nbsp;ft</strong>. The smallest maximum swing is at {SK} ({SD}&nbsp;ft).{dl_txt}</p>
       <p><strong>Currents:</strong> the strongest predicted current in the next eight days is {STRONG}. All six: {cur_line}.
       Time Sukkwan Narrows, Klawock Narrows and Tuxekan Passage for slack (tables below); Clarence and Sumner straits build steep seas when wind runs against the tide.</p>
-      <p><strong>Fuel is the planning constraint.</strong> We could verify marine fuel only at Craig, Thorne Bay, Kasaan (by schedule), Port Protection and Point Baker (seasonal) &mdash;
-      none at Klawock, Hydaburg, Hollis, Coffman Cove or Naukati Bay. See the <a href="#pow-fuel">fuel table</a>. Craig&rsquo;s 52-ft trailer is the only verified haul-out on the island.{warn_txt}</p>
+      <p><strong>Fuel is the planning constraint.</strong> We could verify marine fuel only at Craig, Thorne Bay, Kasaan (by schedule), Hydaburg (City Pier, summer only), Port Protection and Point Baker (seasonal) &mdash;
+      none at Klawock, Hollis, Coffman Cove or Naukati Bay. See the <a href="#pow-fuel">fuel table</a>. Craig&rsquo;s 52-ft trailer is the only verified haul-out on the island.{warn_txt}</p>
       <p style="color:var(--muted);font-size:0.9rem;">Computed from NOAA CO-OPS tide predictions ({STATIONS}) and current predictions ({cur_names}), {start} onward, plus NWS coastal waters forecast text, fetched {fetched}. Not for navigation.</p>
     </section>
 
@@ -283,6 +283,7 @@ TEMPLATE = r"""<!DOCTYPE html>
         <li><a href="craig-tides.html">Craig tides</a> (full port page with grids, haul-out and 70+ listings)</li>
         <li><a href="point-baker-port-protection-tides.html">Point Baker &amp; Port Protection tides</a></li>
         <li><a href="thorne-bay-tides.html">Thorne Bay tides</a></li>
+        <li><a href="hydaburg-tides.html">Hydaburg tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a> (across Clarence Strait by the Hollis ferry)</li>
         <li><a href="wrangell-tides.html">Wrangell tides</a></li>
         <li><a href="petersburg-tides.html">Petersburg tides</a></li>
@@ -497,8 +498,8 @@ compare = "\n".join([
       'Petro Marine (Petro 49) <a href="tel:9078263296">907-826-3296</a>', "City Brownell trailer (about 52&nbsp;ft / 50 tons) + tidal grids", pc("craig"), "Road; Craig seaplane base; Klawock airport 7 mi"]),
  row(['<strong>Klawock</strong>', st("9450618") + " Shinaku Inlet", "PKZ641", "CRGA2",
       'City of Klawock harbormaster <a href="tel:9077552261">907-755-2261</a>; float moorage', "No marine fuel dock verified (use Craig)", "Boat grid", pc("klawock"), "Road; Klawock Airport (AKW, 5,000-ft paved)"]),
- row(['<strong>Hydaburg</strong>', st("9450364") + " Sukkwan Strait + current PCT3256", "PKZ641", "CRGA2 · 46205",
-      'City of Hydaburg <a href="tel:9072853761">907-285-3761</a>; state floats + City Pier, breakwater float', "No fuel dock verified", "None verified (use Craig)", pc("hydaburg"), "Road (Hydaburg Hwy); floatplane"]),
+ row(['<a href="hydaburg-tides.html"><strong>Hydaburg</strong></a>', st("9450364") + " Sukkwan Strait + current PCT3256", "PKZ641", "CRGA2 · 46205",
+      'City of Hydaburg <a href="tel:9072853761">907-285-3761</a>; state floats (about 160 berths) + City Pier, breakwater float', "Summer only at the City Pier (Coast Pilot)", "100 &times; 39-ft tidal grid (use Craig for haul-out)", pc("hydaburg"), "Road (Hydaburg Hwy); floatplane"]),
  row(['<strong>Hollis</strong>', st("9450544") + " Kasaan Bay", "PKZ036", "SPXA2",
       "Small public floats; Inter-Island Ferry terminal in Clark Bay", "None verified", "None verified", pc("hollis"), "IFA ferry to Ketchikan; road; floatplane dock"]),
  row(['<strong>Kasaan</strong>', st("9450581"), "PKZ036", "SPXA2",
@@ -518,7 +519,8 @@ fuel = "\n".join([
  row(["Kasaan", "City of Kasaan", "Limited; call 907-542-2212 for scheduled times", '<a href="https://www.princeofwalescoc.org/" rel="noopener">POW Chamber visitor guide</a>']),
  row(["Port Protection", "Wooden Wheel Cove Trading Post", "Gas &amp; diesel on the float; seasonal &mdash; call 907-489-2222", '<a href="https://www.adfg.alaska.gov/static-sf/Region1/FishingStoryMap/Print/Harbors/Port%20Protection.pdf" rel="noopener">ADF&amp;G harbor sheet</a>']),
  row(["Point Baker", "Fuel sales on the state float", "Seasonal; Point Baker Community Association 907-559-2204", '<a href="https://www.adfg.alaska.gov/static-sf/Region1/FishingStoryMap/Print/Harbors/Point%20Baker.pdf" rel="noopener">ADF&amp;G harbor sheet</a>']),
- row(["Klawock, Hydaburg, Hollis, Coffman Cove, Naukati Bay", "No marine fuel dock verified", "Plan to fuel in Craig or Thorne Bay", "&mdash;"]),
+ row(['<a href="hydaburg-tides.html">Hydaburg</a>', "City of Hydaburg Pier", "Gasoline &amp; diesel during the summer only; confirm with City Hall 907-285-3761", '<a href="https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C06_WEB.pdf" rel="noopener">NOAA Coast Pilot 8 ch. 6</a>']),
+ row(["Klawock, Hollis, Coffman Cove, Naukati Bay", "No marine fuel dock verified", "Plan to fuel in Craig or Thorne Bay", "&mdash;"]),
 ])
 cams = [(159, "Craig", "Craig waterfront and Bucareli Bay approaches"), (25, "Klawock", "four views from Klawock Airport over Klawock Inlet"),
         (104, "Hydaburg", "Sukkwan Strait and the town"), (1110, "Thorne Bay", "four-camera visual weather station over the bay"),

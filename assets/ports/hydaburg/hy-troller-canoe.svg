@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 60" role="img" aria-label="A salmon troller with its poles out and a high-prowed canoe, for the Hydaburg troll fleet and Haida canoe tradition">
+  <g stroke="#2b2b2b" stroke-width="1.2">
+    <path d="M8 30 q2 8 12 8 l40 0 l6 -12 Z" fill="#f4f1ea"/>
+    <rect x="34" y="16" width="14" height="10" fill="#2f5d7c"/>
+    <line x1="24" y1="27" x2="6" y2="2"/><line x1="24" y1="27" x2="44" y2="2"/>
+  </g>
+  <g stroke="#7a7a7a" stroke-width="0.6"><line x1="6" y1="2" x2="2" y2="38"/><line x1="44" y1="2" x2="50" y2="38"/></g>
+  <path d="M56 50 q14 6 40 4 q8 -1 12 -10 l-3 0 q-3 6 -11 6 l-36 0 q-3 -3 -6 -8 l-3 0 q1 6 7 8 Z" fill="#2b2b2b"/>
+  <path d="M60 49 q20 3 42 1" stroke="#c0392b" stroke-width="1.4" fill="none"/>
+  <g stroke="#7aa0ad" stroke-width="1.3" fill="none"><path d="M2 58 q8 -4 16 0 t16 0 t16 0 t16 0 t16 0 t16 0"/></g>
+</svg>
