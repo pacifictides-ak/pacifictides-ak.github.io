@@ -1316,3 +1316,32 @@ body.port-hydaburg table.currents td:last-child { white-space: nowrap; }
   body.port-hydaburg .hy-mast { display: none; }
   body.port-hydaburg .hy-callout, body.port-hydaburg #local-directory { background-image: none; }
 }
+/* Coffman Cove (2026-12-06) — Clarence Strait, Beck Island light, whale, harbor floats & log-camp pilings (original SVG artwork) */
+body.port-coffman-cove .port-photo-pair__label { border-left: 3px solid #2f6f86; }
+body.port-coffman-cove .cc-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e3e9ec url("assets/ports/coffman-cove/cc-clarence-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-coffman-cove .cc-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #2f6f86;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #eef3f1 url("assets/ports/coffman-cove/cc-beck-light.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-coffman-cove #local-directory {
+  background-image: url("assets/ports/coffman-cove/cc-skiff-whale.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 110px auto;
+}
+body.port-coffman-cove table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-coffman-cove .cc-mast { display: none; }
+  body.port-coffman-cove .cc-callout, body.port-coffman-cove #local-directory { background-image: none; }
+}

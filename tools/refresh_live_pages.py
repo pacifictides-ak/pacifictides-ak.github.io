@@ -36,6 +36,7 @@ PORTS = [
  ("point-baker-port-protection","9451095",["pkz035","pkz036"],["CDEA2","WGXA2"]),
  ("thorne-bay","9450625",["pkz036","pkz035"],["SPXA2","GIXA2","CRGA2"]),
  ("hydaburg","9450364",["pkz641","pkz036"],["CRGA2","46145","46205"]),
+ ("coffman-cove","9450906",["pkz036","pkz035"],["SPXA2","WGXA2","CDEA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -47,6 +48,7 @@ CURRENTS = {
  "point-baker-port-protection": ("SEA0604", "Helm Rock, Sumner Strait off Point Baker", "12"),
  "thorne-bay": ("PCT3026", "Narrow Point, Clarence Strait"),
  "hydaburg": ("PCT3256", "Sukkwan Narrows"),
+ "coffman-cove": ("PCT3036", "Lincoln Rock Light, 1 mile west from"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 60" role="img" aria-label="A rental skiff with an outboard and downrigger, and a humpback whale tail, for Coffman Cove's self-guided fishing and whale watching">
+  <g stroke="#2b2b2b" stroke-width="1.2">
+    <path d="M6 34 l44 0 l-6 9 l-34 0 Z" fill="#f4f1ea"/>
+    <rect x="4" y="28" width="5" height="9" fill="#3d3d3d"/>
+    <line x1="40" y1="34" x2="52" y2="22"/>
+  </g>
+  <line x1="52" y1="22" x2="54" y2="46" stroke="#7a7a7a" stroke-width="0.6"/>
+  <circle cx="54" cy="47" r="1.5" fill="#7a7a7a"/>
+  <path d="M84 40 q-2 -10 -12 -16 q8 2 14 8 q6 -6 14 -8 q-10 6 -12 16 Z" fill="#1d3340"/>
+  <rect x="84" y="38" width="3" height="10" fill="#1d3340"/>
+  <g stroke="#7aa0ad" stroke-width="1.3" fill="none"><path d="M2 54 q8 -4 16 0 t16 0 t16 0 t16 0 t16 0 t16 0"/></g>
+</svg>

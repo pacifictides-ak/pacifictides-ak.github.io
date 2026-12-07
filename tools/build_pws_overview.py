@@ -413,6 +413,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="point-baker-port-protection-tides.html">Point Baker &amp; Port Protection tides</a></li>
         <li><a href="thorne-bay-tides.html">Thorne Bay tides</a></li>
         <li><a href="hydaburg-tides.html">Hydaburg tides</a></li>
+        <li><a href="coffman-cove-tides.html">Coffman Cove tides</a></li>
         <li><a href="port-alexander-tides.html">Port Alexander tides</a></li>
         <li><a href="tenakee-springs-tides.html">Tenakee Springs tides</a></li>
         <li><a href="gustavus-tides.html">Gustavus tides</a></li>

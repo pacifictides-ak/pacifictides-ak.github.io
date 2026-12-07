@@ -2,6 +2,32 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Coffman Cove, AK tide predictions & Lincoln Rock currents (upper Clarence Strait, northeast Prince of Wales Island)",
+      "path": "pages/coffman-cove-tides.html",
+      "date_added": "2026-12-06",
+      "station": "9450906",
+      "currents": "PCT3036",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9450906",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PCT3036_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz036.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz035.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C05_WEB.pdf",
+        "https://www.akml.org/wp-content/uploads/2026/01/coffman-cove.pdf",
+        "https://www.ccalaska.com/harbor",
+        "https://www.ccalaska.com/business-directory",
+        "https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=KCC",
+        "https://www.fisheries.noaa.gov/sites/default/files/akro/26fppplant.csv",
+        "https://www.adfg.alaska.gov/static/fishing/pdfs/commercial/maps/southeast_shorebased_processors.pdf",
+        "https://discoverpowisland.com/wp-content/uploads/guide-2025-web-3.pdf",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/1113/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=SPXA2",
+        "https://commons.wikimedia.org/wiki/File:Coffman_Cove_screening_(28170748021).jpg",
+        "https://commons.wikimedia.org/wiki/File:Lisa_Murkowski_at_Coffman_Cove.jpg"
+      ]
+    },
+    {
       "title": "Hydaburg, AK tide predictions & Sukkwan Narrows currents (Sukkwan Strait, southwest Prince of Wales Island)",
       "path": "pages/hydaburg-tides.html",
       "date_added": "2026-12-05",
