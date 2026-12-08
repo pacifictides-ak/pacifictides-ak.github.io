@@ -2,6 +2,33 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Klawock, AK tide predictions & Klawock Narrows currents (Klawock Inlet, west coast of Prince of Wales Island)",
+      "path": "pages/klawock-tides.html",
+      "date_added": "2026-12-07",
+      "station": "9450618",
+      "currents": "SEA0901",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9450618",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=SEA0901_5",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz641.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz036.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C06_WEB.pdf",
+        "https://www.cityofklawock.com/harbor-master",
+        "https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=AKW",
+        "https://www.fisheries.noaa.gov/sites/default/files/akro/26fppplant.csv",
+        "https://www.adfg.alaska.gov/static/fishing/pdfs/commercial/maps/southeast_shorebased_processors.pdf",
+        "https://discoverpowisland.com/local-business/",
+        "https://discoverpowisland.com/wp-content/uploads/guide-2025-web-3.pdf",
+        "https://searhc.org/facilities/alicia-roberts-medical-center/",
+        "https://alaskahistoricalsociety.org/alaskas-first-cannery-klawock/",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/25/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=CRGA2",
+        "https://commons.wikimedia.org/wiki/File:Native_village_of_Klawock_from_the_water,_circa_1908_(AL%2BCA_3342).jpg",
+        "https://commons.wikimedia.org/wiki/File:Alaska_Organized_Militia_color_guard.jpg"
+      ]
+    },
+    {
       "title": "Coffman Cove, AK tide predictions & Lincoln Rock currents (upper Clarence Strait, northeast Prince of Wales Island)",
       "path": "pages/coffman-cove-tides.html",
       "date_added": "2026-12-06",

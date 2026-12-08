@@ -17,13 +17,13 @@ E = html.escape
 URL = "https://pacifictides-ak.github.io/pages/prince-of-wales-island-tides.html"
 
 TOWNS = [  # (key, display, NOAA tide station, station label, own page or "")
- ("hydaburg", "Hydaburg", "9450364", "Hydaburg, Sukkwan Strait", ""),
+ ("hydaburg", "Hydaburg", "9450364", "Hydaburg, Sukkwan Strait", "hydaburg-tides.html"),
  ("craig", "Craig", "9450551", "Craig, Klawock Inlet", "craig-tides.html"),
- ("klawock", "Klawock", "9450618", "Shinaku Inlet (about 5 km NW of Klawock)", ""),
+ ("klawock", "Klawock", "9450618", "Shinaku Inlet (about 5 km NW of Klawock)", "klawock-tides.html"),
  ("naukati", "Naukati Bay", "9450817", "Tuxekan, 0.5 mile south of (Tuxekan Passage)", ""),
- ("port-protection", "Point Baker &amp; Port Protection", "9451095", "Port Protection (north tip, Sumner Strait)", ""),
- ("coffman-cove", "Coffman Cove", "9450906", "Beck Island, Clarence Strait", ""),
- ("thorne-bay", "Thorne Bay", "9450625", "Lindeman Cove (about 10 km S of Thorne Bay)", ""),
+ ("port-protection", "Point Baker &amp; Port Protection", "9451095", "Port Protection (north tip, Sumner Strait)", "point-baker-port-protection-tides.html"),
+ ("coffman-cove", "Coffman Cove", "9450906", "Beck Island, Clarence Strait", "coffman-cove-tides.html"),
+ ("thorne-bay", "Thorne Bay", "9450625", "Lindeman Cove (about 10 km S of Thorne Bay)", "thorne-bay-tides.html"),
  ("kasaan", "Kasaan", "9450581", "Kasaan, Kasaan Bay", ""),
  ("hollis", "Hollis", "9450544", "Hollis Anchorage, Kasaan Bay", ""),
 ]
@@ -135,7 +135,7 @@ TEMPLATE = r"""<!DOCTYPE html>
     <div class="pow-mast" role="img" aria-label="Chart-style drawing of Prince of Wales Island with dots for Hydaburg, Craig, Klawock, Naukati Bay, Point Baker, Port Protection, Coffman Cove, Thorne Bay, Kasaan and Hollis"></div>
     <h1>Prince of Wales Island tides &mdash; nine stations around the island on one page</h1>
     <p class="lede">
-      Alaska&rsquo;s third-largest island in one place: this week&rsquo;s high and low tides for <a href="craig-tides.html">Craig</a>, Klawock, Hydaburg,
+      Alaska&rsquo;s third-largest island in one place: this week&rsquo;s high and low tides for <a href="craig-tides.html">Craig</a>, <a href="klawock-tides.html">Klawock</a>, <a href="hydaburg-tides.html">Hydaburg</a>,
       Naukati Bay, Point Baker &amp; Port Protection, Coffman Cove, Thorne Bay, Kasaan and Hollis side by side; slack-water times for six narrows and
       passes; the three National Weather Service marine zones that wrap the island (outer coast, Clarence Strait, Sumner Strait); live buoy readings;
       a who-sells-fuel table; and harbor, processor and shore contacts for every town on the road system and the two boat-only villages at the north tip.
@@ -285,6 +285,7 @@ TEMPLATE = r"""<!DOCTYPE html>
         <li><a href="thorne-bay-tides.html">Thorne Bay tides</a></li>
         <li><a href="hydaburg-tides.html">Hydaburg tides</a></li>
         <li><a href="coffman-cove-tides.html">Coffman Cove tides</a></li>
+        <li><a href="klawock-tides.html">Klawock tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a> (across Clarence Strait by the Hollis ferry)</li>
         <li><a href="wrangell-tides.html">Wrangell tides</a></li>
         <li><a href="petersburg-tides.html">Petersburg tides</a></li>
@@ -497,8 +498,8 @@ compare = "\n".join([
  row(['<a href="craig-tides.html"><strong>Craig</strong></a>', st("9450551") + " Klawock Inlet", "PKZ641", "CRGA2 · 46145",
       'City of Craig harbormaster <a href="tel:9078263404">907-826-3404</a>, VHF 16; North Cove, South Cove, City Float, False Island ramp; transient first come, first served',
       'Petro Marine (Petro 49) <a href="tel:9078263296">907-826-3296</a>', "City Brownell trailer (about 52&nbsp;ft / 50 tons) + tidal grids", pc("craig"), "Road; Craig seaplane base; Klawock airport 7 mi"]),
- row(['<strong>Klawock</strong>', st("9450618") + " Shinaku Inlet", "PKZ641", "CRGA2",
-      'City of Klawock harbormaster <a href="tel:9077552261">907-755-2261</a>; float moorage', "No marine fuel dock verified (use Craig)", "Boat grid", pc("klawock"), "Road; Klawock Airport (AKW, 5,000-ft paved)"]),
+ row(['<a href="klawock-tides.html"><strong>Klawock</strong></a>', st("9450618") + " Shinaku Inlet + current SEA0901", "PKZ641", "CRGA2 · 46145",
+      'City of Klawock harbor master <a href="tel:9077552261">907-755-2261</a>; 792&nbsp;ft city floats + KCA floats; harbor can ice up in hard freezes', "No marine fuel dock (Coast Pilot: nearest is Craig)", "68-ft tidal grid (Coast Pilot)", pc("klawock"), "Road; Klawock Airport (AKW, 5,000-ft paved)"]),
  row(['<a href="hydaburg-tides.html"><strong>Hydaburg</strong></a>', st("9450364") + " Sukkwan Strait + current PCT3256", "PKZ641", "CRGA2 · 46205",
       'City of Hydaburg <a href="tel:9072853761">907-285-3761</a>; state floats (about 160 berths) + City Pier, breakwater float', "Summer only at the City Pier (Coast Pilot)", "100 &times; 39-ft tidal grid (use Craig for haul-out)", pc("hydaburg"), "Road (Hydaburg Hwy); floatplane"]),
  row(['<strong>Hollis</strong>', st("9450544") + " Kasaan Bay", "PKZ036", "SPXA2",
@@ -522,7 +523,8 @@ fuel = "\n".join([
  row(["Point Baker", "Fuel sales on the state float", "Seasonal; Point Baker Community Association 907-559-2204", '<a href="https://www.adfg.alaska.gov/static-sf/Region1/FishingStoryMap/Print/Harbors/Point%20Baker.pdf" rel="noopener">ADF&amp;G harbor sheet</a>']),
  row(['<a href="hydaburg-tides.html">Hydaburg</a>', "City of Hydaburg Pier", "Gasoline &amp; diesel during the summer only; confirm with City Hall 907-285-3761", '<a href="https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C06_WEB.pdf" rel="noopener">NOAA Coast Pilot 8 ch. 6</a>']),
  row(['<a href="coffman-cove-tides.html">Coffman Cove</a>', "R&amp;R Fuel &amp; Service, above the harbor (gas, diesel, propane, ice)", "Hours not published &mdash; call 907-329-2254 before counting on it (checked 2026-12-06)", '<a href="https://www.ccalaska.com/business/rr-fuel-service" rel="noopener">City of Coffman Cove directory</a>']),
- row(["Klawock, Hollis, Naukati Bay", "No marine fuel dock verified", "Plan to fuel in Craig or Thorne Bay", "&mdash;"]),
+ row(['<a href="klawock-tides.html">Klawock</a>', "No fuel dock; Black Bear Store sells road gas 24/7 (jerry cans)", "Coast Pilot 8 ch. 6: nearest fuel facility is Craig, about 6 NM by water (checked 2026-12-07)", '<a href="https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C06_WEB.pdf" rel="noopener">NOAA Coast Pilot 8 ch. 6</a>']),
+ row(["Hollis, Naukati Bay", "No marine fuel dock verified", "Plan to fuel in Craig or Thorne Bay", "&mdash;"]),
 ])
 cams = [(159, "Craig", "Craig waterfront and Bucareli Bay approaches"), (25, "Klawock", "four views from Klawock Airport over Klawock Inlet"),
         (104, "Hydaburg", "Sukkwan Strait and the town"), (1110, "Thorne Bay", "four-camera visual weather station over the bay"),

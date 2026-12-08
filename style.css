@@ -1345,3 +1345,32 @@ body.port-coffman-cove table.currents td:last-child { white-space: nowrap; }
   body.port-coffman-cove .cc-mast { display: none; }
   body.port-coffman-cove .cc-callout, body.port-coffman-cove #local-directory { background-image: none; }
 }
+/* Klawock (2026-12-07) — Klawock Inlet, Entrance Light 2, totem park, 1878 cannery & Big Salt Lake reversing flow (original SVG artwork) */
+body.port-klawock .port-photo-pair__label { border-left: 3px solid #7a4b33; }
+body.port-klawock .kl-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e3e8e6 url("assets/ports/klawock/kl-inlet-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-klawock .kl-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #7a4b33;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #f2efe9 url("assets/ports/klawock/kl-entrance-light.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-klawock #local-directory {
+  background-image: url("assets/ports/klawock/kl-totem-cannery.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 110px auto;
+}
+body.port-klawock table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-klawock .kl-mast { display: none; }
+  body.port-klawock .kl-callout, body.port-klawock #local-directory { background-image: none; }
+}

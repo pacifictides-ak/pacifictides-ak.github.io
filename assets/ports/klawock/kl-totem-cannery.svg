@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 60" role="img" aria-label="A carved totem pole beside an old salmon can labeled 1878, for Klawock's totem park and its place as the site of Alaska's first salmon cannery">
+  <g stroke="#2b2b2b" stroke-width="1">
+    <rect x="18" y="8" width="14" height="48" fill="#7a4b33"/>
+    <path d="M10 14 l15 -6 l15 6 l-4 3 l-22 0 Z" fill="#2c6e73"/>
+    <rect x="18" y="22" width="14" height="4" fill="#b23a2a"/>
+    <rect x="18" y="38" width="14" height="4" fill="#b23a2a"/>
+  </g>
+  <g fill="#111"><circle cx="22" cy="19" r="1.5"/><circle cx="28" cy="19" r="1.5"/><circle cx="22" cy="33" r="1.5"/><circle cx="28" cy="33" r="1.5"/><circle cx="22" cy="48" r="1.5"/><circle cx="28" cy="48" r="1.5"/></g>
+  <g stroke="#2b2b2b" stroke-width="1">
+    <ellipse cx="74" cy="22" rx="20" ry="5" fill="#d9d9d4"/>
+    <path d="M54 22 l0 26 a20 5 0 0 0 40 0 l0 -26" fill="#c9c9c2"/>
+    <rect x="54" y="28" width="40" height="16" fill="#b23a2a" stroke="none"/>
+  </g>
+  <path d="M57 36 q7 -5 14 0 q-7 5 -14 0 Z M71 36 l5 -3.5 l0 7 Z" fill="#f4efe4"/>
+  <text x="85" y="38.5" font-family="Georgia, serif" font-size="6" fill="#f4efe4" text-anchor="middle">1878</text>
+</svg>

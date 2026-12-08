@@ -485,6 +485,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="thorne-bay-tides.html">Thorne Bay tides</a></li>
         <li><a href="hydaburg-tides.html">Hydaburg tides</a></li>
         <li><a href="coffman-cove-tides.html">Coffman Cove tides</a></li>
+        <li><a href="klawock-tides.html">Klawock tides</a></li>
         <li><a href="port-alexander-tides.html">Port Alexander tides</a></li>
       </ul>
       <h2>Other Alaska ports</h2>

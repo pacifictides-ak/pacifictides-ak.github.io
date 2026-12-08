@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 48" role="img" aria-label="Klawock Harbor Entrance Light 2 with its red triangular daymark on a skeleton tower, and tidal current arrows for Klawock Narrows north of Fish Egg Island: flood toward 100 degrees (east), ebb toward 269 degrees (west)">
+  <rect width="72" height="48" rx="6" fill="#23434d"/>
+  <g fill="none" stroke="#cfe0da" stroke-width="1.2" opacity="0.8"><path d="M4 44 q6 -4 12 0 t12 0"/><path d="M44 44 q6 -4 12 0 t12 0"/></g>
+  <rect x="30" y="38" width="12" height="4" fill="#b9b4a8"/>
+  <g stroke="#e8e8e8" stroke-width="1.2" fill="none"><path d="M32 38 L36 22 L40 38"/><line x1="33.5" y1="31" x2="38.5" y2="31"/></g>
+  <rect x="33" y="18" width="6" height="5" fill="#f1ede3"/>
+  <path d="M36 7 l6 10 l-12 0 Z" fill="#c62828" stroke="#f4efe4" stroke-width="1.1"/>
+  <circle cx="36" cy="4.6" r="1.8" fill="#ff6b5a"/>
+  <g stroke="#f2c94c" stroke-width="1.6" fill="#f2c94c"><line x1="4" y1="30" x2="24" y2="30"/><path d="M27 30 l-4.5 -2.4 l0 4.8 Z"/></g>
+  <g stroke="#f4efe4" stroke-width="1.6" fill="#f4efe4"><line x1="68" y1="30" x2="48" y2="30"/><path d="M45 30 l4.5 -2.4 l0 4.8 Z"/></g>
+  <text x="2.5" y="12" font-family="sans-serif" font-size="6.5" fill="#f2c94c">F 100°</text>
+  <text x="46" y="12" font-family="sans-serif" font-size="6.5" fill="#f4efe4">E 269°</text>
+</svg>
