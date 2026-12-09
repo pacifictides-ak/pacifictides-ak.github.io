@@ -2,6 +2,29 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Hollis, AK tide predictions & Kasaan Bay currents (Hollis Anchorage, Twelvemile Arm, east Prince of Wales Island)",
+      "path": "pages/hollis-tides.html",
+      "date_added": "2026-12-08",
+      "station": "9450544",
+      "currents": "SEA0709",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9450544",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=SEA0709_14",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz036.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C05_WEB.pdf",
+        "https://interislandferry.com/",
+        "https://www.hollisalaska.org/",
+        "https://discoverpowisland.com/communities/hollis/",
+        "https://www.fisheries.noaa.gov/s3/2026-09/approved-establishments.pdf",
+        "https://www.adfg.alaska.gov/static/fishing/pdfs/commercial/maps/southeast_shorebased_processors.pdf",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/250/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=SPXA2",
+        "https://commons.wikimedia.org/wiki/File:Historical_Forest_Service_Photos_(19570814-FS-Tongass-LJP-485169).png",
+        "https://commons.wikimedia.org/wiki/File:Prince_of_Wales_ferry,_Ketchikan.jpg"
+      ]
+    },
+    {
       "title": "Klawock, AK tide predictions & Klawock Narrows currents (Klawock Inlet, west coast of Prince of Wales Island)",
       "path": "pages/klawock-tides.html",
       "date_added": "2026-12-07",

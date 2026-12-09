@@ -1374,3 +1374,33 @@ body.port-klawock table.currents td:last-child { white-space: nowrap; }
   body.port-klawock .kl-mast { display: none; }
   body.port-klawock .kl-callout, body.port-klawock #local-directory { background-image: none; }
 }
+
+/* Hollis (2026-12-08) — Twelvemile Arm & Kasaan Bay, IFA ferry terminal at Clark Bay, Jarvis Island Light 1 (original SVG artwork) */
+body.port-hollis .port-photo-pair__label { border-left: 3px solid #1f5f6b; }
+body.port-hollis .ho-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e3e8e6 url("assets/ports/hollis/ho-arm-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-hollis .ho-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #1f5f6b;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #eef3f1 url("assets/ports/hollis/ho-jarvis-light.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-hollis #local-directory {
+  background-image: url("assets/ports/hollis/ho-ferry-floatplane.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 110px auto;
+}
+body.port-hollis table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-hollis .ho-mast { display: none; }
+  body.port-hollis .ho-callout, body.port-hollis #local-directory { background-image: none; }
+}
