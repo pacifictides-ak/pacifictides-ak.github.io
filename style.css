@@ -1404,3 +1404,33 @@ body.port-hollis table.currents td:last-child { white-space: nowrap; }
   body.port-hollis .ho-mast { display: none; }
   body.port-hollis .ho-callout, body.port-hollis #local-directory { background-image: none; }
 }
+
+/* Naukati Bay (2026-12-09) — Tuxekan Passage & Sea Otter Sound, community dock, oyster farms, El Cap shrimp pots (original SVG artwork) */
+body.port-naukati-bay .port-photo-pair__label { border-left: 3px solid #2a5a52; }
+body.port-naukati-bay .nb-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e4e9e5 url("assets/ports/naukati-bay/nb-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-naukati-bay .nb-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #2a5a52;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #eef3f0 url("assets/ports/naukati-bay/nb-oyster-current.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-naukati-bay #local-directory {
+  background-image: url("assets/ports/naukati-bay/nb-shrimp-pot.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 96px auto;
+}
+body.port-naukati-bay table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-naukati-bay .nb-mast { display: none; }
+  body.port-naukati-bay .nb-callout, body.port-naukati-bay #local-directory { background-image: none; }
+}

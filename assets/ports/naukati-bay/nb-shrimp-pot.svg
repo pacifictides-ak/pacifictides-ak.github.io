@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 70" role="img" aria-label="A stacked pair of mesh shrimp pots with a buoy and line, a nod to the shrimp pots made in Naukati Bay">
+  <line x1="78" y1="8" x2="62" y2="26" stroke="#5a6b70" stroke-width="1.4"/>
+  <circle cx="82" cy="8" r="6" fill="#e94f37" stroke="#7a2a1d" stroke-width="1"/>
+  <g stroke="#3b5560" stroke-width="1.5" fill="#e9eef0">
+    <path d="M18 28 h64 v16 h-64 Z"/><path d="M14 46 h72 v18 h-72 Z"/>
+  </g>
+  <g stroke="#7d9198" stroke-width="0.8">
+    <path d="M26 28 v16 M34 28 v16 M42 28 v16 M50 28 v16 M58 28 v16 M66 28 v16 M74 28 v16 M18 36 h64"/>
+    <path d="M22 46 v18 M30 46 v18 M38 46 v18 M46 46 v18 M54 46 v18 M62 46 v18 M70 46 v18 M78 46 v18 M14 55 h72"/>
+  </g>
+  <ellipse cx="32" cy="55" rx="5" ry="4" fill="#23434a"/><ellipse cx="68" cy="55" rx="5" ry="4" fill="#23434a"/>
+</svg>

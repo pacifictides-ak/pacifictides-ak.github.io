@@ -39,6 +39,7 @@ PORTS = [
  ("coffman-cove","9450906",["pkz036","pkz035"],["SPXA2","WGXA2","CDEA2"]),
  ("klawock","9450618",["pkz641","pkz036"],["CRGA2","46145","46205"]),
  ("hollis","9450544",["pkz036"],["SPXA2","GIXA2","WGXA2"]),
+ ("naukati-bay","9450817",["pkz641","pkz035"],["CRGA2","CDEA2","SPXA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -53,6 +54,7 @@ CURRENTS = {
  "coffman-cove": ("PCT3036", "Lincoln Rock Light, 1 mile west from"),
  "klawock": ("SEA0901", "Fish Egg Island, N of, Klawock Narrows", "5"),
  "hollis": ("SEA0709", "Happy Harbor, Kasaan Island, Kasaan Bay", "14"),
+ "naukati-bay": ("PCT3456", "Tuxekan Passage, 0.2 mile S of Tuxekan"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {

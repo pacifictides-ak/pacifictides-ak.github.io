@@ -2,6 +2,31 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Naukati Bay, AK tide predictions & Tuxekan Passage currents (Sea Otter Sound, northwest Prince of Wales Island)",
+      "path": "pages/naukati-bay-tides.html",
+      "date_added": "2026-12-09",
+      "station": "9450817",
+      "currents": "PCT3456",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9450817",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PCT3456_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz641.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz035.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C06_WEB.pdf",
+        "https://www.airnav.com/airport/AK62",
+        "https://discoverpowisland.com/communities/naukati-bay/",
+        "https://discoverpowisland.com/wp-content/uploads/guide-2025-web-3.pdf",
+        "https://akenergygateway.alaska.edu/explore/communities/naukati-bay/general",
+        "https://alaskaseagrant.org/our-work/aquaculture/buy-alaska-grown/",
+        "https://alaskaseagrant.org/2024/11/new-video-showcases-alaskas-oyster-industry/",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/1113/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=CRGA2",
+        "https://commons.wikimedia.org/wiki/File:Old_Tuxekan_native_village_from_water,_Alaska,_circa_1908_(AL%2BCA_3350).jpg",
+        "https://commons.wikimedia.org/wiki/File:NaukatiSpring_Tongass_CMD_014_(52502475296).jpg"
+      ]
+    },
+    {
       "title": "Hollis, AK tide predictions & Kasaan Bay currents (Hollis Anchorage, Twelvemile Arm, east Prince of Wales Island)",
       "path": "pages/hollis-tides.html",
       "date_added": "2026-12-08",

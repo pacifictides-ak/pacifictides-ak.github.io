@@ -20,7 +20,7 @@ TOWNS = [  # (key, display, NOAA tide station, station label, own page or "")
  ("hydaburg", "Hydaburg", "9450364", "Hydaburg, Sukkwan Strait", "hydaburg-tides.html"),
  ("craig", "Craig", "9450551", "Craig, Klawock Inlet", "craig-tides.html"),
  ("klawock", "Klawock", "9450618", "Shinaku Inlet (about 5 km NW of Klawock)", "klawock-tides.html"),
- ("naukati", "Naukati Bay", "9450817", "Tuxekan, 0.5 mile south of (Tuxekan Passage)", ""),
+ ("naukati", "Naukati Bay", "9450817", "Tuxekan, 0.5 mile south of (Tuxekan Passage)", "naukati-bay-tides.html"),
  ("port-protection", "Point Baker &amp; Port Protection", "9451095", "Port Protection (north tip, Sumner Strait)", "point-baker-port-protection-tides.html"),
  ("coffman-cove", "Coffman Cove", "9450906", "Beck Island, Clarence Strait", "coffman-cove-tides.html"),
  ("thorne-bay", "Thorne Bay", "9450625", "Lindeman Cove (about 10 km S of Thorne Bay)", "thorne-bay-tides.html"),
@@ -287,6 +287,7 @@ TEMPLATE = r"""<!DOCTYPE html>
         <li><a href="coffman-cove-tides.html">Coffman Cove tides</a></li>
         <li><a href="klawock-tides.html">Klawock tides</a></li>
         <li><a href="hollis-tides.html">Hollis tides</a></li>
+        <li><a href="naukati-bay-tides.html">Naukati Bay tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a> (across Clarence Strait by the Hollis ferry)</li>
         <li><a href="wrangell-tides.html">Wrangell tides</a></li>
         <li><a href="petersburg-tides.html">Petersburg tides</a></li>
@@ -511,8 +512,8 @@ compare = "\n".join([
       'Harbormaster <a href="tel:9072040815">907-204-0815</a> (City Hall 907-828-3380), VHF 16; Main Harbor + Davidson Landing', "City fuel dock, diesel &amp; gas, regular hours", "Tidal grid; boat launch", pc("thorne-bay"), "Road; floatplane"]),
  row(['<a href="coffman-cove-tides.html"><strong>Coffman Cove</strong></a>', st("9450906") + " Beck Island + current PCT3036", "PKZ036", "SPXA2 · CDEA2",
       'City harbor <a href="tel:9073292233">907-329-2233</a>, VHF 16; 60 slips + 180&nbsp;ft transient, drive-down ramp', 'R&amp;R Fuel &amp; Service above the harbor (gas, diesel, propane; hours unpublished) <a href="tel:9073292254">907-329-2254</a>', "None verified", pc("coffman-cove"), "Road; floatplane"]),
- row(['<strong>Naukati Bay</strong>', st("9450817") + " Tuxekan + current PCT3456", "PKZ641", "CRGA2",
-      'Public float, dock &amp; launch <a href="tel:9076294319">907-629-4319</a>', "None verified", "None verified", pc("naukati"), "Road; floatplane"]),
+ row(['<a href="naukati-bay-tides.html"><strong>Naukati Bay</strong></a>', st("9450817") + " Tuxekan + current PCT3456", "PKZ641 · PKZ035", "CRGA2 · CDEA2",
+      'Public dock: launch ramp, floatplane dock, finger slips, ~250&nbsp;ft commercial moorage (Naukati Bay, Inc.; harbor <a href="tel:9076294319">907-629-4319</a>)', 'No fuel float verified; Naukati Connection store sells gas, diesel &amp; propane <a href="tel:9076294104">907-629-4104</a>', "None verified (use Craig trailer)", pc("naukati"), "Road; Naukati Bay Seaplane Base (AK62)"]),
  row(['<a href="point-baker-port-protection-tides.html"><strong>Point Baker &amp; Port Protection</strong></a>', st("9451095") + " + current SEA0604 Helm Rock", "PKZ035", "CDEA2",
       'State floats: Point Baker (440&nbsp;ft; community association <a href="tel:9075592204">907-559-2204</a>), Port Protection (transient along main dock)', 'Wooden Wheel Cove Trading Post <a href="tel:9074892222">907-489-2222</a> (gas &amp; diesel, seasonal); Point Baker float fuel (seasonal)', "None verified", pc("point-baker", "port-protection"), "Boat or floatplane only; Labouchere Bay gravel ramp (108 road miles from Craig)"]),
 ])
@@ -526,7 +527,7 @@ fuel = "\n".join([
  row(['<a href="coffman-cove-tides.html">Coffman Cove</a>', "R&amp;R Fuel &amp; Service, above the harbor (gas, diesel, propane, ice)", "Hours not published &mdash; call 907-329-2254 before counting on it (checked 2026-12-06)", '<a href="https://www.ccalaska.com/business/rr-fuel-service" rel="noopener">City of Coffman Cove directory</a>']),
  row(['<a href="klawock-tides.html">Klawock</a>', "No fuel dock; Black Bear Store sells road gas 24/7 (jerry cans)", "Coast Pilot 8 ch. 6: nearest fuel facility is Craig, about 6 NM by water (checked 2026-12-07)", '<a href="https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C06_WEB.pdf" rel="noopener">NOAA Coast Pilot 8 ch. 6</a>']),
  row(['<a href="hollis-tides.html">Hollis</a>', "No marine fuel dock verified", "Plan to fuel by road in Craig (Petro 49) or at The Port at Thorne Bay (checked 2026-12-08)", '<a href="https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C05_WEB.pdf" rel="noopener">NOAA Coast Pilot 8 ch. 5</a>']),
- row(["Naukati Bay", "No marine fuel dock verified", "Plan to fuel in Craig or Thorne Bay", "&mdash;"]),
+ row(['<a href="naukati-bay-tides.html">Naukati Bay</a>', "No marine fuel float verified; Naukati Connection store sells gas, diesel &amp; propane", "Weekdays; call 907-629-4104 before counting on it. Nearest marine fuel dock: Petro 49, Craig (checked 2026-12-09)", '<a href="https://discoverpowisland.com/wp-content/uploads/guide-2025-web-3.pdf" rel="noopener">POW Chamber 2025 guide</a>']),
 ])
 cams = [(159, "Craig", "Craig waterfront and Bucareli Bay approaches"), (25, "Klawock", "four views from Klawock Airport over Klawock Inlet"),
         (104, "Hydaburg", "Sukkwan Strait and the town"), (1110, "Thorne Bay", "four-camera visual weather station over the bay"),

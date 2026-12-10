@@ -416,6 +416,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="coffman-cove-tides.html">Coffman Cove tides</a></li>
         <li><a href="klawock-tides.html">Klawock tides</a></li>
         <li><a href="hollis-tides.html">Hollis tides</a></li>
+        <li><a href="naukati-bay-tides.html">Naukati Bay tides</a></li>
         <li><a href="port-alexander-tides.html">Port Alexander tides</a></li>
         <li><a href="tenakee-springs-tides.html">Tenakee Springs tides</a></li>
         <li><a href="gustavus-tides.html">Gustavus tides</a></li>
