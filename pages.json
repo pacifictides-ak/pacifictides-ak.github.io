@@ -2,6 +2,29 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Kasaan, AK tide predictions & Kasaan Bay currents (Haida village on Kasaan Bay, east Prince of Wales Island)",
+      "path": "pages/kasaan-tides.html",
+      "date_added": "2026-12-10",
+      "station": "9450581",
+      "currents": "SEA0709",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9450581",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=SEA0709_14",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz036.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C05_WEB.pdf",
+        "https://www.airnav.com/airport/KXA",
+        "https://www.cityofkasaan.org/city-services",
+        "https://www.kasaan.org/",
+        "https://discoverpowisland.com/communities/kasaan/",
+        "https://discoverpowisland.com/wp-content/uploads/guide-2025-web-3.pdf",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/250/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=SPXA2",
+        "https://commons.wikimedia.org/wiki/File:Gorman_and_Co_cannery_and_sawmill,_Kasaan,_1908_(NOWELL_273).jpeg",
+        "https://commons.wikimedia.org/wiki/File:Photo_with_canoe_being_hauled_by_a_fishing_boat-_A_canoe_is_towed_back_to_Ketchikan_after_participating_in_a_traditional_canoe_landing_as_part_of_the_Kasaan_N%C3%A1ay_%C3%AD_Waans_(Whale_House)_dedication_on_Saturday,_Sept_3rd_(28899952924).jpg"
+      ]
+    },
+    {
       "title": "Naukati Bay, AK tide predictions & Tuxekan Passage currents (Sea Otter Sound, northwest Prince of Wales Island)",
       "path": "pages/naukati-bay-tides.html",
       "date_added": "2026-12-09",
@@ -443,9 +466,9 @@
         "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
         "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz012.txt",
         "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz013.txt",
-        "https://www.hainesalaska.gov/ports",
-        "https://www.hainesalaska.gov/ports/page/harbor-office-and-fuel-dock-hours",
-        "https://www.hainesalaska.gov/media/97576",
+        "https://www.hainesalaska.gov/portsandharbors",
+        "https://www.hainesalaska.gov/portsandharbors",
+        "https://www.hainesalaska.gov/ports-feeschedule",
         "https://www.haineschamber.org/members/"
       ]
     },

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 60" role="img" aria-label="A Haida canoe on Kasaan Bay passing a carved totem pole on the forested shore">
+  <rect width="110" height="60" rx="6" fill="#e4ebe8"/>
+  <path d="M0 30 L20 18 L40 28 L62 14 L84 27 L110 17 L110 40 L0 40 Z" fill="#4f6d5a"/>
+  <rect y="40" width="110" height="20" fill="#3f6b76"/>
+  <!-- totem -->
+  <rect x="18" y="12" width="8" height="28" fill="#8a6a45" stroke="#3b2c1c" stroke-width="0.7"/>
+  <circle cx="22" cy="17" r="2.6" fill="#c9a36a"/>
+  <path d="M18 22 l8 0" stroke="#b8413a" stroke-width="1.2"/>
+  <circle cx="22" cy="28" r="2.2" fill="#2f5d50"/>
+  <path d="M18 34 l8 0" stroke="#b8413a" stroke-width="1.2"/>
+  <!-- canoe -->
+  <g stroke="#1e1e1e" stroke-width="0.9"><path d="M44 46 q20 8 52 0 l-3 -3 l-46 0 Z" fill="#2a2420"/><path d="M44 46 l-5 -7 l4 1 l4 6 Z" fill="#2a2420"/><path d="M96 46 l5 -7 l-4 1 l-4 6 Z" fill="#2a2420"/></g>
+  <g fill="#c9a36a"><circle cx="58" cy="44" r="1.8"/><circle cx="68" cy="44.5" r="1.8"/><circle cx="78" cy="44.5" r="1.8"/></g>
+</svg>

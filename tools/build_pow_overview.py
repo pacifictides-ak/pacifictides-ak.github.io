@@ -24,7 +24,7 @@ TOWNS = [  # (key, display, NOAA tide station, station label, own page or "")
  ("port-protection", "Point Baker &amp; Port Protection", "9451095", "Port Protection (north tip, Sumner Strait)", "point-baker-port-protection-tides.html"),
  ("coffman-cove", "Coffman Cove", "9450906", "Beck Island, Clarence Strait", "coffman-cove-tides.html"),
  ("thorne-bay", "Thorne Bay", "9450625", "Lindeman Cove (about 10 km S of Thorne Bay)", "thorne-bay-tides.html"),
- ("kasaan", "Kasaan", "9450581", "Kasaan, Kasaan Bay", ""),
+ ("kasaan", "Kasaan", "9450581", "Kasaan, Kasaan Bay", "kasaan-tides.html"),
  ("hollis", "Hollis", "9450544", "Hollis Anchorage, Kasaan Bay", "hollis-tides.html"),
 ]
 TOWN = {s: n for s, n, *_ in TOWNS}
@@ -151,7 +151,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       then a <strong>{BB_H}</strong> low at <strong>{BB_T}</strong>, about <strong>{BD}&nbsp;ft</strong>. The smallest maximum swing is at {SK} ({SD}&nbsp;ft).{dl_txt}</p>
       <p><strong>Currents:</strong> the strongest predicted current in the next eight days is {STRONG}. All six: {cur_line}.
       Time Sukkwan Narrows, Klawock Narrows and Tuxekan Passage for slack (tables below); Clarence and Sumner straits build steep seas when wind runs against the tide.</p>
-      <p><strong>Fuel is the planning constraint.</strong> We could verify marine fuel only at Craig, Thorne Bay, Kasaan (by schedule), Hydaburg (City Pier, summer only), Port Protection and Point Baker (seasonal), plus R&amp;R Fuel above the Coffman Cove harbor (call first) &mdash;
+      <p><strong>Fuel is the planning constraint.</strong> We could verify marine fuel only at Craig, Thorne Bay, Kasaan (city fuel farm), Hydaburg (City Pier, summer only), Port Protection and Point Baker (seasonal), plus R&amp;R Fuel above the Coffman Cove harbor (call first) &mdash;
       none at Klawock, Hollis or Naukati Bay. See the <a href="#pow-fuel">fuel table</a>. Craig&rsquo;s 52-ft trailer is the only verified haul-out on the island.{warn_txt}</p>
       <p style="color:var(--muted);font-size:0.9rem;">Computed from NOAA CO-OPS tide predictions ({STATIONS}) and current predictions ({cur_names}), {start} onward, plus NWS coastal waters forecast text, fetched {fetched}. Not for navigation.</p>
     </section>
@@ -288,6 +288,7 @@ TEMPLATE = r"""<!DOCTYPE html>
         <li><a href="klawock-tides.html">Klawock tides</a></li>
         <li><a href="hollis-tides.html">Hollis tides</a></li>
         <li><a href="naukati-bay-tides.html">Naukati Bay tides</a></li>
+        <li><a href="kasaan-tides.html">Kasaan tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a> (across Clarence Strait by the Hollis ferry)</li>
         <li><a href="wrangell-tides.html">Wrangell tides</a></li>
         <li><a href="petersburg-tides.html">Petersburg tides</a></li>
@@ -506,8 +507,8 @@ compare = "\n".join([
       'City of Hydaburg <a href="tel:9072853761">907-285-3761</a>; state floats (about 160 berths) + City Pier, breakwater float', "Summer only at the City Pier (Coast Pilot)", "100 &times; 39-ft tidal grid (use Craig for haul-out)", pc("hydaburg"), "Road (Hydaburg Hwy); floatplane"]),
  row(['<a href="hollis-tides.html"><strong>Hollis</strong></a>', st("9450544") + " Hollis Anchorage, Kasaan Bay + current SEA0709", "PKZ036", "SPXA2 · GIXA2",
       'Small public float with seaplane float + surfaced launch ramp (Coast Pilot 8 ch. 5); Inter-Island Ferry terminal in Clark Bay (community council <a href="tel:9075307500">907-530-7500</a>)', "No marine fuel dock verified", "None verified (use Craig trailer)", pc("hollis"), "IFA ferry to Ketchikan; road; Clark Bay Seaplane Base (HYL)"]),
- row(['<strong>Kasaan</strong>', st("9450581"), "PKZ036", "SPXA2",
-      'City of Kasaan <a href="tel:9075422212">907-542-2212</a>; public floats + floating breakwater', 'Limited, by schedule &mdash; call <a href="tel:9075422212">907-542-2212</a>', "None verified", pc("kasaan"), "17-mi gravel road; seaplane base"]),
+ row(['<a href="kasaan-tides.html"><strong>Kasaan</strong></a>', st("9450581") + " Kasaan, Kasaan Bay + current SEA0709", "PKZ036", "SPXA2 · GIXA2",
+      'City of Kasaan <a href="tel:9075422212">907-542-2212</a>; city float + floating breakwater; seaplane float (boats may tie, FAA)', 'City fuel farm: 24/7, card only (city page, updated 11/12/26); older guide said limited/by schedule &mdash; call <a href="tel:9075422212">907-542-2212</a>', "None verified", pc("kasaan"), "17-mi gravel road; Kasaan Seaplane Base (KXA)"]),
  row(['<a href="thorne-bay-tides.html"><strong>Thorne Bay</strong></a>', st("9450625") + " Lindeman Cove", "PKZ036", "SPXA2",
       'Harbormaster <a href="tel:9072040815">907-204-0815</a> (City Hall 907-828-3380), VHF 16; Main Harbor + Davidson Landing', "City fuel dock, diesel &amp; gas, regular hours", "Tidal grid; boat launch", pc("thorne-bay"), "Road; floatplane"]),
  row(['<a href="coffman-cove-tides.html"><strong>Coffman Cove</strong></a>', st("9450906") + " Beck Island + current PCT3036", "PKZ036", "SPXA2 · CDEA2",
@@ -520,7 +521,7 @@ compare = "\n".join([
 fuel = "\n".join([
  row(['<a href="craig-tides.html">Craig</a>', "Petro Marine Services (Petro 49) fuel dock", "Winter Mon&ndash;Sat 8 AM&ndash;5 PM; summer (May&ndash;Sep) Mon&ndash;Sat 7&ndash;6, Sun 8&ndash;6 (checked 2026-11-21)", '<a href="https://www.craigak.com/harbor/page/craig-fuel-dock" rel="noopener">City of Craig</a>']),
  row(["Thorne Bay", "City harbor fuel dock (diesel &amp; gas)", "&ldquo;The fuel dock has regular hours&rdquo; &mdash; harbormaster 907-204-0815, VHF 16", '<a href="https://www.thornebay-ak.gov/1215/Harbor-Department" rel="noopener">City of Thorne Bay</a>']),
- row(["Kasaan", "City of Kasaan", "Limited; call 907-542-2212 for scheduled times", '<a href="https://www.princeofwalescoc.org/" rel="noopener">POW Chamber visitor guide</a>']),
+ row(['<a href="kasaan-tides.html">Kasaan</a>', "City of Kasaan fuel farm (diesel, gas, propane, heating fuel)", "City services page (updated 11/12/26): open 24 hours, 7 days, card only; older chamber guide said limited/scheduled &mdash; call 907-542-2212 to confirm (checked 2026-12-10)", '<a href="https://www.cityofkasaan.org/city-services" rel="noopener">City of Kasaan city services</a>']),
  row(["Port Protection", "Wooden Wheel Cove Trading Post", "Gas &amp; diesel on the float; seasonal &mdash; call 907-489-2222", '<a href="https://www.adfg.alaska.gov/static-sf/Region1/FishingStoryMap/Print/Harbors/Port%20Protection.pdf" rel="noopener">ADF&amp;G harbor sheet</a>']),
  row(["Point Baker", "Fuel sales on the state float", "Seasonal; Point Baker Community Association 907-559-2204", '<a href="https://www.adfg.alaska.gov/static-sf/Region1/FishingStoryMap/Print/Harbors/Point%20Baker.pdf" rel="noopener">ADF&amp;G harbor sheet</a>']),
  row(['<a href="hydaburg-tides.html">Hydaburg</a>', "City of Hydaburg Pier", "Gasoline &amp; diesel during the summer only; confirm with City Hall 907-285-3761", '<a href="https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C06_WEB.pdf" rel="noopener">NOAA Coast Pilot 8 ch. 6</a>']),
