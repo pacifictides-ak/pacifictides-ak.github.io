@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build/refresh pages/prince-of-wales-island-tides.html (Prince of Wales Island ports overview).
-Pulls fresh NOAA CO-OPS hi/lo tide predictions for nine stations around the island, NOAA current predictions
+Pulls fresh NOAA CO-OPS hi/lo tide predictions for ten stations around the island, NOAA current predictions
 (slack/max) for six passes, NWS coastal zone text for PKZ641/PKZ036/PKZ035, and NDBC realtime obs (stale > 24 h
 shown as unavailable). Directory rows come from data/businesses.csv (port_slug craig + prince-of-wales),
 de-duplicated. Never invents data. Throttled (1 s between requests, per-run cache)."""
@@ -26,6 +26,7 @@ TOWNS = [  # (key, display, NOAA tide station, station label, own page or "")
  ("thorne-bay", "Thorne Bay", "9450625", "Lindeman Cove (about 10 km S of Thorne Bay)", "thorne-bay-tides.html"),
  ("kasaan", "Kasaan", "9450581", "Kasaan, Kasaan Bay", "kasaan-tides.html"),
  ("hollis", "Hollis", "9450544", "Hollis Anchorage, Kasaan Bay", "hollis-tides.html"),
+ ("whale-pass", "Whale Pass", "9450938", "Thorne Island, Whale Passage", "whale-pass-tides.html"),
 ]
 TOWN = {s: n for s, n, *_ in TOWNS}
 CURRENTS = [  # (NOAA current station, label, area)
@@ -133,10 +134,10 @@ TEMPLATE = r"""<!DOCTYPE html>
   <main class="wrap">
     <p class="crumb"><a href="../index.html">Directory</a> / Southeast Alaska / Prince of Wales Island</p>
     <div class="pow-mast" role="img" aria-label="Chart-style drawing of Prince of Wales Island with dots for Hydaburg, Craig, Klawock, Naukati Bay, Point Baker, Port Protection, Coffman Cove, Thorne Bay, Kasaan and Hollis"></div>
-    <h1>Prince of Wales Island tides &mdash; nine stations around the island on one page</h1>
+    <h1>Prince of Wales Island tides &mdash; ten stations around the island on one page</h1>
     <p class="lede">
       Alaska&rsquo;s third-largest island in one place: this week&rsquo;s high and low tides for <a href="craig-tides.html">Craig</a>, <a href="klawock-tides.html">Klawock</a>, <a href="hydaburg-tides.html">Hydaburg</a>,
-      Naukati Bay, Point Baker &amp; Port Protection, Coffman Cove, Thorne Bay, Kasaan and Hollis side by side; slack-water times for six narrows and
+      Naukati Bay, Point Baker &amp; Port Protection, Whale Pass, Coffman Cove, Thorne Bay, Kasaan and Hollis side by side; slack-water times for six narrows and
       passes; the three National Weather Service marine zones that wrap the island (outer coast, Clarence Strait, Sumner Strait); live buoy readings;
       a who-sells-fuel table; and harbor, processor and shore contacts for every town on the road system and the two boat-only villages at the north tip.
       Times are local (AKST/AKDT). Heights are feet above Mean Lower Low Water (MLLW).
@@ -289,6 +290,7 @@ TEMPLATE = r"""<!DOCTYPE html>
         <li><a href="hollis-tides.html">Hollis tides</a></li>
         <li><a href="naukati-bay-tides.html">Naukati Bay tides</a></li>
         <li><a href="kasaan-tides.html">Kasaan tides</a></li>
+        <li><a href="whale-pass-tides.html">Whale Pass tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a> (across Clarence Strait by the Hollis ferry)</li>
         <li><a href="wrangell-tides.html">Wrangell tides</a></li>
         <li><a href="petersburg-tides.html">Petersburg tides</a></li>
@@ -354,7 +356,7 @@ dl = min(day_lows, key=lambda x: x[1]) if day_lows else None
 
 # ---------- directory (craig + prince-of-wales rows; town derived from name/address) ----------
 TOWN_RE = [("port-protection", r"Port Protection|Wooden Wheel"), ("point-baker", r"Point Baker"),
-           ("thorne-bay", r"Thorne Bay"), ("coffman-cove", r"Coffman Cove"), ("hydaburg", r"Hydaburg"),
+           ("thorne-bay", r"Thorne Bay"), ("coffman-cove", r"Coffman Cove"), ("whale-pass", r"Whale Pass"), ("hydaburg", r"Hydaburg"),
            ("kasaan", r"Kasaan"), ("naukati", r"Naukati"), ("hollis", r"Hollis"), ("klawock", r"Klawock"),
            ("ketchikan", r"Ketchikan")]
 TOWN_LABEL = dict(TOWN, **{"point-baker": "Point Baker", "port-protection": "Port Protection", "ketchikan": "Ketchikan (serves POW)", "craig": "Craig"})
@@ -367,7 +369,7 @@ def town_of(r):
     for k, pat in TOWN_RE:
         if re.search(pat, r["address"]): return k
     return "craig"
-TORDER = {k: i for i, k in enumerate(["craig", "klawock", "hydaburg", "hollis", "kasaan", "thorne-bay", "coffman-cove", "naukati", "point-baker", "port-protection", "ketchikan"])}
+TORDER = {k: i for i, k in enumerate(["craig", "klawock", "hydaburg", "hollis", "kasaan", "thorne-bay", "coffman-cove", "whale-pass", "naukati", "point-baker", "port-protection", "ketchikan"])}
 DIR_CATS = MARINE_ORDER + ASHORE_ORDER
 seen, rows = set(), []
 for r in csv.DictReader(open(ROOT / "data" / "businesses.csv")):
@@ -470,17 +472,17 @@ def offtxt(k):
 strongest = max(CURRENTS, key=lambda c: cmax[c[0]][2])
 cur_line = " · ".join(f"{E(l)} {ckt(c)}" for c, l, _ in CURRENTS)
 west = [k for k in ("hydaburg", "klawock", "naukati") if k in off_rng]
-east = [k for k in ("hollis", "kasaan", "thorne-bay", "coffman-cove", "port-protection") if k in off_rng]
+east = [k for k in ("hollis", "kasaan", "thorne-bay", "coffman-cove", "whale-pass", "port-protection") if k in off_rng]
 off_line_w = "; ".join(f"{TOWN[k]} {offtxt(k)}" for k in west)
 off_line_e = "; ".join(f"{TOWN[k]} {offtxt(k)}" for k in east)
-RORDER = ["hydaburg", "craig", "klawock", "naukati", "port-protection", "coffman-cove", "thorne-bay", "kasaan", "hollis"]
+RORDER = ["hydaburg", "craig", "klawock", "naukati", "port-protection", "whale-pass", "coffman-cove", "thorne-bay", "kasaan", "hollis"]
 range_line = ", ".join(f"{TOWN[k]} <strong>{big[k][0]:.1f}&nbsp;ft</strong>" for k in sorted(RORDER, key=lambda k: -big[k][0]))
 cur_names = ", ".join(f"{c} {l}" for c, l, _ in CURRENTS)
 dl_txt = (f" The lowest daylight low at Craig in the next five weeks is <strong>{hstr(dl[1])}</strong> at <strong>{tstr(dl[0])}</strong> on <strong>{dl[0].strftime('%A, %B')} {dl[0].day}</strong> &mdash; the grid tide to plan around." if dl else "")
 
 title = "Prince of Wales Island Tides — Craig, Klawock, Hydaburg, Thorne Bay, Coffman Cove, Point Baker | Pacific Tides"
-desc = ("Free tide tables for nine Prince of Wales Island stations side by side (NOAA): Hydaburg, Craig, Klawock, Naukati, Point Baker/Port Protection, "
-        "Coffman Cove, Thorne Bay, Kasaan and Hollis, plus slack and max currents for six narrows, NWS PKZ641/PKZ036/PKZ035, buoy obs, a fuel-dock table and harbor, processor and shore contacts.")
+desc = ("Free tide tables for ten Prince of Wales Island stations side by side (NOAA): Hydaburg, Craig, Klawock, Naukati, Point Baker/Port Protection, "
+        "Whale Pass, Coffman Cove, Thorne Bay, Kasaan and Hollis, plus slack and max currents for six narrows, NWS PKZ641/PKZ036/PKZ035, buoy obs, a fuel-dock table and harbor, processor and shore contacts.")
 ld = {"@context": "https://schema.org", "@graph": [
   {"@type": "WebPage", "@id": URL + "#webpage", "url": URL, "name": html.unescape(title), "description": desc,
    "isPartOf": {"@id": "https://pacifictides-ak.github.io/#website"}, "about": {"@id": URL + "#dataset"}},
@@ -513,6 +515,8 @@ compare = "\n".join([
       'Harbormaster <a href="tel:9072040815">907-204-0815</a> (City Hall 907-828-3380), VHF 16; Main Harbor + Davidson Landing', "City fuel dock, diesel &amp; gas, regular hours", "Tidal grid; boat launch", pc("thorne-bay"), "Road; floatplane"]),
  row(['<a href="coffman-cove-tides.html"><strong>Coffman Cove</strong></a>', st("9450906") + " Beck Island + current PCT3036", "PKZ036", "SPXA2 · CDEA2",
       'City harbor <a href="tel:9073292233">907-329-2233</a>, VHF 16; 60 slips + 180&nbsp;ft transient, drive-down ramp', 'R&amp;R Fuel &amp; Service above the harbor (gas, diesel, propane; hours unpublished) <a href="tel:9073292254">907-329-2254</a>', "None verified", pc("coffman-cove"), "Road; floatplane"]),
+ row(['<a href="whale-pass-tides.html"><strong>Whale Pass</strong></a>', st("9450938") + " Thorne Island, Whale Passage + current PCT3161 Kashevarof Passage", "PKZ036", "WGXA2 · CDEA2",
+      'City of Whale Pass harbormaster <a href="tel:9078465233">907-846-5233</a>; basic city float, slips &amp; launch ramp (no power, water or fuel); seaplane base 96Z; chamber: moorage is private', 'No fuel dock; Last Chance Gas Station (land-based, limited hours; chamber: no diesel). Diesel: Coffman Cove or Wrangell', "None verified", pc("whale-pass"), "Road (end of the road, 27 mi past Naukati); Taquan floatplane"]),
  row(['<a href="naukati-bay-tides.html"><strong>Naukati Bay</strong></a>', st("9450817") + " Tuxekan + current PCT3456", "PKZ641 · PKZ035", "CRGA2 · CDEA2",
       'Public dock: launch ramp, floatplane dock, finger slips, ~250&nbsp;ft commercial moorage (Naukati Bay, Inc.; harbor <a href="tel:9076294319">907-629-4319</a>)', 'No fuel float verified; Naukati Connection store sells gas, diesel &amp; propane <a href="tel:9076294104">907-629-4104</a>', "None verified (use Craig trailer)", pc("naukati"), "Road; Naukati Bay Seaplane Base (AK62)"]),
  row(['<a href="point-baker-port-protection-tides.html"><strong>Point Baker &amp; Port Protection</strong></a>', st("9451095") + " + current SEA0604 Helm Rock", "PKZ035", "CDEA2",
@@ -528,11 +532,12 @@ fuel = "\n".join([
  row(['<a href="coffman-cove-tides.html">Coffman Cove</a>', "R&amp;R Fuel &amp; Service, above the harbor (gas, diesel, propane, ice)", "Hours not published &mdash; call 907-329-2254 before counting on it (checked 2026-12-06)", '<a href="https://www.ccalaska.com/business/rr-fuel-service" rel="noopener">City of Coffman Cove directory</a>']),
  row(['<a href="klawock-tides.html">Klawock</a>', "No fuel dock; Black Bear Store sells road gas 24/7 (jerry cans)", "Coast Pilot 8 ch. 6: nearest fuel facility is Craig, about 6 NM by water (checked 2026-12-07)", '<a href="https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C06_WEB.pdf" rel="noopener">NOAA Coast Pilot 8 ch. 6</a>']),
  row(['<a href="hollis-tides.html">Hollis</a>', "No marine fuel dock verified", "Plan to fuel by road in Craig (Petro 49) or at The Port at Thorne Bay (checked 2026-12-08)", '<a href="https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C05_WEB.pdf" rel="noopener">NOAA Coast Pilot 8 ch. 5</a>']),
+ row(['<a href="whale-pass-tides.html">Whale Pass</a>', "No fuel dock; Last Chance Gas Station (land-based)", "Limited hours; chamber community page says no diesel (its 2025 printed guide says gas and diesel); city harbor has no fuel &mdash; call the city 907-846-5222 (checked 2026-12-11)", '<a href="https://cityofwhalepass.com/departments-%26-services-1" rel="noopener">City of Whale Pass</a>']),
  row(['<a href="naukati-bay-tides.html">Naukati Bay</a>', "No marine fuel float verified; Naukati Connection store sells gas, diesel &amp; propane", "Weekdays; call 907-629-4104 before counting on it. Nearest marine fuel dock: Petro 49, Craig (checked 2026-12-09)", '<a href="https://discoverpowisland.com/wp-content/uploads/guide-2025-web-3.pdf" rel="noopener">POW Chamber 2025 guide</a>']),
 ])
 cams = [(159, "Craig", "Craig waterfront and Bucareli Bay approaches"), (25, "Klawock", "four views from Klawock Airport over Klawock Inlet"),
         (104, "Hydaburg", "Sukkwan Strait and the town"), (1110, "Thorne Bay", "four-camera visual weather station over the bay"),
-        (1113, "Whale Pass", "Whale Passage, north-east Prince of Wales"), (226, "Edna Bay", "Kosciusko Island across Sea Otter Sound (one camera out of order)")]
+        (1113, "Whale Pass", "seaplane base on Whale Passage, north-east Prince of Wales; see the Whale Pass tides page"), (226, "Edna Bay", "Kosciusko Island across Sea Otter Sound (one camera out of order)")]
 cam_html = "\n".join(f'        <li><a href="https://weathercams.faa.gov/cameras/state/AK/cameraSite/{i}/summary" rel="noopener">FAA WeatherCams &mdash; {n}</a> ({d}; free public; link only)</li>' for i, n, d in cams)
 
 desc_e = E(desc)

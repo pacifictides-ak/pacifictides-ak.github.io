@@ -1464,3 +1464,33 @@ body.port-kasaan table.currents td:last-child { white-space: nowrap; }
   body.port-kasaan .ka-mast { display: none; }
   body.port-kasaan .ka-callout, body.port-kasaan #local-directory { background-image: none; }
 }
+
+/* Whale Pass (2026-12-11) — Whale Passage, city float & seaplane float, humpback fluke, karst caves (original SVG artwork) */
+body.port-whale-pass .port-photo-pair__label { border-left: 3px solid #2f5d6b; }
+body.port-whale-pass .wp-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e4e9e5 url("assets/ports/whale-pass/wp-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-whale-pass .wp-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #2f5d6b;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #eef2f1 url("assets/ports/whale-pass/wp-fluke-current.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-whale-pass #local-directory {
+  background-image: url("assets/ports/whale-pass/wp-karst-skiff.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 96px auto;
+}
+body.port-whale-pass table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-whale-pass .wp-mast { display: none; }
+  body.port-whale-pass .wp-callout, body.port-whale-pass #local-directory { background-image: none; }
+}

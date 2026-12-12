@@ -2,6 +2,29 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Whale Pass, AK tide predictions & Kashevarof Passage currents (Whale Passage, north-east Prince of Wales Island)",
+      "path": "pages/whale-pass-tides.html",
+      "date_added": "2026-12-11",
+      "station": "9450938",
+      "currents": "PCT3161",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9450938",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PCT3161_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz036.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C05_WEB.pdf",
+        "https://nfdc.faa.gov/nfdcApps/services/ajv5/airportDisplay.jsp?airportId=96Z",
+        "https://cityofwhalepass.com/departments-%26-services-1",
+        "https://discoverpowisland.com/communities/whale-pass/",
+        "https://discoverpowisland.com/wp-content/uploads/guide-2025-web-3.pdf",
+        "https://www.akenergyauthority.org/Portals/0/What%20We%20Do/Rural%20Energy/Bulk%20Fuel%20Upgrade%20Program/Bulk%20Fuel%20Feb%202024%20List.pdf",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/1113/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=WGXA2",
+        "https://commons.wikimedia.org/wiki/File:20240529-CavernLakeCave-POW-0002_(54090935986).jpg",
+        "https://commons.wikimedia.org/wiki/File:TNF_ElCapitanCave01_(9601685867).jpg"
+      ]
+    },
+    {
       "title": "Kasaan, AK tide predictions & Kasaan Bay currents (Haida village on Kasaan Bay, east Prince of Wales Island)",
       "path": "pages/kasaan-tides.html",
       "date_added": "2026-12-10",

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 60" role="img" aria-label="A karst cave mouth with a stream running out of it toward a skiff on Whale Passage, recalling Cavern Lake and El Capitan Cave near Whale Pass">
+  <rect width="110" height="60" rx="6" fill="#e4ebe8"/>
+  <path d="M0 34 L18 14 L36 24 L54 10 L74 22 L92 12 L110 20 L110 42 L0 42 Z" fill="#4f6d5a"/>
+  <path d="M10 42 Q12 24 26 22 Q40 22 42 42 Z" fill="#a9a69a" stroke="#5c5a52" stroke-width="0.8"/>
+  <path d="M16 42 Q18 30 26 29 Q35 30 36 42 Z" fill="#1d1d1d"/>
+  <path d="M26 42 q8 6 24 4 q14 -2 26 2" stroke="#9fd0d8" stroke-width="2.2" fill="none"/>
+  <rect y="42" width="110" height="18" fill="#3f6b76"/>
+  <g stroke="#1e1e1e" stroke-width="0.9"><path d="M66 49 l26 0 l-4 5 l-19 0 Z" fill="#e9e3d3"/></g>
+  <rect x="86" y="45" width="3" height="5" fill="#3a3a3a"/>
+</svg>
