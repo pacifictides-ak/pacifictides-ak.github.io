@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" role="img" aria-label="Stylized Edna Bay: forested Kosciusko Island hills, the skeleton-tower entrance light with a red and white diamond daymark on Limestone Point, Entrance Island with kelp, the state float with a floatplane and a gillnetter, a fuel tank on the hill, and a sea otter floating on its back in Davidson Inlet">
+  <defs>
+    <linearGradient id="esky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c3cdd4"/><stop offset="1" stop-color="#ebece4"/></linearGradient>
+    <linearGradient id="esea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a6f78"/><stop offset="1" stop-color="#1b3940"/></linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#esky)"/>
+  <path d="M0 104 L90 58 L170 84 L260 40 L360 80 L450 56 L560 92 L660 66 L760 96 L860 70 L1000 100 L1200 88 L1200 140 L0 140 Z" fill="#98a8a1"/>
+  <path d="M0 124 L150 98 L320 116 L470 102 L620 124 L620 142 L0 142 Z" fill="#4b6a56"/>
+  <path d="M700 128 Q820 106 960 116 Q1080 120 1200 110 L1200 142 L700 142 Z" fill="#40604e"/>
+  <g fill="#2f4f3b">
+    <path d="M30 122 l7 -22 l7 22 Z"/><path d="M80 116 l6 -18 l6 18 Z"/><path d="M200 112 l7 -24 l7 24 Z"/><path d="M260 116 l6 -18 l6 18 Z"/><path d="M410 110 l7 -22 l7 22 Z"/><path d="M520 118 l6 -18 l6 18 Z"/>
+    <path d="M760 124 l7 -22 l7 22 Z"/><path d="M850 118 l6 -18 l6 18 Z"/><path d="M990 116 l7 -24 l7 24 Z"/><path d="M1100 112 l6 -20 l6 20 Z"/>
+  </g>
+  <text x="300" y="78" font-family="sans-serif" font-size="13" fill="#2c4036" opacity="0.75">Kosciusko Island</text>
+  <!-- bulk fuel tanks on the hill -->
+  <g fill="#d9d2bf" stroke="#5b4b36" stroke-width="1"><rect x="140" y="106" width="30" height="16" rx="7"/><rect x="176" y="108" width="24" height="14" rx="6"/></g>
+  <rect y="138" width="1200" height="82" fill="url(#esea)"/>
+  <g fill="none" stroke="#cfe0e0" stroke-width="1.3" opacity="0.5"><path d="M60 186 q12 -5 24 0 t24 0"/><path d="M470 204 q12 -5 24 0 t24 0"/><path d="M880 192 q12 -5 24 0 t24 0"/><path d="M1120 206 q12 -5 24 0 t24 0"/></g>
+  <!-- state float, gangway, floatplane, gillnetter -->
+  <path d="M250 137 L282 156" stroke="#5b4b36" stroke-width="3"/>
+  <rect x="220" y="156" width="230" height="7" fill="#c8b48a" stroke="#5b4b36" stroke-width="1"/>
+  <g stroke="#5b4b36" stroke-width="1"><line x1="270" y1="163" x2="270" y2="176"/><line x1="330" y1="163" x2="330" y2="176"/><line x1="390" y1="163" x2="390" y2="176"/></g>
+  <g transform="translate(300 140)"><rect x="0" y="6" width="62" height="7" rx="3" fill="#e9e4d6" stroke="#3a3a3a" stroke-width="1"/><rect x="18" y="0" width="22" height="7" rx="2" fill="#e9e4d6" stroke="#3a3a3a" stroke-width="1"/><rect x="-6" y="3" width="20" height="3" fill="#b0403a"/><line x1="8" y1="13" x2="8" y2="16" stroke="#3a3a3a"/><line x1="50" y1="13" x2="50" y2="16" stroke="#3a3a3a"/><rect x="0" y="16" width="58" height="3" rx="1.5" fill="#9a9a9a"/></g>
+  <g transform="translate(395 144)"><path d="M0 8 L46 8 L40 16 L4 16 Z" fill="#f1ede2" stroke="#3a3a3a" stroke-width="1"/><rect x="26" y="0" width="12" height="8" fill="#f1ede2" stroke="#3a3a3a" stroke-width="1"/><circle cx="10" cy="5" r="4" fill="#c44b2b"/></g>
+  <!-- Entrance Island with kelp -->
+  <path d="M690 150 Q730 136 780 146 Q800 152 790 158 L700 158 Z" fill="#3e5c49"/>
+  <g fill="#7a6a2c" opacity="0.8"><circle cx="805" cy="166" r="2"/><circle cx="815" cy="170" r="1.6"/><circle cx="826" cy="166" r="2"/><circle cx="798" cy="174" r="1.6"/></g>
+  <!-- Limestone Point skeleton tower light, red/white diamond daymark -->
+  <path d="M950 140 Q990 126 1040 138 L1040 142 L950 142 Z" fill="#8e8c80"/>
+  <g stroke="#3a3a3a" stroke-width="1.6" fill="none"><line x1="985" y1="134" x2="993" y2="96"/><line x1="1001" y1="134" x2="993" y2="96"/><line x1="988" y1="120" x2="998" y2="120"/><line x1="990" y1="108" x2="996" y2="108"/></g>
+  <path d="M993 82 l9 9 l-9 9 l-9 -9 Z" fill="#f4f1ea" stroke="#3a3a3a" stroke-width="1"/>
+  <path d="M993 82 l9 9 l-9 0 Z M993 100 l-9 -9 l9 0 Z" fill="#b8352d"/>
+  <circle cx="993" cy="78" r="3" fill="#f2c94c"/>
+  <!-- sea otter on its back -->
+  <g transform="translate(560 182)"><ellipse cx="0" cy="0" rx="26" ry="6" fill="#5a4330"/><circle cx="-26" cy="-3" r="7" fill="#7a5d44"/><circle cx="-28" cy="-4" r="1.2" fill="#1e1e1e"/><ellipse cx="-8" cy="-6" rx="5" ry="3" fill="#d8c9a8"/><path d="M24 -1 q8 -6 12 -2" stroke="#5a4330" stroke-width="3" fill="none"/></g>
+</svg>

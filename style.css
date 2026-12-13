@@ -1494,3 +1494,33 @@ body.port-whale-pass table.currents td:last-child { white-space: nowrap; }
   body.port-whale-pass .wp-mast { display: none; }
   body.port-whale-pass .wp-callout, body.port-whale-pass #local-directory { background-image: none; }
 }
+
+/* Edna Bay (2026-12-12) — Limestone Point entrance light, state float, sea otter, Warren Channel sets (original SVG artwork) */
+body.port-edna-bay .port-photo-pair__label { border-left: 3px solid #8a3b30; }
+body.port-edna-bay .eb-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e7e9e2 url("assets/ports/edna-bay/eb-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-edna-bay .eb-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #8a3b30;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #f3efec url("assets/ports/edna-bay/eb-otter-current.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-edna-bay #local-directory {
+  background-image: url("assets/ports/edna-bay/eb-fuel-skiff.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 96px auto;
+}
+body.port-edna-bay table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-edna-bay .eb-mast { display: none; }
+  body.port-edna-bay .eb-callout, body.port-edna-bay #local-directory { background-image: none; }
+}

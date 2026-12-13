@@ -2,6 +2,33 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Edna Bay, AK tide predictions & Warren Channel currents (Kosciusko Island, Davidson Inlet)",
+      "path": "pages/edna-bay-tides.html",
+      "date_added": "2026-12-12",
+      "station": "9450859",
+      "currents": "SEA0622",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9450859",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=SEA0622_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz641.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz035.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C06_WEB.pdf",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C07_WEB.pdf",
+        "https://www.cityofednabay.org/docks",
+        "https://www.cityofednabay.org/bulkfuel",
+        "https://www.cityofednabay.org/contact",
+        "https://discoverpowisland.com/communities/edna-bay/",
+        "https://discoverpowisland.com/wp-content/uploads/guide-2025-web-3.pdf",
+        "https://www.ednabaycabins.com/journey",
+        "https://taquanair.com/flights/",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/226/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=CDEA2",
+        "https://commons.wikimedia.org/wiki/File:Village_of_Shakan,_northwest_coast_of_Kosciusko_Island,_ca_1912_(THWAITES_263).jpeg",
+        "https://commons.wikimedia.org/wiki/File:Edna_Bay_AK_Scenic_View.PNG"
+      ]
+    },
+    {
       "title": "Whale Pass, AK tide predictions & Kashevarof Passage currents (Whale Passage, north-east Prince of Wales Island)",
       "path": "pages/whale-pass-tides.html",
       "date_added": "2026-12-11",

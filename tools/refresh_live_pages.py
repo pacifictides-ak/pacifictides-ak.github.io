@@ -42,6 +42,7 @@ PORTS = [
  ("naukati-bay","9450817",["pkz641","pkz035"],["CRGA2","CDEA2","SPXA2"]),
  ("kasaan","9450581",["pkz036"],["SPXA2","GIXA2","WGXA2"]),
  ("whale-pass","9450938",["pkz036"],["WGXA2","CDEA2","SPXA2"]),
+ ("edna-bay","9450859",["pkz641","pkz035"],["CDEA2","CRGA2","46145"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -59,6 +60,7 @@ CURRENTS = {
  "naukati-bay": ("PCT3456", "Tuxekan Passage, 0.2 mile S of Tuxekan"),
  "kasaan": ("SEA0709", "Happy Harbor, Kasaan Island, Kasaan Bay", "14"),
  "whale-pass": ("PCT3161", "Kashevarof Passage, north entrance"),
+ "edna-bay": ("SEA0622", "Warren Channel"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {

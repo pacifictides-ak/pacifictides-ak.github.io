@@ -419,6 +419,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="naukati-bay-tides.html">Naukati Bay tides</a></li>
         <li><a href="kasaan-tides.html">Kasaan tides</a></li>
         <li><a href="whale-pass-tides.html">Whale Pass tides</a></li>
+        <li><a href="edna-bay-tides.html">Edna Bay tides</a></li>
         <li><a href="port-alexander-tides.html">Port Alexander tides</a></li>
         <li><a href="tenakee-springs-tides.html">Tenakee Springs tides</a></li>
         <li><a href="gustavus-tides.html">Gustavus tides</a></li>
