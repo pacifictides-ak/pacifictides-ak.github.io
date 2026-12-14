@@ -2,6 +2,32 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Auke Bay (Juneau), AK tide predictions & Saginaw Channel currents (Statter Harbor)",
+      "path": "pages/auke-bay-tides.html",
+      "date_added": "2026-12-13",
+      "station": "9452263",
+      "currents": "SEA0818",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9452263",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=SEA0818_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz031.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz013.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C09_WEB.pdf",
+        "https://juneau.org/harbors/facilities",
+        "https://juneau.org/harbors/fuel-docks-private-marinas",
+        "https://juneau.org/harbors/contact-us",
+        "https://dehartsaukebaystore.com/",
+        "https://www.traveljuneau.com/listing/auke-bay-motor-lodge/51918/",
+        "https://chansthaikitchen.com/location/",
+        "https://tools.usps.com/locations/details/1439374",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/257/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=SRXA2",
+        "https://commons.wikimedia.org/wiki/File:Juneau_Auke_Bay_Aerial_0595.jpg",
+        "https://commons.wikimedia.org/wiki/File:Starter_Harbor_Winter_Snow.jpg"
+      ]
+    },
+    {
       "title": "Edna Bay, AK tide predictions & Warren Channel currents (Kosciusko Island, Davidson Inlet)",
       "path": "pages/edna-bay-tides.html",
       "date_added": "2026-12-12",

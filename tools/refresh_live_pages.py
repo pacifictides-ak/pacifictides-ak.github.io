@@ -43,6 +43,7 @@ PORTS = [
  ("kasaan","9450581",["pkz036"],["SPXA2","GIXA2","WGXA2"]),
  ("whale-pass","9450938",["pkz036"],["WGXA2","CDEA2","SPXA2"]),
  ("edna-bay","9450859",["pkz641","pkz035"],["CDEA2","CRGA2","46145"]),
+ ("auke-bay","9452263",["pkz031","pkz013"],["SRXA2","ABYA2","PTLA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -61,6 +62,8 @@ CURRENTS = {
  "kasaan": ("SEA0709", "Happy Harbor, Kasaan Island, Kasaan Bay", "14"),
  "whale-pass": ("PCT3161", "Kashevarof Passage, north entrance"),
  "edna-bay": ("SEA0622", "Warren Channel"),
+ # SEA0815 Coghlan Island (nearest) is "weak and variable"; Saginaw Channel bin 1 is the route north
+ "auke-bay": ("SEA0818", "Saginaw Channel, 2 miles E of Point Retreat", "1"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
@@ -79,6 +82,8 @@ BUOY_NAMES = {
  "CRVA2": "Cordova (CRVA2, NOAA 9454050)",
  "JNEA2": "Juneau (JNEA2, NOAA 9452210)",
  "PTLA2": "Portland Island (PTLA2, off Auke Bay)",
+ "SRXA2": "Statter Harbor (SRXA2, Marine Exchange of Alaska, Auke Bay)",
+ "ABYA2": "Auke Bay Lab Dock (ABYA2, NWS Juneau)",
  "SCXA2": "Scull Island (SCXA2, Stephens Passage)",
  "KECA2": "Ketchikan (KECA2, NOAA 9450460)",
  "GIXA2": "Guard Island (GIXA2, Marine Exchange of Alaska, north end of Tongass Narrows)",

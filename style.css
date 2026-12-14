@@ -1524,3 +1524,33 @@ body.port-edna-bay table.currents td:last-child { white-space: nowrap; }
   body.port-edna-bay .eb-mast { display: none; }
   body.port-edna-bay .eb-callout, body.port-edna-bay #local-directory { background-image: none; }
 }
+
+/* Auke Bay port flavor (2026-12-13) — original SVGs in assets/ports/auke-bay/ */
+body.port-auke-bay .port-photo-pair__label { border-left: 3px solid #2f5d7c; }
+body.port-auke-bay .ab-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e3e8ea url("assets/ports/auke-bay/ab-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-auke-bay .ab-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #2f5d7c;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #eef2f4 url("assets/ports/auke-bay/ab-fluke-current.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-auke-bay #local-directory {
+  background-image: url("assets/ports/auke-bay/ab-fuel-skiff.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 96px auto;
+}
+body.port-auke-bay table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-auke-bay .ab-mast { display: none; }
+  body.port-auke-bay .ab-callout, body.port-auke-bay #local-directory { background-image: none; }
+}

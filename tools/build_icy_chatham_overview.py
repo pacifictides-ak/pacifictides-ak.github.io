@@ -496,6 +496,7 @@ page = f"""<!DOCTYPE html>
       <h2>Other Alaska ports</h2>
       <ul>
         <li><a href="juneau-tides.html">Juneau tides</a></li>
+        <li><a href="auke-bay-tides.html">Auke Bay tides</a></li>
         <li><a href="sitka-tides.html">Sitka tides</a></li>
         <li><a href="haines-tides.html">Haines tides</a></li>
         <li><a href="skagway-tides.html">Skagway tides</a></li>

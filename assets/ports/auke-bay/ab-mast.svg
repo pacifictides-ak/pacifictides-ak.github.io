@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" role="img" aria-label="Stylized Auke Bay: snowy Coast Mountains with a glacier tongue, forested Coghlan Island, the Statter Harbor floating breakwater with its light, boats in the slips, a state ferry at the terminal and a humpback whale fluke in the bay">
+  <defs>
+    <linearGradient id="asky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c6d0"/><stop offset="1" stop-color="#e9ece8"/></linearGradient>
+    <linearGradient id="asea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d6f80"/><stop offset="1" stop-color="#1c3542"/></linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#asky)"/>
+  <path d="M0 110 L80 70 L150 92 L250 34 L330 76 L420 46 L520 88 L610 52 L700 84 L800 30 L890 72 L980 50 L1080 86 L1200 64 L1200 140 L0 140 Z" fill="#9aa8b0"/>
+  <g fill="#f4f6f7"><path d="M250 34 L275 50 L262 52 L250 46 L238 54 L226 50 Z"/><path d="M420 46 L442 60 L428 60 L420 56 L410 62 L400 58 Z"/><path d="M610 52 L634 68 L620 66 L610 62 L598 68 L588 64 Z"/><path d="M800 30 L830 52 L812 50 L800 44 L786 52 L772 48 Z"/><path d="M980 50 L1002 64 L990 64 L980 58 L968 64 L958 60 Z"/></g>
+  <path d="M0 126 L140 104 L300 120 L460 108 L600 124 L600 142 L0 142 Z" fill="#46664f"/>
+  <path d="M600 124 Q700 132 760 130 Q860 108 980 118 Q1090 122 1200 112 L1200 142 L600 142 Z" fill="#3e5d4a"/>
+  <path d="M786 50 Q804 84 792 128 L822 128 Q814 84 826 52 Z" fill="#dfe9ee"/>
+  <g fill="#2d4b38"><path d="M40 124 l7 -22 l7 22 Z"/><path d="M110 116 l6 -18 l6 18 Z"/><path d="M220 116 l7 -24 l7 24 Z"/><path d="M380 114 l7 -22 l7 22 Z"/><path d="M500 118 l6 -18 l6 18 Z"/><path d="M820 124 l7 -22 l7 22 Z"/><path d="M930 116 l6 -18 l6 18 Z"/><path d="M1060 116 l7 -24 l7 24 Z"/></g>
+  <rect y="140" width="1200" height="80" fill="url(#asea)"/>
+  <g fill="none" stroke="#cfdde4" stroke-width="1.4" opacity="0.5"><path d="M40 196 q20 -6 40 0 t40 0"/><path d="M300 206 q20 -6 40 0 t40 0"/><path d="M900 200 q20 -6 40 0 t40 0"/></g>
+  <rect x="560" y="150" width="380" height="7" fill="#8d8a7f"/>
+  <rect x="932" y="132" width="5" height="20" fill="#e9e3d0"/><circle cx="934.5" cy="130" r="4" fill="#3fbf5a"/>
+  <g fill="#e8e4da"><rect x="600" y="160" width="250" height="4" fill="#8d8a7f"/><path d="M610 160 l38 0 l-6 -8 l-26 0 Z"/><path d="M660 160 l44 0 l-6 -9 l-30 0 Z"/><path d="M720 160 l34 0 l-5 -7 l-24 0 Z"/><path d="M770 160 l40 0 l-6 -8 l-28 0 Z"/></g>
+  <g stroke="#e8e4da" stroke-width="1.5"><line x1="682" y1="151" x2="682" y2="112"/><line x1="790" y1="152" x2="790" y2="122"/></g>
+  <g transform="translate(330 150)"><path d="M0 0 L150 0 L140 14 L8 14 Z" fill="#f2f2ee"/><rect x="30" y="-14" width="80" height="14" fill="#f2f2ee"/><rect x="50" y="-24" width="40" height="10" fill="#f2f2ee"/><rect x="62" y="-34" width="10" height="10" fill="#1d4f8a"/><rect x="0" y="8" width="150" height="3" fill="#1d4f8a"/></g>
+  <g transform="translate(1040 182)" fill="#1a2b33"><path d="M0 0 C-6 -10 -22 -14 -30 -8 C-20 -6 -10 -2 -2 6 Z"/><path d="M4 0 C10 -10 26 -14 34 -8 C24 -6 14 -2 6 6 Z"/><rect x="-3" y="2" width="9" height="16"/></g>
+  <text x="24" y="210" font-family="Georgia, serif" font-size="20" fill="#e9eef0" opacity="0.9">Auke Bay · Statter Harbor</text>
+</svg>

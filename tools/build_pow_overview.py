@@ -293,6 +293,7 @@ TEMPLATE = r"""<!DOCTYPE html>
         <li><a href="kasaan-tides.html">Kasaan tides</a></li>
         <li><a href="whale-pass-tides.html">Whale Pass tides</a></li>
         <li><a href="edna-bay-tides.html">Edna Bay tides</a></li>
+        <li><a href="auke-bay-tides.html">Auke Bay tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a> (across Clarence Strait by the Hollis ferry)</li>
         <li><a href="wrangell-tides.html">Wrangell tides</a></li>
         <li><a href="petersburg-tides.html">Petersburg tides</a></li>

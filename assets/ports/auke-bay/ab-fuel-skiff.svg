@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 64" role="img" aria-label="A harbor fuel-dock pump on a float beside a skiff">
+  <rect width="96" height="64" rx="8" fill="#eef1ee"/>
+  <rect y="44" width="96" height="20" fill="#5a7b88"/>
+  <rect x="8" y="38" width="44" height="6" fill="#8d8a7f"/>
+  <rect x="16" y="14" width="16" height="24" rx="2" fill="#b33a2e"/><rect x="19" y="18" width="10" height="7" fill="#f3efe6"/>
+  <path d="M32 20 q8 0 8 10 l0 6" fill="none" stroke="#333" stroke-width="2"/>
+  <path d="M54 46 l34 0 l-5 8 l-26 0 Z" fill="#e8e4da" stroke="#555" stroke-width="0.8"/><rect x="58" y="40" width="5" height="6" fill="#444"/>
+</svg>

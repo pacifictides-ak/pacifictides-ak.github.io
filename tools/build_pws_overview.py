@@ -398,6 +398,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="homer-tides.html">Homer tides</a></li>
         <li><a href="kodiak-tides.html">Kodiak tides</a></li>
         <li><a href="juneau-tides.html">Juneau tides</a></li>
+        <li><a href="auke-bay-tides.html">Auke Bay tides</a></li>
         <li><a href="sitka-tides.html">Sitka tides</a></li>
         <li><a href="wrangell-tides.html">Wrangell tides</a></li>
         <li><a href="yakutat-tides.html">Yakutat tides</a></li>
