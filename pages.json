@@ -2,6 +2,27 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Kupreanof, AK tide predictions & Wrangell Narrows currents (Turn Point, across from Petersburg)",
+      "path": "pages/kupreanof-tides.html",
+      "date_added": "2026-12-14",
+      "station": "9451434",
+      "currents": "PCT3796",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9451434",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PCT3796_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz034.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz035.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C07_WEB.pdf",
+        "https://www.recreation.gov/camping/campgrounds/232996",
+        "https://www.petersburgak.gov/harbor",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/186/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=FFIA2",
+        "https://commons.wikimedia.org/wiki/File:Kuprenof_135.jpg",
+        "https://commons.wikimedia.org/wiki/File:Wrangell_Narrows_4189.png"
+      ]
+    },
+    {
       "title": "Auke Bay (Juneau), AK tide predictions & Saginaw Channel currents (Statter Harbor)",
       "path": "pages/auke-bay-tides.html",
       "date_added": "2026-12-13",

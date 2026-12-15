@@ -44,6 +44,7 @@ PORTS = [
  ("whale-pass","9450938",["pkz036"],["WGXA2","CDEA2","SPXA2"]),
  ("edna-bay","9450859",["pkz641","pkz035"],["CDEA2","CRGA2","46145"]),
  ("auke-bay","9452263",["pkz031","pkz013"],["SRXA2","ABYA2","PTLA2"]),
+ ("kupreanof","9451434",["pkz034","pkz035"],["FFIA2","WGXA2","CDEA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -64,6 +65,8 @@ CURRENTS = {
  "edna-bay": ("SEA0622", "Warren Channel"),
  # SEA0815 Coghlan Island (nearest) is "weak and variable"; Saginaw Channel bin 1 is the route north
  "auke-bay": ("SEA0818", "Saginaw Channel, 2 miles E of Point Retreat", "1"),
+ # Turn Point (subordinate to SEA0103 bin 8) is the strongest-current reach of the north Narrows
+ "kupreanof": ("PCT3796", "Turn Point, Wrangell Narrows"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {

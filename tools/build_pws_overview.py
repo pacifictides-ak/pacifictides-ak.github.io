@@ -428,6 +428,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="pelican-tides.html">Pelican tides</a></li>
         <li><a href="craig-tides.html">Craig tides</a></li>
         <li><a href="petersburg-tides.html">Petersburg tides</a></li>
+        <li><a href="kupreanof-tides.html">Kupreanof tides</a></li>
         <li><a href="dutch-harbor-tides.html">Dutch Harbor tides</a></li>
         <li><a href="unalaska-tides.html">Unalaska tides</a></li>
       </ul>

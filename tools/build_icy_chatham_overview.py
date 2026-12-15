@@ -502,6 +502,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="skagway-tides.html">Skagway tides</a></li>
         <li><a href="yakutat-tides.html">Yakutat tides</a></li>
         <li><a href="petersburg-tides.html">Petersburg tides</a></li>
+        <li><a href="kupreanof-tides.html">Kupreanof tides</a></li>
         <li><a href="wrangell-tides.html">Wrangell tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a></li>
         <li><a href="craig-tides.html">Craig tides</a></li>

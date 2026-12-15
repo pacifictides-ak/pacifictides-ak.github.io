@@ -1554,3 +1554,33 @@ body.port-auke-bay table.currents td:last-child { white-space: nowrap; }
   body.port-auke-bay .ab-mast { display: none; }
   body.port-auke-bay .ab-callout, body.port-auke-bay #local-directory { background-image: none; }
 }
+
+/* Kupreanof port flavor (2026-12-14) — original SVGs in assets/ports/kupreanof/ */
+body.port-kupreanof .port-photo-pair__label { border-left: 3px solid #3d6b4f; }
+body.port-kupreanof .kp-mast {
+  aspect-ratio: 1200 / 220;
+  min-height: 70px;
+  margin: 0.5rem 0 1rem;
+  border-radius: var(--radius, 10px);
+  background: #e4e9e6 url("assets/ports/kupreanof/kp-mast.svg") center / cover no-repeat;
+  border: 1px solid var(--line, #d2dde6);
+}
+body.port-kupreanof .kp-callout {
+  border: 1px solid var(--line, #d2dde6);
+  border-left: 4px solid #3d6b4f;
+  border-radius: var(--radius, 10px);
+  padding: 0.9rem 5.2rem 0.6rem 1rem;
+  margin: 1rem 0;
+  background: #eef3f0 url("assets/ports/kupreanof/kp-current.svg") right 0.8rem top 0.7rem / 72px 48px no-repeat;
+}
+body.port-kupreanof #local-directory {
+  background-image: url("assets/ports/kupreanof/kp-skiff-trail.svg");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem top 0.6rem;
+  background-size: 96px auto;
+}
+body.port-kupreanof table.currents td:last-child { white-space: nowrap; }
+@media print {
+  body.port-kupreanof .kp-mast { display: none; }
+  body.port-kupreanof .kp-callout, body.port-kupreanof #local-directory { background-image: none; }
+}
