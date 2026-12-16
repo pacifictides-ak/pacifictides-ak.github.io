@@ -405,6 +405,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="skagway-tides.html">Skagway tides</a></li>
         <li><a href="haines-tides.html">Haines tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a></li>
+        <li><a href="metlakatla-tides.html">Metlakatla tides</a></li>
         <li><a href="elfin-cove-tides.html">Elfin Cove tides</a></li>
         <li><a href="icy-strait-chatham-tides.html">Icy Strait &amp; Chatham Strait overview</a></li>
         <li><a href="angoon-tides.html">Angoon tides</a></li>

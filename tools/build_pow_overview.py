@@ -295,6 +295,7 @@ TEMPLATE = r"""<!DOCTYPE html>
         <li><a href="edna-bay-tides.html">Edna Bay tides</a></li>
         <li><a href="auke-bay-tides.html">Auke Bay tides</a></li>
         <li><a href="ketchikan-tides.html">Ketchikan tides</a> (across Clarence Strait by the Hollis ferry)</li>
+        <li><a href="metlakatla-tides.html">Metlakatla tides</a> (Annette Island, south of Ketchikan)</li>
         <li><a href="wrangell-tides.html">Wrangell tides</a></li>
         <li><a href="petersburg-tides.html">Petersburg tides</a></li>
         <li><a href="kupreanof-tides.html">Kupreanof tides</a></li>
@@ -546,7 +547,7 @@ cams = [(159, "Craig", "Craig waterfront and Bucareli Bay approaches"), (25, "Kl
         (104, "Hydaburg", "Sukkwan Strait and the town"), (1110, "Thorne Bay", "four-camera visual weather station over the bay"),
         (1113, "Whale Pass", "seaplane base on Whale Passage, north-east Prince of Wales; see the Whale Pass tides page"), (226, "Edna Bay", "seaplane float at Edna Bay, Kosciusko Island, across Sea Otter Sound (east camera out of order); see the Edna Bay tides page")]
 # FAA sites whose images have gone stale: keep the name, drop the link, add a dated note (relink when fresh again)
-PAUSED_CAMS = {1113: "link paused 2026-12-14: FAA shows no new image from any of its four views since about 6:35 AM AKST Dec 14 (checked 9:25 PM AKST); we will relink when it updates"}
+PAUSED_CAMS = {}  # 1113 Whale Pass relinked 2026-12-15 (all four views fresh at 9:45 PM AKST)
 cam_html = "\n".join(
     (f'        <li>FAA WeatherCams &mdash; {n} ({d}; free public) &mdash; <em>{PAUSED_CAMS[i]}</em></li>' if i in PAUSED_CAMS else
      f'        <li><a href="https://weathercams.faa.gov/cameras/state/AK/cameraSite/{i}/summary" rel="noopener">FAA WeatherCams &mdash; {n}</a> ({d}; free public; link only)</li>')

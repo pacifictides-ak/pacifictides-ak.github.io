@@ -2,6 +2,28 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Metlakatla, AK tide predictions & Port Chester currents (Annette Islands Reserve, south of Ketchikan)",
+      "path": "pages/metlakatla-tides.html",
+      "date_added": "2026-12-15",
+      "station": "9450314",
+      "currents": "PCT2891",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9450314",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PCT2891_1",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz036.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz641.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C05_WEB.pdf",
+        "https://www.metlakatla.com/tourism/",
+        "https://www.metlakatla.com/directory/",
+        "https://dot.alaska.gov/amhs/comm/metlakatla.shtml",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/123/summary",
+        "https://www.ndbc.noaa.gov/station_page.php?station=SXXA2",
+        "https://commons.wikimedia.org/wiki/File:Metlakatla_from_the_water,_ca_1914_(CURTIS_1924).jpeg",
+        "https://commons.wikimedia.org/wiki/File:Metlakatla,_Alaska.jpg"
+      ]
+    },
+    {
       "title": "Kupreanof, AK tide predictions & Wrangell Narrows currents (Turn Point, across from Petersburg)",
       "path": "pages/kupreanof-tides.html",
       "date_added": "2026-12-14",
