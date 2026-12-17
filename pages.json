@@ -2,6 +2,20 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Seldovia, AK tide predictions & Seldovia Bay currents (Kachemak Bay)",
+      "path": "pages/seldovia-tides.html",
+      "date_added": "2026-12-16",
+      "station": "9455500",
+      "currents": "COI0513",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9455500",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz741.txt",
+        "https://www.cityofseldovia.com/",
+        "https://www.webcoos.org/cameras/seldovia_dock/"
+      ]
+    },
+    {
       "title": "Metlakatla, AK tide predictions & Port Chester currents (Annette Islands Reserve, south of Ketchikan)",
       "path": "pages/metlakatla-tides.html",
       "date_added": "2026-12-15",

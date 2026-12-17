@@ -86,7 +86,7 @@ Kenai / City Dock,AK,Southcentral Alaska,60.5544,-151.2583,harbor,NOAA,9455742,K
 Nikiski,AK,Southcentral Alaska,60.6833,-151.4,harbor,NOAA,9455760,NIKISKI,0.1,COI0801,Tesoro Pier,0.4,55,Alaska DOT&PF Harbors Map May 2018; AAHPA,,backlog
 Ninilchik,AK,Southcentral Alaska,60.05,-151.6667,harbor,NOAA,9455653,Ninilchik,1.0,PCT4976,"Ninilchik Harbor, northwest of",17.5,55,Alaska DOT&PF Harbors Map May 2018; AAHPA,,backlog
 Port MacKenzie,AK,Southcentral Alaska,61.268,-149.915,harbor,NOAA,9455934,Port MacKenzie,0.1,COI0211,Port Mackenzie,0.1,55,Alaska DOT&PF Harbors Map May 2018; AAHPA,,backlog
-Seldovia,AK,Southcentral Alaska,59.4381,-151.7114,harbor,NOAA,9455500,"SELDOVIA, Kachemak Bay",0.5,COI0513,Seldovia,5.5,55,Alaska DOT&PF Harbors Map May 2018; AAHPA,,backlog
+Seldovia,AK,Southcentral Alaska,59.4381,-151.7114,harbor,NOAA,9455500,"SELDOVIA, Kachemak Bay",0.5,COI0513,Seldovia,5.5,55,Alaska DOT&PF Harbors Map May 2018; AAHPA,"2026-12-16: current COI0513 bin 5 (API default, Seldovia Bay 2005 survey); OVIA2 Seldovia NDBC water-level/pressure station",shipped
 Tatitlek,AK,Southcentral Alaska,60.8647,-146.6786,harbor,NOAA,9454374,Busby Island,6.7,PWS0738,Tatitlek Narrows,6.6,55,Alaska DOT&PF Harbors Map May 2018; AAHPA,,backlog
 Alamitos Bay / Seal Beach,CA,California South Coast,33.745,-118.115,harbor,NOAA,9410686,"Long Beach, Inner Harbor",9.3,lb0101,Queens Gate,7.4,55,CA coastal public harbors (Coast Pilot / CAHBMPC / harbor districts),,backlog
 Avalon (Catalina),CA,California South Coast,33.343,-118.326,harbor,NOAA,9410079,"Avalon, Santa Catalina Island",0.2,,,,55,CA coastal public harbors (Coast Pilot / CAHBMPC / harbor districts),,backlog

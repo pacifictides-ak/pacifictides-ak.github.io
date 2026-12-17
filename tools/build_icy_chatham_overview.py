@@ -510,6 +510,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="prince-william-sound-tides.html">Prince William Sound tides</a></li>
         <li><a href="kodiak-tides.html">Kodiak tides</a></li>
         <li><a href="homer-tides.html">Homer tides</a></li>
+        <li><a href="seldovia-tides.html">Seldovia tides</a></li>
         <li><a href="dutch-harbor-tides.html">Dutch Harbor tides</a></li>
       </ul>
       <p><a href="../index.html">All Pacific Tides ports</a>

@@ -46,6 +46,7 @@ PORTS = [
  ("auke-bay","9452263",["pkz031","pkz013"],["SRXA2","ABYA2","PTLA2"]),
  ("kupreanof","9451434",["pkz034","pkz035"],["FFIA2","WGXA2","CDEA2"]),
  ("metlakatla","9450314",["pkz036","pkz641"],["SXXA2","MRYA2","46145"]),
+ ("seldovia","9455500",["pkz741","pkz742"],["OVIA2","FILA2","46108"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -70,9 +71,12 @@ CURRENTS = {
  "kupreanof": ("PCT3796", "Turn Point, Wrangell Narrows"),
  # PCT2886 Village Point (nearest) is weak and variable with no predictions; Wharburton Island is the Port Chester approach
  "metlakatla": ("PCT2891", "Wharburton (Warburton) Island, Port Chester approach"),
+ # COI0513 is a 2005 survey site in Seldovia Bay; bin 5 (16 ft) is the NOAA API default
+ "seldovia": ("COI0513", "Seldovia Bay", "5"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
+ "OVIA2": "Seldovia (OVIA2, NOAA 9455500 water-level station on the City Dock)",
  "HMSA2": "Homer Spit (HMSA2, Marine Exchange of Alaska)",
  "46108": "Lower Cook Inlet buoy (46108, Alaska Ocean Observing System)",
  "FILA2": "Flat Island Light (FILA2)",
