@@ -47,6 +47,7 @@ PORTS = [
  ("kupreanof","9451434",["pkz034","pkz035"],["FFIA2","WGXA2","CDEA2"]),
  ("metlakatla","9450314",["pkz036","pkz641"],["SXXA2","MRYA2","46145"]),
  ("seldovia","9455500",["pkz741","pkz742"],["OVIA2","FILA2","46108"]),
+ ("ninilchik","9455653",["pkz742","pkz740"],["KNXA2","NKTA2","46108"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -73,6 +74,7 @@ CURRENTS = {
  "metlakatla": ("PCT2891", "Wharburton (Warburton) Island, Port Chester approach"),
  # COI0513 is a 2005 survey site in Seldovia Bay; bin 5 (16 ft) is the NOAA API default
  "seldovia": ("COI0513", "Seldovia Bay", "5"),
+ "ninilchik": ("PCT4976", "Ninilchik Harbor, northwest of", "1"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
