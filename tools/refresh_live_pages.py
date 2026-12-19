@@ -48,6 +48,7 @@ PORTS = [
  ("metlakatla","9450314",["pkz036","pkz641"],["SXXA2","MRYA2","46145"]),
  ("seldovia","9455500",["pkz741","pkz742"],["OVIA2","FILA2","46108"]),
  ("ninilchik","9455653",["pkz742","pkz740"],["KNXA2","NKTA2","46108"]),
+ ("anchor-point","9455606",["pkz742","pkz741"],["HMRA2","46108","HMSA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -75,6 +76,8 @@ CURRENTS = {
  # COI0513 is a 2005 survey site in Seldovia Bay; bin 5 (16 ft) is the NOAA API default
  "seldovia": ("COI0513", "Seldovia Bay", "5"),
  "ninilchik": ("PCT4976", "Ninilchik Harbor, northwest of", "1"),
+ # COI1203 default bin is 15 (12 ft, near surface); bin 1 is 104 ft
+ "anchor-point": ("COI1203", "Anchor Point, west of", "15"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
@@ -130,6 +133,7 @@ BUOY_NAMES = {
  "FFIA2": "Five Fingers (FFIA2, NDBC station at Five Finger Light, Frederick Sound)",
  "46205": "West Dixon Entrance buoy (46205, Environment and Climate Change Canada, off Haida Gwaii)",
  "PLXA2": "Port Alexander (PLXA2, NOAA 9451054 water-level station in the harbor)",
+ "HMRA2": "Homer, Kachemak Bay Reserve (HMRA2, about 17 NM south)",
 }
 def get(url):
     req = urllib.request.Request(url, headers=UA)

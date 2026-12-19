@@ -2,6 +2,20 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Anchor Point, AK tide predictions & Cook Inlet currents (Anchor Point Beach tractor launch)",
+      "path": "pages/anchor-point-tides.html",
+      "date_added": "2026-12-18",
+      "station": "9455606",
+      "currents": "COI1203",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9455606",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz742.txt",
+        "https://dnr.alaska.gov/parks/aspunits/kenai/anchorpt.htm",
+        "https://avo.alaska.edu/webcam/view/1065"
+      ]
+    },
+    {
       "title": "Ninilchik, AK tide predictions & Cook Inlet currents (Small Boat Harbor & Deep Creek)",
       "path": "pages/ninilchik-tides.html",
       "date_added": "2026-12-17",
