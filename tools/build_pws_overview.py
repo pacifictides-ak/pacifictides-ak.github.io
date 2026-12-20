@@ -211,7 +211,7 @@ compare = "\n".join([
       'Shoreside Petroleum commercial fuel dock', '<a href="https://www.cityofcordova.net/150-ton-travel-lift-and-shipyard/" rel="noopener">City 150-ton travel lift</a> + 160&nbsp;ft and 180&nbsp;ft tidal grids', f'{proc_by["cordova"]}',
       'No road to the rest of Alaska: AMHS ferry or air (CDV)']),
  row(['Tatitlek', 'NOAA <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9454374" rel="noopener">9454374</a> Busby Island (6.7&nbsp;km)', 'PKZ722 Valdez Arm (Tatitlek Narrows)', 'VDZA2 · 46060', 'Small state/community harbor (Alaska DOT&amp;PF harbor list); no Pacific Tides page yet', '&mdash;', '&mdash;', '&mdash;', 'Boat or air only']),
- row(['Chenega Bay', 'NOAA <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9454764" rel="noopener">9454764</a> Sawmill Bay, Evans Island (3.4&nbsp;km; subordinate to Cordova)', 'PKZ726 Southwest Prince William Sound', '46081 · PPXA2', 'Small state/community harbor (Alaska DOT&amp;PF harbor list); no Pacific Tides page yet', '&mdash;', '&mdash;', '&mdash;', 'Boat or air only']),
+ row(['Chenega Bay', 'NOAA <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9454764" rel="noopener">9454764</a> Sawmill Bay, Evans Island (3.4&nbsp;km; subordinate to Cordova)', 'PKZ726 Southwest Prince William Sound', '46081 · PPXA2', '<a href="chenega-bay-tides.html">Chenega Bay tides</a>: small state/community harbor in Crab Bay (Alaska DOT&amp;PF harbor list); Sawmill Bay entrance currents PWS0715', '&mdash;', '&mdash;', '&mdash;', 'Boat or air only']),
 ])
 
 lows_line = " · ".join(f"{TOWN[k]} {tstr(t)} ({hstr(v)})" for k, (t, v) in fl.items())
@@ -391,6 +391,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="whittier-tides.html">Whittier tides</a></li>
         <li><a href="valdez-tides.html">Valdez tides</a></li>
         <li><a href="cordova-tides.html">Cordova tides</a></li>
+        <li><a href="chenega-bay-tides.html">Chenega Bay tides</a></li>
       </ul>
       <h2>Other Alaska ports</h2>
       <ul>

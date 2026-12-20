@@ -49,6 +49,7 @@ PORTS = [
  ("seldovia","9455500",["pkz741","pkz742"],["OVIA2","FILA2","46108"]),
  ("ninilchik","9455653",["pkz742","pkz740"],["KNXA2","NKTA2","46108"]),
  ("anchor-point","9455606",["pkz742","pkz741"],["HMRA2","46108","HMSA2"]),
+ ("chenega-bay","9454764",["pkz726"],["PPXA2","WIXA2","46081"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -78,6 +79,8 @@ CURRENTS = {
  "ninilchik": ("PCT4976", "Ninilchik Harbor, northwest of", "1"),
  # COI1203 default bin is 15 (12 ft, near surface); bin 1 is 104 ft
  "anchor-point": ("COI1203", "Anchor Point, west of", "15"),
+ # PWS0715 default bin is 12 (14 ft, near surface)
+ "chenega-bay": ("PWS0715", "Sawmill Bay Entrance, Evans Island", "12"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {

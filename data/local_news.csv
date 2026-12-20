@@ -249,3 +249,10 @@ anchor-point,Peninsula Clarion,https://www.peninsulaclarion.com/,Kenai Peninsula
 anchor-point,KDLL Public Radio (91.9 FM),https://www.kdll.org/,Central Kenai Peninsula public radio — verified 2026-12-18
 anchor-point,KDLL Local News,https://www.kdll.org/local-news,KDLL Kenai Peninsula newsroom — verified 2026-12-18
 anchor-point,Alaska Public Media,https://alaskapublic.org/,Statewide public media — verified 2026-12-18
+chenega-bay,KCHU Public Radio (Prince William Sound; Chenega Bay translator),https://kchu.org/,PWS public radio with a Chenega Bay translator (per PWS overview) — verified 2026-12-19 via fetch (curl gets a captcha page)
+chenega-bay,The Cordova Times (Prince William Sound),https://thecordovatimes.com/,PWS newspaper est. 1914 — verified 2026-12-19 via fetch (curl gets a captcha page)
+chenega-bay,Cordova Radio (KLAM-AM / KCDV-FM),https://cordovaradio.com/,Cordova / PWS radio — verified HTTP 200 2026-12-19
+chenega-bay,Anchorage Daily News,https://www.adn.com/,Statewide daily — verified HTTP 200 2026-12-19
+chenega-bay,Alaska Public Media,https://alaskapublic.org/,Statewide public media — verified HTTP 200 2026-12-19
+chenega-bay,Alaska's News Source (KTUU/KYES),https://www.alaskasnewssource.com/,Anchorage TV news — verified HTTP 200 2026-12-19
+chenega-bay,Alaska Beacon,https://alaskabeacon.com/,Statewide nonprofit news — verified HTTP 200 2026-12-19

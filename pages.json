@@ -2,6 +2,21 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Chenega Bay, AK tide predictions & Sawmill Bay entrance currents (Evans Island, southwest Prince William Sound)",
+      "path": "pages/chenega-bay-tides.html",
+      "date_added": "2026-12-19",
+      "station": "9454764",
+      "currents": "PWS0715",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9454764",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz726.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C04_WEB.pdf",
+        "https://dot.alaska.gov/amhs/comm/chb_tat.shtml",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/1126/summary"
+      ]
+    },
+    {
       "title": "Anchor Point, AK tide predictions & Cook Inlet currents (Anchor Point Beach tractor launch)",
       "path": "pages/anchor-point-tides.html",
       "date_added": "2026-12-18",
