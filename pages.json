@@ -2,6 +2,21 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Saxman, AK tide predictions & Tongass Narrows currents (Saxman Seaport, southeast of Ketchikan)",
+      "path": "pages/saxman-tides.html",
+      "date_added": "2026-12-20",
+      "station": "9450460",
+      "currents": "PCT2781",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9450460",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz036.txt",
+        "https://www.saxman.gov/1230/Seaport-Rentals-and-Moorage",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp8/CPB8_C04_WEB.pdf",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/117/summary"
+      ]
+    },
+    {
       "title": "Chenega Bay, AK tide predictions & Sawmill Bay entrance currents (Evans Island, southwest Prince William Sound)",
       "path": "pages/chenega-bay-tides.html",
       "date_added": "2026-12-19",

@@ -50,6 +50,7 @@ PORTS = [
  ("ninilchik","9455653",["pkz742","pkz740"],["KNXA2","NKTA2","46108"]),
  ("anchor-point","9455606",["pkz742","pkz741"],["HMRA2","46108","HMSA2"]),
  ("chenega-bay","9454764",["pkz726"],["PPXA2","WIXA2","46081"]),
+ ("saxman","9450460",["pkz036","pkz641"],["SXXA2","KECA2","GIXA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -81,6 +82,8 @@ CURRENTS = {
  "anchor-point": ("COI1203", "Anchor Point, west of", "15"),
  # PWS0715 default bin is 12 (14 ft, near surface)
  "chenega-bay": ("PWS0715", "Sawmill Bay Entrance, Evans Island", "12"),
+ # PCT2781 Saxman Spire (subordinate to SEA0103 bin 8); gentle, ~1 kt ebb in December
+ "saxman": ("PCT2781", "Saxman Spire, 0.2 mile south of, Tongass Narrows"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
