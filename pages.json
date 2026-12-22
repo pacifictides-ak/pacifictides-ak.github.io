@@ -2,6 +2,22 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Tatitlek, AK tide predictions & Valdez Arm currents (Busby Island, Tatitlek Narrows)",
+      "path": "pages/tatitlek-tides.html",
+      "date_added": "2026-12-21",
+      "station": "9454374",
+      "currents": "PWS0744",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9454374",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PWS0744_19",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz722.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C04_WEB.pdf",
+        "https://dot.alaska.gov/project_info/docs/2022_AMHS_sc_report/TATITLEK.pdf",
+        "https://weathercams.faa.gov/cameras/cameraSite/264/details/panorama"
+      ]
+    },
+    {
       "title": "Saxman, AK tide predictions & Tongass Narrows currents (Saxman Seaport, southeast of Ketchikan)",
       "path": "pages/saxman-tides.html",
       "date_added": "2026-12-20",

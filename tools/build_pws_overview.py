@@ -210,7 +210,7 @@ compare = "\n".join([
       'City of Cordova Harbor <a href="tel:9074246400">907-424-6400</a>; VHF 16, work Ch 68; office 7 days 8&ndash;5',
       'Shoreside Petroleum commercial fuel dock', '<a href="https://www.cityofcordova.net/150-ton-travel-lift-and-shipyard/" rel="noopener">City 150-ton travel lift</a> + 160&nbsp;ft and 180&nbsp;ft tidal grids', f'{proc_by["cordova"]}',
       'No road to the rest of Alaska: AMHS ferry or air (CDV)']),
- row(['Tatitlek', 'NOAA <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9454374" rel="noopener">9454374</a> Busby Island (6.7&nbsp;km)', 'PKZ722 Valdez Arm (Tatitlek Narrows)', 'VDZA2 · 46060', 'Small state/community harbor (Alaska DOT&amp;PF harbor list); no Pacific Tides page yet', '&mdash;', '&mdash;', '&mdash;', 'Boat or air only']),
+ row(['Tatitlek', 'NOAA <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9454374" rel="noopener">9454374</a> Busby Island (6.7&nbsp;km)', 'PKZ722 Valdez Arm (Tatitlek Narrows)', 'VDZA2 · 46060', '<a href="tatitlek-tides.html">Tatitlek tides</a>: AMHS dock (#0183) &amp; Tatitlek Narrows; PWS0738 weak/variable, Finski Pt currents PWS0744', '&mdash;', '&mdash;', '&mdash;', 'Boat or air only']),
  row(['Chenega Bay', 'NOAA <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9454764" rel="noopener">9454764</a> Sawmill Bay, Evans Island (3.4&nbsp;km; subordinate to Cordova)', 'PKZ726 Southwest Prince William Sound', '46081 · PPXA2', '<a href="chenega-bay-tides.html">Chenega Bay tides</a>: small state/community harbor in Crab Bay (Alaska DOT&amp;PF harbor list); Sawmill Bay entrance currents PWS0715', '&mdash;', '&mdash;', '&mdash;', 'Boat or air only']),
 ])
 
@@ -392,6 +392,7 @@ page = f"""<!DOCTYPE html>
         <li><a href="valdez-tides.html">Valdez tides</a></li>
         <li><a href="cordova-tides.html">Cordova tides</a></li>
         <li><a href="chenega-bay-tides.html">Chenega Bay tides</a></li>
+        <li><a href="tatitlek-tides.html">Tatitlek tides</a></li>
       </ul>
       <h2>Other Alaska ports</h2>
       <ul>

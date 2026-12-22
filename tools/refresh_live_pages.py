@@ -51,6 +51,7 @@ PORTS = [
  ("anchor-point","9455606",["pkz742","pkz741"],["HMRA2","46108","HMSA2"]),
  ("chenega-bay","9454764",["pkz726"],["PPXA2","WIXA2","46081"]),
  ("saxman","9450460",["pkz036","pkz641"],["SXXA2","KECA2","GIXA2"]),
+ ("tatitlek","9454374",["pkz722","pkz725"],["BLIA2","46060","POTA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -84,6 +85,8 @@ CURRENTS = {
  "chenega-bay": ("PWS0715", "Sawmill Bay Entrance, Evans Island", "12"),
  # PCT2781 Saxman Spire (subordinate to SEA0103 bin 8); gentle, ~1 kt ebb in December
  "saxman": ("PCT2781", "Saxman Spire, 0.2 mile south of, Tongass Narrows"),
+ # PWS0738 Tatitlek Narrows and 5 nearby PCT stations are weak/variable with no predictions; Finski Point bin 19 (13 ft) is nearest harmonic
+ "tatitlek": ("PWS0744", "Finski Point, Valdez Arm", "19"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
@@ -95,6 +98,8 @@ BUOY_NAMES = {
  "VDZA2": "Valdez (VDZA2, NOAA 9454240)",
  "46060": "West Orca Bay buoy (46060)",
  "46061": "Seal Rocks buoy (46061, Hinchinbrook Entrance)",
+ "BLIA2": "Bligh Reef Light (BLIA2, Valdez Arm)",
+ "POTA2": "Potato Point (POTA2, Valdez Narrows entrance)",
  "WIXA2": "Whittier AMHS terminal (WIXA2)",
  "PPXA2": "Point Pigot (PPXA2)",
  "46081": "Western Prince William Sound buoy (46081)",
