@@ -52,6 +52,7 @@ PORTS = [
  ("chenega-bay","9454764",["pkz726"],["PPXA2","WIXA2","46081"]),
  ("saxman","9450460",["pkz036","pkz641"],["SXXA2","KECA2","GIXA2"]),
  ("tatitlek","9454374",["pkz722","pkz725"],["BLIA2","46060","POTA2"]),
+ ("halibut-cove","9455556",["pkz741","pkz742"],["HMSA2","46108","FILA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -87,6 +88,8 @@ CURRENTS = {
  "saxman": ("PCT2781", "Saxman Spire, 0.2 mile south of, Tongass Narrows"),
  # PWS0738 Tatitlek Narrows and 5 nearby PCT stations are weak/variable with no predictions; Finski Point bin 19 (13 ft) is nearest harmonic
  "tatitlek": ("PWS0744", "Finski Point, Valdez Arm", "19"),
+ # COI0422 Glacier Spit (NOAA label Glacier Split), Cook Inlet 2004 survey, bin 21 (14 ft)
+ "halibut-cove": ("COI0422", "Glacier Spit, Kachemak Bay", "21"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
