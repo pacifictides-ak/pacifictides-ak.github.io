@@ -53,6 +53,7 @@ PORTS = [
  ("saxman","9450460",["pkz036","pkz641"],["SXXA2","KECA2","GIXA2"]),
  ("tatitlek","9454374",["pkz722","pkz725"],["BLIA2","46060","POTA2"]),
  ("halibut-cove","9455556",["pkz741","pkz742"],["HMSA2","46108","FILA2"]),
+ ("nikiski","9455760",["pkz740","pkz742"],["NKTA2","KNXA2","46108"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -90,6 +91,8 @@ CURRENTS = {
  "tatitlek": ("PWS0744", "Finski Point, Valdez Arm", "19"),
  # COI0422 Glacier Spit (NOAA label Glacier Split), Cook Inlet 2004 survey, bin 21 (14 ft)
  "halibut-cove": ("COI0422", "Glacier Spit, Kachemak Bay", "21"),
+ # COI0801 Tesoro Pier, N of, Cook Inlet 2008 survey, bin 7 (15 ft)
+ "nikiski": ("COI0801", "Tesoro Pier, N of", "7"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {

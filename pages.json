@@ -2,6 +2,23 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Nikiski, AK tide predictions & Tesoro Pier currents (Upper Cook Inlet, East Foreland)",
+      "path": "pages/nikiski-tides.html",
+      "date_added": "2026-12-23",
+      "station": "9455760",
+      "currents": "COI0801",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9455760",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=COI0801_7",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz740.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz742.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C04_WEB.pdf",
+        "https://weathercams.faa.gov/map/-151.3186,60.7136,9/cameraSite/140/summary/camera",
+        "https://weathercams.faa.gov/map/-151.245,60.573,9/cameraSite/148/summary/camera"
+      ]
+    },
+    {
       "title": "Halibut Cove, AK tide predictions & Glacier Spit currents (Kachemak Bay, state floats & lagoon)",
       "path": "pages/halibut-cove-tides.html",
       "date_added": "2026-12-22",
