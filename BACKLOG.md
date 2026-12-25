@@ -114,6 +114,10 @@ traffic exists.
 
 ---
 
+- [x] Port MacKenzie, AK tides (#84) — NOAA `9455934` (harmonic reference, 38.1-ft Christmas-week swing) · current `COI0211` bin 7 (13 ft) · NWS PKZ740 · NDBC APMA2/NKTA2/46108 · Coast Pilot 9 ch. 4 ice/mudflat/range cautions & MSB dock specs · FAA Merrill/Birchwood/Wasilla cams · 8 news links · 37 verified directory rows · [pages/port-mackenzie-tides.html](pages/port-mackenzie-tides.html) · shipped 2026-12-24 · sponsor + aff
+
+---
+
 ## Phase 1 — Priority hubs (search demand + revenue)
 
 Ship these early; they unlock fleet/sponsor deals and organic search.
@@ -218,7 +222,7 @@ Ship these early; they unlock fleet/sponsor deals and organic search.
 81. ~~**Kenai / City Dock, AK tides** — NOAA `9455742` (Kenai City Pier, 2.4km) · current `PCT5016` (1.5km) · sponsor + aff~~ *(shipped 2026-11-11)*
 82. **Nikiski, AK tides** — NOAA `9455760` (NIKISKI, 0.1km) · current `COI0801` (0.4km) · sponsor + aff
 83. **Ninilchik, AK tides** — NOAA `9455653` (Ninilchik, 1.0km) · current `PCT4976` (17.5km) · sponsor + aff
-84. **Port MacKenzie, AK tides** — NOAA `9455934` (Port MacKenzie, 0.1km) · current `COI0211` (0.1km) · sponsor + aff
+84. ~~**Port MacKenzie, AK tides** — NOAA `9455934` (Port MacKenzie, 0.1km) · current `COI0211` (0.1km) · sponsor + aff~~ *(shipped 2026-12-24)*
 85. ~~**Seldovia, AK tides** — NOAA `9455500` (SELDOVIA, Kachemak Bay, 0.5km) · current `COI0513` (5.5km) · sponsor + aff~~ *(shipped 2026-12-16)*
 86. ~~**Tatitlek, AK tides** — NOAA `9454374` (Busby Island, 6.7km) · current `PWS0738` (6.6km) · sponsor + aff~~ *(shipped 2026-12-21)*
 

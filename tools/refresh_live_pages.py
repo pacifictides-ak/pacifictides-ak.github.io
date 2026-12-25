@@ -54,6 +54,7 @@ PORTS = [
  ("tatitlek","9454374",["pkz722","pkz725"],["BLIA2","46060","POTA2"]),
  ("halibut-cove","9455556",["pkz741","pkz742"],["HMSA2","46108","FILA2"]),
  ("nikiski","9455760",["pkz740","pkz742"],["NKTA2","KNXA2","46108"]),
+ ("port-mackenzie","9455934",["pkz740"],["APMA2","NKTA2","46108"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -93,6 +94,8 @@ CURRENTS = {
  "halibut-cove": ("COI0422", "Glacier Spit, Kachemak Bay", "21"),
  # COI0801 Tesoro Pier, N of, Cook Inlet 2008 survey, bin 7 (15 ft)
  "nikiski": ("COI0801", "Tesoro Pier, N of", "7"),
+ # COI0211 Port MacKenzie (subordinate to COI0301 bin 9), bin 7 (13 ft)
+ "port-mackenzie": ("COI0211", "Port MacKenzie, Knik Arm", "7"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
@@ -110,6 +113,7 @@ BUOY_NAMES = {
  "PPXA2": "Point Pigot (PPXA2)",
  "46081": "Western Prince William Sound buoy (46081)",
  "KNXA2": "Kenai (KNXA2, Marine Exchange of Alaska)",
+ "APMA2": "Anchorage Port (APMA2, across Knik Arm)",
  "NKTA2": "Nikiski (NKTA2, NOAA 9455760)",
  "CRVA2": "Cordova (CRVA2, NOAA 9454050)",
  "JNEA2": "Juneau (JNEA2, NOAA 9452210)",

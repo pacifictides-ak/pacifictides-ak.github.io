@@ -956,6 +956,21 @@
         "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz013.txt",
         "https://juneau.org/harbors/facilities"
       ]
+    },
+    {
+      "title": "Port MacKenzie, AK tide predictions (Knik Arm, deep-draft & barge dock)",
+      "path": "pages/port-mackenzie-tides.html",
+      "date_added": "2026-12-24",
+      "station": "9455934",
+      "current_station": "COI0211",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9455934",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=COI0211_7",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz740.txt",
+        "https://matsugov.us/13880-port",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C04_WEB.pdf"
+      ]
     }
   ]
 }
