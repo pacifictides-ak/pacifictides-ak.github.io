@@ -2,6 +2,27 @@
   "site": "Pacific Tides",
   "pages": [
     {
+      "title": "Port Lions, AK tide predictions & Shag Rocks currents (Settler Cove, Kizhuyak Bay, Kodiak Island)",
+      "path": "pages/port-lions-tides.html",
+      "date_added": "2026-12-25",
+      "station": "9457391",
+      "currents": "KOD0932",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9457391",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=KOD0932_23",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz737.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz738.txt",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz736.txt",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C05_WEB.pdf",
+        "https://dot.alaska.gov/amhs/comm/old_ouz_ori.shtml",
+        "https://dot.alaska.gov/project_info/docs/2022_AMHS_sc_report/PORT%20LIONS.pdf",
+        "https://weathercams.faa.gov/cameras/state/AK/cameraSite/233/summary",
+        "https://weathercams.faa.gov/map/-152.4926,57.74712,9/station/PADQ/details/station",
+        "https://commons.wikimedia.org/wiki/File:2018-11-04_MV_TUSTUMENA_-_IMO_6421086_18-09-04.jpg"
+      ]
+    },
+    {
       "title": "Nikiski, AK tide predictions & Tesoro Pier currents (Upper Cook Inlet, East Foreland)",
       "path": "pages/nikiski-tides.html",
       "date_added": "2026-12-23",

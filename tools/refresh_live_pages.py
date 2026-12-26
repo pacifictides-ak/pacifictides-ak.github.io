@@ -55,6 +55,7 @@ PORTS = [
  ("halibut-cove","9455556",["pkz741","pkz742"],["HMSA2","46108","FILA2"]),
  ("nikiski","9455760",["pkz740","pkz742"],["NKTA2","KNXA2","46108"]),
  ("port-mackenzie","9455934",["pkz740"],["APMA2","NKTA2","46108"]),
+ ("port-lions","9457391",["pkz737","pkz738","pkz736"],["KGXA2","KMXA2","46077"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -96,6 +97,8 @@ CURRENTS = {
  "nikiski": ("COI0801", "Tesoro Pier, N of", "7"),
  # COI0211 Port MacKenzie (subordinate to COI0301 bin 9), bin 7 (13 ft)
  "port-mackenzie": ("COI0211", "Port MacKenzie, Knik Arm", "7"),
+ # KOD0932 Shag Rocks (Kodiak Island 2009 survey), bin 23 (24 ft depth, shallowest QC=1 bin)
+ "port-lions": ("KOD0932", "Shag Rocks, Whale Passage entrance", "23"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
@@ -104,6 +107,8 @@ BUOY_NAMES = {
  "46108": "Lower Cook Inlet buoy (46108, Alaska Ocean Observing System)",
  "FILA2": "Flat Island Light (FILA2)",
  "KGXA2": "Kodiak Gull Island (KGXA2, Marine Exchange of Alaska)",
+ "KMXA2": "Kodiak Matson Crane (KMXA2, Marine Exchange of Alaska)",
+ "46077": "Shelikof Strait buoy (46077, NDBC)",
  "VDZA2": "Valdez (VDZA2, NOAA 9454240)",
  "46060": "West Orca Bay buoy (46060)",
  "46061": "Seal Rocks buoy (46061, Hinchinbrook Entrance)",
