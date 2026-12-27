@@ -250,7 +250,7 @@ Own region per product plan. Includes city harbors and village ports (Port Lions
 97. **Karluk, AK tides** — NOAA `9457724` (Larsen Bay, 28.1km) · current `KOD0922` (25.3km) · sponsor + aff
 98. **Larsen Bay, AK tides** — NOAA `9457724` (Larsen Bay, 1.0km) · current `KOD0924` (0.6km) · sponsor + aff
 99. **Old Harbor, AK tides** — NOAA `9457527` (Old Harbor, 0.0km) · current `KOD0912` (3.0km) · sponsor + aff
-100. **Ouzinkie, AK tides** — NOAA `9457287` (Ouzinkie, Spruce Island, 0.3km) · current `KOD0933` (1.9km) · sponsor + aff
+100. ~~**Ouzinkie, AK tides** — NOAA `9457287` (Ouzinkie, Spruce Island, 0.3km) · current `KOD0933` (1.9km) · sponsor + aff~~ *(shipped 2026-12-26)*
 101. ~~**Port Lions, AK tides** — NOAA `9457391` (Port Lions, AK, 1.1km) · current `KOD0932` (7.7km) · sponsor + aff~~ *(shipped 2026-12-25)*
 
 ---

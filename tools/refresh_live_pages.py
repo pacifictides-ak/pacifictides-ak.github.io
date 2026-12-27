@@ -56,6 +56,7 @@ PORTS = [
  ("nikiski","9455760",["pkz740","pkz742"],["NKTA2","KNXA2","46108"]),
  ("port-mackenzie","9455934",["pkz740"],["APMA2","NKTA2","46108"]),
  ("port-lions","9457391",["pkz737","pkz738","pkz736"],["KGXA2","KMXA2","46077"]),
+ ("ouzinkie","9457287",["pkz737","pkz738","pkz736"],["KGXA2","KMXA2","46077"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -99,6 +100,8 @@ CURRENTS = {
  "port-mackenzie": ("COI0211", "Port MacKenzie, Knik Arm", "7"),
  # KOD0932 Shag Rocks (Kodiak Island 2009 survey), bin 23 (24 ft depth, shallowest QC=1 bin)
  "port-lions": ("KOD0932", "Shag Rocks, Whale Passage entrance", "23"),
+ # KOD0933 Narrow Strait, off Ouzinkie Point (Kodiak Island 2009 survey), bin 12 (12 ft depth, shallowest QC=1 bin)
+ "ouzinkie": ("KOD0933", "Narrow Strait, off Ouzinkie Point", "12"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {

@@ -992,6 +992,21 @@
         "https://matsugov.us/13880-port",
         "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C04_WEB.pdf"
       ]
+    },
+    {
+      "title": "Ouzinkie, AK tide predictions (Spruce Island, Narrow Strait & Ouzinkie Narrows)",
+      "path": "pages/ouzinkie-tides.html",
+      "date_added": "2026-12-26",
+      "station": "9457287",
+      "current_station": "KOD0933",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9457287",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=KOD0933_12",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz737.txt",
+        "https://dot.alaska.gov/project_info/docs/2022_AMHS_sc_report/OUZINKIE.pdf",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C05_WEB.pdf"
+      ]
     }
   ]
 }
