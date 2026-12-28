@@ -57,6 +57,7 @@ PORTS = [
  ("port-mackenzie","9455934",["pkz740"],["APMA2","NKTA2","46108"]),
  ("port-lions","9457391",["pkz737","pkz738","pkz736"],["KGXA2","KMXA2","46077"]),
  ("ouzinkie","9457287",["pkz737","pkz738","pkz736"],["KGXA2","KMXA2","46077"]),
+ ("old-harbor","9457527",["pkz732","pkz734"],["ALIA2","46078","WFXA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -163,6 +164,9 @@ BUOY_NAMES = {
  "46205": "West Dixon Entrance buoy (46205, Environment and Climate Change Canada, off Haida Gwaii)",
  "PLXA2": "Port Alexander (PLXA2, NOAA 9451054 water-level station in the harbor)",
  "HMRA2": "Homer, Kachemak Bay Reserve (HMRA2, about 17 NM south)",
+ "ALIA2": "Alitak (ALIA2, NOAA 9457804, south end of Kodiak Island, about 36 NM SW)",
+ "46078": "Albatross Bank buoy (46078, NDBC, Gulf of Alaska south of Kodiak Island)",
+ "WFXA2": "Womens Bay Fuel Pier (WFXA2, Marine Exchange of Alaska, near Kodiak)",
 }
 def get(url):
     req = urllib.request.Request(url, headers=UA)

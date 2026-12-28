@@ -1007,6 +1007,20 @@
         "https://dot.alaska.gov/project_info/docs/2022_AMHS_sc_report/OUZINKIE.pdf",
         "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C05_WEB.pdf"
       ]
+    },
+    {
+      "title": "Old Harbor, AK tide predictions (Sitkalidak Strait & Sitkalidak Island)",
+      "path": "pages/old-harbor-tides.html",
+      "date_added": "2026-12-27",
+      "station": "9457527",
+      "current_station": null,
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9457527",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/pkz732.txt",
+        "https://dot.alaska.gov/project_info/docs/2022_AMHS_sc_report/OLD%20HARBOR.pdf",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C05_WEB.pdf"
+      ]
     }
   ]
 }
