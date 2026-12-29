@@ -58,6 +58,7 @@ PORTS = [
  ("port-lions","9457391",["pkz737","pkz738","pkz736"],["KGXA2","KMXA2","46077"]),
  ("ouzinkie","9457287",["pkz737","pkz738","pkz736"],["KGXA2","KMXA2","46077"]),
  ("old-harbor","9457527",["pkz732","pkz734"],["ALIA2","46078","WFXA2"]),
+ ("larsen-bay","9457724",["pkz738"],["46077","ALIA2","WFXA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -103,6 +104,8 @@ CURRENTS = {
  "port-lions": ("KOD0932", "Shag Rocks, Whale Passage entrance", "23"),
  # KOD0933 Narrow Strait, off Ouzinkie Point (Kodiak Island 2009 survey), bin 12 (12 ft depth, shallowest QC=1 bin)
  "ouzinkie": ("KOD0933", "Narrow Strait, off Ouzinkie Point", "12"),
+ # KOD0924 Larsen Bay, Uyak Bay (Kodiak Island 2009 survey), bin 9 (7 ft depth, NOAA API default)
+ "larsen-bay": ("KOD0924", "Larsen Bay, Uyak Bay", "9"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
@@ -223,7 +226,79 @@ def currents(station, label, bin=None):
         out.append("</tbody>\n</table>")
     out.append("    </section>")
     return "\n".join(out)
+# Marine forecasts from the NWS API (api.weather.gov); falls back to the NWS text product if the API is unavailable.
+NWS_OFFICES = ["AER", "AJK", "AEG", "YAK", "ALU"]  # Anchorage, Juneau and their regional marine forecast products
+nws_api_zones = None
+def load_nws_api():
+    global nws_api_zones
+    if nws_api_zones is not None: return nws_api_zones
+    nws_api_zones = {}
+    for office in NWS_OFFICES:
+        try:
+            listing = json.loads(cached(f"https://api.weather.gov/products/types/CWF/locations/{office}"))["@graph"]
+            for item in listing[:2]:
+                prod = json.loads(cached(item["@id"]))
+                issued = datetime.datetime.fromisoformat(prod["issuanceTime"])
+                for blk in prod.get("productText", "").split("$$"):
+                    m = re.search(r"^[ \t]*((?:P[KZ]Z\d{3}[>PKZ\d-]*)-\d{6}-)[ \t]*\n(.*)$", blk.strip(), re.S | re.M)
+                    if not m: continue
+                    ids = re.findall(r"PKZ(\d{3})(?:>(\d{3}))?", m.group(1))
+                    zones = []
+                    for a, b in ids:
+                        zones += [f"PKZ{n:03d}" for n in range(int(a), int(b or a)+1)]
+                    for z in zones:
+                        prev = nws_api_zones.get(z)
+                        if not prev or issued > prev[0]:
+                            nws_api_zones[z] = (issued, m.group(2).strip(), item["@id"])
+        except Exception as e:
+            print("NWS API warning:", office, e, file=sys.stderr)
+    return nws_api_zones
+
+forecast_sources = {}
+def api_parse(zone):
+    data = load_nws_api().get(zone.upper())
+    if not data: return None
+    issued_dt, text, link = data
+    if datetime.datetime.now(datetime.timezone.utc) - issued_dt > datetime.timedelta(days=2): return None
+    blk = text.split("\n")
+    if len(blk) < 3: return None
+    name = blk[0].strip().rstrip("-"); issued = blk[1].strip()
+    body = "\n".join(blk[2:]).strip()
+    heads = re.findall(r"^\.\.\.(.+?)\.\.\.$", body, re.M)
+    per = re.findall(r"^(\.[A-Z][A-Z ]+\.\.\..*?)(?=^\.[A-Z]|\Z)", body, re.S | re.M)
+    per = [" ".join(p.split()) for p in per]
+    if not per: return None
+    forecast_sources[zone] = link
+    return name, issued, heads, per
+
+alert_cache = {}
+def nws_alerts(zone):
+    Z = zone.upper()
+    if Z not in alert_cache:
+        try:
+            d = json.loads(cached(f"https://api.weather.gov/alerts/active?zone={Z}"))
+            out = []
+            props = [f.get("properties", {}) for f in d.get("features", [])]
+            current = datetime.datetime.now(datetime.timezone.utc)
+            for p in props:
+                h = p.get("headline") or p.get("event")
+                exp = p.get("expires")
+                # Drop an expired alert message when a newer alert of the same type supersedes it.
+                if exp and datetime.datetime.fromisoformat(exp) < current:
+                    newer = [q for q in props if q.get("event") == p.get("event") and (q.get("sent") or "") > (p.get("sent") or "")]
+                    if newer: continue
+                if h and h not in out: out.append(h)
+            alert_cache[Z] = out
+        except Exception as e:
+            print("NWS alerts warning:", Z, e, file=sys.stderr)
+            alert_cache[Z] = None
+    return alert_cache[Z]
+
 def forecast(zone):
+    api = api_parse(zone)
+    if api: return api
+    return text_forecast(zone)
+def text_forecast(zone):
     txt = cached(f"https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/{zone}.txt")
     ex = re.search(r"^Expires:(\d{12})", txt, re.M)
     if ex:
@@ -239,7 +314,13 @@ def forecast(zone):
     per = [" ".join(p.split()) for p in per]
     if not per: raise RuntimeError("no periods "+zone)
     return name, issued, heads, per
+obs_cache = {}
 def obs(st):
+    if st not in obs_cache:
+        obs_cache[st] = _obs(st)
+        time.sleep(1)
+    return obs_cache[st]
+def _obs(st):
     try: txt = get(f"https://www.ndbc.noaa.gov/data/realtime2/{st}.txt")
     except Exception: return None
     rows = [l.split() for l in txt.splitlines() if not l.startswith("#")]
@@ -278,8 +359,19 @@ for slug, station, zones, buoys in PORTS:
         issued_all.append(issued)
         Z=zone.upper()
         fc += [f'      <h3>NWS marine forecast — {html.escape(name)} ({Z})</h3>',
-              f'      <p style="color:var(--muted);font-size:0.92rem;">Issued {html.escape(issued)}. Snapshot fetched {fetched} from NWS text product. <a href="https://marine.weather.gov/MapClick.php?zoneid={Z}&amp;TextType=1" rel="noopener">Official zone forecast</a> · <a href="https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/{zone}.txt" rel="noopener">Raw text</a></p>']
+      f'      <p style="color:var(--muted);font-size:0.92rem;">Issued {html.escape(issued)}. Snapshot fetched {fetched} from ' + (f'<a href="{html.escape(forecast_sources[zone])}" rel="noopener">National Weather Service API (api.weather.gov)</a>' if zone in forecast_sources else 'National Weather Service text product') + f'. <a href="https://marine.weather.gov/MapClick.php?zoneid={Z}&amp;TextType=1" rel="noopener">Official zone forecast</a> · <a href="https://tgftp.nws.noaa.gov/data/forecasts/marine/coastal/pk/{zone}.txt" rel="noopener">Raw text</a></p>',]
         for h in heads: fc.append(f"<p><strong>...{html.escape(h)}...</strong></p>")
+        alerts = nws_alerts(zone)
+        if alerts is None:
+            fc.append(f'      <p style="color:var(--muted);font-size:0.92rem;">Active alerts for {Z} could not be retrieved at this refresh; check the <a href="https://marine.weather.gov/MapClick.php?zoneid={Z}&amp;TextType=1" rel="noopener">official NWS forecast</a>.</p>')
+        elif alerts:
+            fc.append(f'      <p><strong>NWS active alerts — {Z}:</strong></p>')
+            fc.append('      <ul class="forecast-alerts">')
+            for a in alerts: fc.append(f"        <li>{html.escape(a)}</li>")
+            fc.append('      </ul>')
+            fc.append(f'      <p style="color:var(--muted);font-size:0.92rem;">Alerts: <a href="https://api.weather.gov/alerts/active?zone={Z}" rel="noopener">National Weather Service API</a>. Snapshot fetched {fetched}.</p>')
+        else:
+            fc.append(f'      <p style="color:var(--muted);font-size:0.92rem;">No active alerts listed for {Z} by <a href="https://api.weather.gov/alerts/active?zone={Z}" rel="noopener">National Weather Service API</a> at {fetched}.</p>')
         fc.append('      <ul class="forecast-periods">')
         for p in per: fc.append(f"        <li>{html.escape(p)}</li>")
         fc.append("      </ul>")
@@ -295,7 +387,6 @@ for slug, station, zones, buoys in PORTS:
             fc.append(f'      <p style="color:var(--muted);font-size:0.92rem;">Observation time {o[1].strftime("%Y-%m-%d %H:%M")} AKST (converted to AKST). Attribution: NOAA NDBC station <a href="https://www.ndbc.noaa.gov/station_page.php?station={buoy}" rel="noopener">{buoy}</a>. Snapshot fetched {fetched}.</p>')
         else:
             fc.append(f'      <p style="color:var(--muted);font-size:0.92rem;">Live values not cached on this page (no report in the 24 hours before fetch {fetched}, or realtime file unavailable). Check the station page for current wind/seas: NOAA NDBC <a href="https://www.ndbc.noaa.gov/station_page.php?station={buoy}" rel="noopener">{buoy}</a>. Also <a href="https://www.ndbc.noaa.gov/" rel="noopener">NDBC home</a>.</p>')
-        time.sleep(1)
     s, k = re.subn(r'[ \t]*<h3>NWS marine forecast.*?(?=[ \t]*<h3>Harbor webcams</h3>)', "\n".join(fc)+"\n", s, count=1, flags=re.S)
     assert k==1, slug
     open(path,"w").write(s)
