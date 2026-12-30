@@ -1036,6 +1036,21 @@
         "https://www.akml.org/wp-content/uploads/2026/01/larsen-bay.pdf",
         "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C05_WEB.pdf"
       ]
+    },
+    {
+      "title": "Karluk, AK tide predictions & Cape Grant currents (Shelikof Strait, Kodiak Island)",
+      "path": "pages/karluk-tides.html",
+      "date_added": "2026-12-29",
+      "station": "9457724",
+      "currents": "KOD0922",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9457724",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=KOD0922_22",
+        "https://api.weather.gov/zones/coastal/PKZ738",
+        "https://akenergygateway.alaska.edu/explore/communities/karluk",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C05_WEB.pdf"
+      ]
     }
   ]
 }
