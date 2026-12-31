@@ -1051,6 +1051,21 @@
         "https://akenergygateway.alaska.edu/explore/communities/karluk",
         "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C05_WEB.pdf"
       ]
+    },
+    {
+      "title": "Akhiok, AK tide predictions & Cape Trinity currents (Alitak Bay, Kodiak Island)",
+      "path": "pages/akhiok-tides.html",
+      "date_added": "2026-12-30",
+      "station": "9457773",
+      "currents": "KOD0918",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9457773",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=KOD0918_25",
+        "https://api.weather.gov/zones/coastal/PKZ750",
+        "https://akenergygateway.alaska.edu/explore/communities/akhiok",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C05_WEB.pdf"
+      ]
     }
   ]
 }

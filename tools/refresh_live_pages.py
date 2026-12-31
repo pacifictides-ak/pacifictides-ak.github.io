@@ -60,6 +60,7 @@ PORTS = [
  ("old-harbor","9457527",["pkz732","pkz734"],["ALIA2","46078","WFXA2"]),
  ("larsen-bay","9457724",["pkz738"],["46077","ALIA2","WFXA2"]),
  ("karluk","9457724",["pkz738"],["46077","ALIA2","WFXA2"]),
+ ("akhiok","9457773",["pkz750"],["ALIA2","46077","46078"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -108,6 +109,8 @@ CURRENTS = {
  # KOD0924 Larsen Bay, Uyak Bay (Kodiak Island 2009 survey), bin 9 (7 ft depth, NOAA API default)
  "larsen-bay": ("KOD0924", "Larsen Bay, Uyak Bay", "9"),
  "karluk": ("KOD0922", "Cape Grant, Shelikof Strait", "22"),
+ # KOD0918 Cape Trinity (Kodiak Island 2009 survey), bin 25 (27 ft depth, NOAA API default)
+ "akhiok": ("KOD0918", "Cape Trinity", "25"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
