@@ -1066,6 +1066,21 @@
         "https://akenergygateway.alaska.edu/explore/communities/akhiok",
         "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C05_WEB.pdf"
       ]
+    },
+    {
+      "title": "Alitak / Lazy Bay, AK tide predictions & Cape Trinity currents (Alitak Bay, Kodiak Island)",
+      "path": "pages/alitak-tides.html",
+      "date_added": "2026-12-31",
+      "station": "9457804",
+      "currents": "KOD0918",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9457804",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=KOD0918_25",
+        "https://api.weather.gov/zones/coastal/PKZ750",
+        "https://www.airnav.com/airport/ALZ",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C05_WEB.pdf"
+      ]
     }
   ]
 }
