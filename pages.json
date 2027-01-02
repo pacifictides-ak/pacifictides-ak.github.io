@@ -1081,6 +1081,21 @@
         "https://www.airnav.com/airport/ALZ",
         "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C05_WEB.pdf"
       ]
+    },
+    {
+      "title": "Sand Point, AK tide predictions & Popof Strait currents (Popof Island, Aleutian Chain & Alaska Peninsula)",
+      "path": "pages/sand-point-tides.html",
+      "date_added": "2027-01-01",
+      "station": "9459450",
+      "currents": "PCT5406",
+      "sources": [
+        "https://tidesandcurrents.noaa.gov/stationhome.html?id=9459450",
+        "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter",
+        "https://tidesandcurrents.noaa.gov/noaacurrents/predictions?id=PCT5406_1",
+        "https://api.weather.gov/zones/coastal/PKZ752",
+        "https://www.sandpointak.com/harbor.html",
+        "https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp9/CPB9_C06_WEB.pdf"
+      ]
     }
   ]
 }

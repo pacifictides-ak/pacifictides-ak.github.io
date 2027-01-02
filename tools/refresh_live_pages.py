@@ -62,6 +62,7 @@ PORTS = [
  ("karluk","9457724",["pkz738"],["46077","ALIA2","WFXA2"]),
  ("akhiok","9457773",["pkz750"],["ALIA2","46077","46078"]),
  ("alitak","9457804",["pkz750"],["ALIA2","46077","46078"]),
+ ("sand-point","9459450",["pkz752"],["SNDA2","46075","KGCA2"]),
 ]
 # Optional NOAA current-prediction tables (slug -> (station id, label)); page must contain <section class="current-tables" ...>
 CURRENTS = {
@@ -114,6 +115,7 @@ CURRENTS = {
  "akhiok": ("KOD0918", "Cape Trinity", "25"),
  # KOD0918 Cape Trinity, bin 25 (27 ft depth), nearest current station to Alitak / Lazy Bay
  "alitak": ("KOD0918", "Cape Trinity", "25"),
+ "sand-point": ("PCT5406", "Popof Strait"),
 }
 # Heading labels for NDBC stations (used when the page has no existing heading for that station)
 BUOY_NAMES = {
@@ -179,6 +181,12 @@ BUOY_NAMES = {
  "46078": "Albatross Bank buoy (46078, NDBC, Gulf of Alaska south of Kodiak Island)",
  "WFXA2": "Womens Bay Fuel Pier (WFXA2, Marine Exchange of Alaska, near Kodiak)",
 }
+BUOY_NAMES.update({
+ "SNDA2": "Sand Point (SNDA2, NOAA 9459450, Popof Island)",
+ "46075": "Shumagin Islands buoy (46075, NDBC, about 85 NM south of Sand Point)",
+ "KGCA2": "King Cove (KGCA2, NOAA 9459881, about 120 km west)",
+})
+
 def get(url):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=30) as r: return r.read().decode("utf-8","replace")
